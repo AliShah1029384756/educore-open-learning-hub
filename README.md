@@ -261,7 +261,7 @@ These numbers are a snapshot rather than permanent limits; the dataset may chang
 **Syed Muhammad Ali Naqvi**
 
 - GitHub: [@AliShah1029384756](https://github.com/AliShah1029384756)
-- LinkedIn: [Ali Naqvi](https://linkedin.com/in/ali-naqvi-1a9576331)
+- LinkedIn: [Ali Naqvi](https://www.linkedin.com/in/syed-muhammad-ali-naqvi-1a9576331)
 - Email: shahyed99@gmail.com
 
 ## 📄 License
