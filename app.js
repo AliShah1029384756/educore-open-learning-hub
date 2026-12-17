@@ -203,7 +203,9 @@ const curatedAdditions = {
             topics: [
                 { title: 'Google Digital Garage Free Courses', type: 'Video', language: 'English', url: 'https://learndigital.withgoogle.com/digitalgarage', badge: '🚀 Digital Garage' },
                 { title: 'Notion Learning Center', type: 'Read', language: 'English', url: 'https://www.notion.so/help/guides', badge: '🗂️ Productivity' },
-                { title: 'Pomofocus Study Timer', type: 'Practice', language: 'English', url: 'https://pomofocus.io/', badge: '⏱️ Focus Tool' }
+                { title: 'Pomofocus Study Timer', type: 'Practice', language: 'English', url: 'https://pomofocus.io/', badge: '⏱️ Focus Tool' },
+                { title: 'Microsoft Learn — Digital Productivity', type: 'Read', language: 'English', url: 'https://support.microsoft.com/training', badge: '🧰 Microsoft' },
+                { title: 'Google Workspace Learning Center', type: 'Read', language: 'English', url: 'https://workspace.google.com/learning-center/', badge: '📚 Google Workspace' }
             ]
         },
         {
@@ -211,8 +213,307 @@ const curatedAdditions = {
             topics: [
                 { title: 'Freelancing Basics in Urdu', type: 'Video', language: 'Urdu', url: 'https://www.youtube.com/results?search_query=freelancing+urdu+course', badge: '🎥 Freelance' },
                 { title: 'GitHub Skills', type: 'Practice', language: 'English', url: 'https://skills.github.com/', badge: '💻 GitHub' },
-                { title: 'Digital Marketing Starter Guide', type: 'Read', language: 'English', url: 'https://learndigital.withgoogle.com/', badge: '🚀 Digital' }
+                { title: 'Digital Marketing Starter Guide', type: 'Read', language: 'English', url: 'https://learndigital.withgoogle.com/', badge: '🚀 Digital' },
+                { title: 'Upwork Resource Center', type: 'Read', language: 'English', url: 'https://www.upwork.com/resources', badge: '💼 Upwork' },
+                { title: 'Fiverr Learn and Seller Resources', type: 'Read', language: 'English', url: 'https://www.fiverr.com/resources', badge: '🧑‍💻 Fiverr' }
             ]
+        },
+        {"subjectName":"Web Development Starter Track","topics":[{"title":"MDN Learn Web Development","type":"Read","language":"English","url":"https://developer.mozilla.org/en-US/docs/Learn","badge":"📘 MDN"},{"title":"The Odin Project — Foundations","type":"Practice","language":"English","url":"https://www.theodinproject.com/paths/foundations/courses/foundations","badge":"🛠️ The Odin Project"},{"title":"freeCodeCamp Responsive Web Design","type":"Practice","language":"English","url":"https://www.freecodecamp.org/learn/2022/responsive-web-design/","badge":"💻 freeCodeCamp"},{"title":"CSS Flexbox Interactive Guide","type":"Practice","language":"English","url":"https://flexboxfroggy.com/","badge":"🐸 Flexbox Froggy"},{"title":"W3Schools HTML Tutorial","type":"Read","language":"English","url":"https://www.w3schools.com/html/","badge":"📗 W3Schools"}]},
+        {"subjectName":"Programming Fundamentals","topics":[{"title":"CS50x Introduction to Computer Science","type":"Video","language":"English","url":"https://cs50.harvard.edu/x/","badge":"🎓 Harvard CS50"},{"title":"Python Official Tutorial","type":"Read","language":"English","url":"https://docs.python.org/3/tutorial/","badge":"🐍 Python"},{"title":"C++ Learn and Practice","type":"Read","language":"English","url":"https://www.learncpp.com/","badge":"💻 LearnCpp"},{"title":"Exercism Coding Practice","type":"Practice","language":"English","url":"https://exercism.org/tracks","badge":"🧩 Exercism"},{"title":"University of Helsinki Python MOOC","type":"Video","language":"English","url":"https://programming-24.mooc.fi/","badge":"🎓 Helsinki MOOC"}]},
+        {"subjectName":"Data Analysis and Visualization","topics":[{"title":"Kaggle Learn Micro-Courses","type":"Practice","language":"English","url":"https://www.kaggle.com/learn","badge":"📊 Kaggle"},{"title":"Microsoft Learn — Power BI","type":"Video","language":"English","url":"https://learn.microsoft.com/en-us/training/powerplatform/power-bi/","badge":"📈 Microsoft Learn"},{"title":"SQLBolt Interactive SQL Lessons","type":"Practice","language":"English","url":"https://sqlbolt.com/","badge":"🗄️ SQLBolt"},{"title":"Google Colab Getting Started","type":"Practice","language":"English","url":"https://colab.research.google.com/","badge":"📓 Google Colab"},{"title":"Google Sheets Learning Center","type":"Read","language":"English","url":"https://support.google.com/a/users/answer/9282959","badge":"📊 Google Sheets"}]},
+        {"subjectName":"Cybersecurity and Digital Safety","topics":[{"title":"Cisco Introduction to Cybersecurity","type":"Video","language":"English","url":"https://www.netacad.com/courses/introduction-to-cybersecurity","badge":"🛡️ Cisco"},{"title":"OWASP Top 10 Web Security Risks","type":"Read","language":"English","url":"https://owasp.org/www-project-top-ten/","badge":"🔐 OWASP"},{"title":"Google Safety Center","type":"Read","language":"English","url":"https://safety.google/","badge":"🔒 Google Safety"},{"title":"TryHackMe Pre Security Learning Path","type":"Practice","language":"English","url":"https://tryhackme.com/path/outline/presecurity","badge":"🧪 TryHackMe"},{"title":"CISA Secure Our World","type":"Read","language":"English","url":"https://www.cisa.gov/secure-our-world","badge":"🛡️ CISA"}]},
+        {"subjectName":"Cloud Computing and DevOps Basics","topics":[{"title":"AWS Cloud Practitioner Essentials","type":"Video","language":"English","url":"https://skillbuilder.aws/learn","badge":"☁️ AWS Skill Builder"},{"title":"Microsoft Azure Fundamentals","type":"Read","language":"English","url":"https://learn.microsoft.com/en-us/training/azure/","badge":"☁️ Microsoft Azure"},{"title":"Docker Get Started Guide","type":"Practice","language":"English","url":"https://docs.docker.com/get-started/","badge":"🐳 Docker"},{"title":"GitHub Skills — Introduction to GitHub","type":"Practice","language":"English","url":"https://skills.github.com/","badge":"🐙 GitHub"},{"title":"Linux Journey — Learn Linux Basics","type":"Read","language":"English","url":"https://linuxjourney.com/","badge":"🐧 Linux Journey"}]},
+        {"subjectName":"AI Literacy and Practical Tools","topics":[{"title":"Elements of AI — Free Course","type":"Video","language":"English","url":"https://www.elementsofai.com/","badge":"🤖 Elements of AI"},{"title":"Google Machine Learning Crash Course","type":"Practice","language":"English","url":"https://developers.google.com/machine-learning/crash-course","badge":"🧠 Google"},{"title":"Microsoft Learn — Generative AI","type":"Read","language":"English","url":"https://learn.microsoft.com/en-us/training/paths/introduction-generative-ai/","badge":"✨ Microsoft Learn"},{"title":"AI for Everyone — Course Overview","type":"Video","language":"English","url":"https://www.coursera.org/learn/ai-for-everyone","badge":"🎓 AI for Everyone"},{"title":"IBM SkillsBuild — Digital and AI Learning","type":"Practice","language":"English","url":"https://skillsbuild.org/","badge":"🤖 IBM SkillsBuild"}]}
+    ]
+};
+
+const universityResourceEnrichment = {
+    "Data Structures & Algorithms (DSA)": [
+        {
+            "title": "Princeton Algorithms — Course Materials",
+            "type": "Video",
+            "language": "English",
+            "url": "https://algs4.cs.princeton.edu/home/",
+            "badge": "🎓 Princeton"
+        },
+        {
+            "title": "VisuAlgo Interactive Algorithm Visualizations",
+            "type": "Practice",
+            "language": "English",
+            "url": "https://visualgo.net/en",
+            "badge": "📊 VisuAlgo"
+        }
+    ],
+    "Object Oriented Programming (OOP - C++/Java)": [
+        {
+            "title": "Oracle Java Tutorials",
+            "type": "Read",
+            "language": "English",
+            "url": "https://docs.oracle.com/javase/tutorial/",
+            "badge": "☕ Oracle"
+        },
+        {
+            "title": "LearnCpp — Classes and Object-Oriented Programming",
+            "type": "Read",
+            "language": "English",
+            "url": "https://www.learncpp.com/",
+            "badge": "💻 LearnCpp"
+        }
+    ],
+    "Database Systems (SQL & Design)": [
+        {
+            "title": "SQLBolt Interactive SQL Lessons",
+            "type": "Practice",
+            "language": "English",
+            "url": "https://sqlbolt.com/",
+            "badge": "🗄️ SQLBolt"
+        },
+        {
+            "title": "PostgreSQL Exercises",
+            "type": "Practice",
+            "language": "English",
+            "url": "https://pgexercises.com/",
+            "badge": "🐘 PostgreSQL"
+        }
+    ],
+    "Operating Systems": [
+        {
+            "title": "Operating Systems: Three Easy Pieces",
+            "type": "Read",
+            "language": "English",
+            "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
+            "badge": "📘 OSTEP"
+        },
+        {
+            "title": "MIT Operating System Engineering (6.S081)",
+            "type": "Video",
+            "language": "English",
+            "url": "https://pdos.csail.mit.edu/6.828/2024/",
+            "badge": "🎓 MIT"
+        }
+    ],
+    "Web Development (Full Stack)": [
+        {
+            "title": "The Odin Project — Full Stack Curriculum",
+            "type": "Practice",
+            "language": "English",
+            "url": "https://www.theodinproject.com/paths/full-stack-javascript",
+            "badge": "🛠️ The Odin Project"
+        },
+        {
+            "title": "MDN JavaScript Guide",
+            "type": "Read",
+            "language": "English",
+            "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide",
+            "badge": "📘 MDN"
+        }
+    ],
+    "Computer Networks": [
+        {
+            "title": "Cloudflare Learning — Networking",
+            "type": "Read",
+            "language": "English",
+            "url": "https://www.cloudflare.com/learning/network-layer/what-is-a-computer-network/",
+            "badge": "🌐 Cloudflare"
+        },
+        {
+            "title": "Cisco Networking Basics",
+            "type": "Video",
+            "language": "English",
+            "url": "https://www.netacad.com/courses/networking-basics",
+            "badge": "🔌 Cisco"
+        }
+    ],
+    "Software Engineering": [
+        {
+            "title": "Google Engineering Practices",
+            "type": "Read",
+            "language": "English",
+            "url": "https://google.github.io/eng-practices/",
+            "badge": "🧰 Google"
+        },
+        {
+            "title": "GitHub Skills — Code Review",
+            "type": "Practice",
+            "language": "English",
+            "url": "https://skills.github.com/",
+            "badge": "🐙 GitHub"
+        }
+    ],
+    "Artificial Intelligence & Machine Learning": [
+        {
+            "title": "Google Machine Learning Crash Course",
+            "type": "Practice",
+            "language": "English",
+            "url": "https://developers.google.com/machine-learning/crash-course",
+            "badge": "🧠 Google"
+        },
+        {
+            "title": "fast.ai Practical Deep Learning",
+            "type": "Video",
+            "language": "English",
+            "url": "https://course.fast.ai/",
+            "badge": "🤖 fast.ai"
+        }
+    ],
+    "Cyber Security": [
+        {
+            "title": "OWASP Top 10",
+            "type": "Read",
+            "language": "English",
+            "url": "https://owasp.org/www-project-top-ten/",
+            "badge": "🔐 OWASP"
+        },
+        {
+            "title": "Cisco Introduction to Cybersecurity",
+            "type": "Video",
+            "language": "English",
+            "url": "https://www.netacad.com/courses/introduction-to-cybersecurity",
+            "badge": "🛡️ Cisco"
+        }
+    ],
+    "Calculus & Linear Algebra (University Math)": [
+        {
+            "title": "MIT OpenCourseWare — Linear Algebra",
+            "type": "Video",
+            "language": "English",
+            "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+            "badge": "🎓 MIT"
+        },
+        {
+            "title": "Paul's Online Math Notes",
+            "type": "Read",
+            "language": "English",
+            "url": "https://tutorial.math.lamar.edu/",
+            "badge": "📐 Math Notes"
+        }
+    ],
+    "Business Administration / MBA": [
+        {
+            "title": "OpenStax Principles of Management",
+            "type": "Read",
+            "language": "English",
+            "url": "https://openstax.org/details/books/principles-management",
+            "badge": "📚 OpenStax"
+        },
+        {
+            "title": "MIT OpenCourseWare — Management",
+            "type": "Video",
+            "language": "English",
+            "url": "https://ocw.mit.edu/search/?d=Sloan+School+of+Management",
+            "badge": "🎓 MIT"
+        }
+    ],
+    "Electronics & Electrical Engineering": [
+        {
+            "title": "All About Circuits — Textbook",
+            "type": "Read",
+            "language": "English",
+            "url": "https://www.allaboutcircuits.com/textbook/",
+            "badge": "⚡ All About Circuits"
+        },
+        {
+            "title": "MIT OpenCourseWare — Circuits and Electronics",
+            "type": "Video",
+            "language": "English",
+            "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/",
+            "badge": "🎓 MIT"
+        }
+    ],
+    "Discrete Mathematics": [
+        {
+            "title": "MIT Mathematics for Computer Science",
+            "type": "Read",
+            "language": "English",
+            "url": "https://courses.csail.mit.edu/6.042/spring18/mcs.pdf",
+            "badge": "📘 MIT"
+        },
+        {
+            "title": "Open Logic Project",
+            "type": "Read",
+            "language": "English",
+            "url": "https://openlogicproject.org/",
+            "badge": "🧩 Open Logic"
+        }
+    ],
+    "Mechanical & Civil Engineering Foundations": [
+        {
+            "title": "Engineering LibreTexts",
+            "type": "Read",
+            "language": "English",
+            "url": "https://eng.libretexts.org/",
+            "badge": "📚 LibreTexts"
+        },
+        {
+            "title": "MIT OpenCourseWare — Engineering",
+            "type": "Video",
+            "language": "English",
+            "url": "https://ocw.mit.edu/search/?d=Mechanical+Engineering",
+            "badge": "🎓 MIT"
+        }
+    ],
+    "Medical & Allied Health Foundations": [
+        {
+            "title": "OpenStax Anatomy and Physiology",
+            "type": "Read",
+            "language": "English",
+            "url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+            "badge": "🩺 OpenStax"
+        },
+        {
+            "title": "MedlinePlus — Medical Encyclopedia",
+            "type": "Read",
+            "language": "English",
+            "url": "https://medlineplus.gov/encyclopedia.html",
+            "badge": "🏥 MedlinePlus"
+        }
+    ],
+    "Law & Legal Research (Pakistan)": [
+        {
+            "title": "Pakistan Code — Federal Laws",
+            "type": "Read",
+            "language": "English",
+            "url": "https://pakistancode.gov.pk/",
+            "badge": "⚖️ Pakistan Code"
+        },
+        {
+            "title": "Supreme Court of Pakistan — Judgments and Resources",
+            "type": "Read",
+            "language": "English",
+            "url": "https://www.supremecourt.gov.pk/",
+            "badge": "🏛️ Supreme Court"
+        }
+    ],
+    "Arts, Humanities & Social Sciences": [
+        {
+            "title": "OpenStax Introduction to Sociology",
+            "type": "Read",
+            "language": "English",
+            "url": "https://openstax.org/details/books/introduction-sociology-3e",
+            "badge": "📚 OpenStax"
+        },
+        {
+            "title": "Stanford Encyclopedia of Philosophy",
+            "type": "Read",
+            "language": "English",
+            "url": "https://plato.stanford.edu/",
+            "badge": "🧠 Stanford"
+        }
+    ],
+    "General University Study & Developer Resources": [
+        {
+            "title": "Zotero — Research and Reference Management",
+            "type": "Practice",
+            "language": "English",
+            "url": "https://www.zotero.org/support/",
+            "badge": "🗂️ Zotero"
+        },
+        {
+            "title": "Purdue OWL — Academic Writing",
+            "type": "Read",
+            "language": "English",
+            "url": "https://owl.purdue.edu/",
+            "badge": "✍️ Purdue OWL"
         }
     ]
 };
@@ -260,7 +561,7 @@ const uiLabels = {
         bookmarkAdded: 'Saved to bookmarks',
         bookmarkRemoved: 'Removed from bookmarks',
         kpiSubjectsLabel: 'Subjects',
-        kpiResourcesLabel: 'Learning Resources',
+        kpiResourcesLabel: 'Unique Resource Links',
         kpiLanguageLabel: 'Urdu + English',
         breadcrumbHome: 'Home',
         breadcrumbAllTracks: 'All Tracks',
@@ -308,7 +609,7 @@ const uiLabels = {
         bookmarkAdded: 'Saved to bookmarks / محفوظ ہوگیا',
         bookmarkRemoved: 'Removed from bookmarks / ہٹا دیا گیا',
         kpiSubjectsLabel: 'Subjects / مضامین',
-        kpiResourcesLabel: 'Learning Resources / وسائل',
+        kpiResourcesLabel: 'Unique Resource Links / منفرد لنکس',
         kpiLanguageLabel: 'Urdu + English / اردو + انگریزی',
         breadcrumbHome: 'Home / ہوم',
         breadcrumbAllTracks: 'All Tracks / تمام ٹریکس',
@@ -465,10 +766,10 @@ function initializeTheme() {
 
     if (currentTheme === 'dark') {
         htmlElement.setAttribute('data-theme', 'dark');
-        themeToggle.innerHTML = '<i class="fas fa-moon"></i>';
+        if (themeToggle) themeToggle.innerHTML = '<i class="fas fa-moon"></i>';
     } else {
         htmlElement.removeAttribute('data-theme');
-        themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
+        if (themeToggle) themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
     }
 }
 
@@ -588,6 +889,14 @@ function mergeCuratedAdditions() {
             }
         });
     });
+
+    const university = allData.categories.find(category => category.id === 'university');
+    if (university) {
+        Object.entries(universityResourceEnrichment).forEach(([subjectName, topics]) => {
+            const subject = university.subjects.find(item => item.subjectName === subjectName);
+            if (subject) subject.topics = mergeTopicLists(subject.topics || [], topics);
+        });
+    }
 }
 
 function toggleTheme() {
@@ -597,10 +906,10 @@ function toggleTheme() {
 
     if (currentTheme === 'dark') {
         htmlElement.setAttribute('data-theme', 'dark');
-        themeToggle.innerHTML = '<i class="fas fa-moon"></i>';
+        if (themeToggle) themeToggle.innerHTML = '<i class="fas fa-moon"></i>';
     } else {
         htmlElement.removeAttribute('data-theme');
-        themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
+        if (themeToggle) themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
     }
 }
 
@@ -776,6 +1085,7 @@ function updateStats() {
         });
     });
     const resources = resourceUrls.size;
+    if (resourceCount) resourceCount.setAttribute('aria-label', `${resources} unique resource links across all learning tracks`);
 
     subjectCount.textContent = String(subjects);
     resourceCount.textContent = String(resources);
@@ -1383,6 +1693,7 @@ function scrollToContent() {
 function closeSidebar() {
     sidebar.classList.remove('open');
     sidebarOverlay.classList.remove('active');
+    if (hamburgerMenu) hamburgerMenu.setAttribute('aria-expanded', 'false');
 
     if (!topicModal.classList.contains('active')) {
         setBodyLocked(false);
@@ -1392,6 +1703,7 @@ function closeSidebar() {
 function openSidebar() {
     sidebar.classList.add('open');
     sidebarOverlay.classList.add('active');
+    if (hamburgerMenu) hamburgerMenu.setAttribute('aria-expanded', 'true');
     setBodyLocked(true);
 }
 
@@ -1511,7 +1823,7 @@ function setupEventListeners() {
         }
     });
 
-    themeToggle.addEventListener('click', toggleTheme);
+    if (themeToggle) themeToggle.addEventListener('click', toggleTheme);
 
     if (languageToggle) {
         languageToggle.addEventListener('click', toggleLanguageMode);

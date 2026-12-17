@@ -564,7 +564,7 @@
           ]
         },
         {
-          "subjectName": "Board-Wide Textbooks & Past Papers",
+          "subjectName": "Past Papers & Board Resources",
           "topics": [
             {
               "title": "Punjab Curriculum & Textbook Board — Official E-Books",
@@ -1183,7 +1183,7 @@
           ]
         },
         {
-          "subjectName": "Intermediate Board-Wide Study & Exam Resources",
+          "subjectName": "Past Papers & Board Resources",
           "topics": [
             {
               "title": "Intermediate Part I & II Past Papers — All Subjects",
@@ -2330,14 +2330,6 @@
               "level": "intermediate"
             },
             {
-              "title": "Punjab University Past Papers Archive",
-              "type": "Practice",
-              "language": "Urdu/English",
-              "url": "https://pu.edu.pk/",
-              "badge": "📝 University Papers",
-              "level": "intermediate"
-            },
-            {
               "title": "OpenLearn Business Courses",
               "type": "Video",
               "language": "English",
@@ -2383,14 +2375,6 @@
               "level": "intermediate"
             },
             {
-              "title": "Punjab University Past Papers Archive",
-              "type": "Practice",
-              "language": "Urdu/English",
-              "url": "https://pu.edu.pk/",
-              "badge": "📝 University Papers",
-              "level": "intermediate"
-            },
-            {
               "title": "OpenLearn Business Courses",
               "type": "Video",
               "language": "English",
@@ -2428,14 +2412,6 @@
               "level": "intermediate"
             },
             {
-              "title": "Punjab University Past Papers Archive",
-              "type": "Practice",
-              "language": "Urdu/English",
-              "url": "https://pu.edu.pk/",
-              "badge": "📝 University Papers",
-              "level": "intermediate"
-            },
-            {
               "title": "OpenLearn Business Courses",
               "type": "Video",
               "language": "English",
@@ -2450,6 +2426,18 @@
               "url": "https://www.thecasecentre.org/",
               "badge": "📖 Case Studies",
               "level": "intermediate"
+            }
+          ]
+        },
+        {
+          "subjectName": "University Past Papers & Academic Archives",
+          "topics": [
+            {
+              "title": "University of the Punjab — Official Website and Academic Resources",
+              "type": "Read",
+              "language": "English",
+              "url": "https://pu.edu.pk/",
+              "badge": "🏛️ Punjab University"
             }
           ]
         }
@@ -2820,14 +2808,6 @@
               "level": "intermediate"
             },
             {
-              "title": "Cambridge Maths Past Papers (Free)",
-              "type": "Practice",
-              "language": "English",
-              "url": "https://pastpapers.papacambridge.com/",
-              "badge": "📝 Past Papers",
-              "level": "intermediate"
-            },
-            {
               "title": "Khan Academy IGCSE Maths Topics",
               "type": "Practice",
               "language": "English",
@@ -2882,14 +2862,6 @@
               "level": "intermediate"
             },
             {
-              "title": "Cambridge Science Past Papers (PapaCambridge)",
-              "type": "Practice",
-              "language": "English",
-              "url": "https://pastpapers.papacambridge.com/",
-              "badge": "📝 Past Papers",
-              "level": "intermediate"
-            },
-            {
               "title": "Cambridge Official Learning Support",
               "type": "Read",
               "language": "English",
@@ -2928,14 +2900,6 @@
               "level": "intermediate"
             },
             {
-              "title": "Cambridge CS Past Papers (Free Download)",
-              "type": "Practice",
-              "language": "English",
-              "url": "https://pastpapers.papacambridge.com/",
-              "badge": "📝 Past Papers",
-              "level": "intermediate"
-            },
-            {
               "title": "Cambridge Official Learning Support",
               "type": "Read",
               "language": "English",
@@ -2958,6 +2922,18 @@
               "url": "https://www.cambridgeinternational.org/resource-centre/",
               "badge": "Official • Cambridge",
               "level": "intermediate"
+            }
+          ]
+        },
+        {
+          "subjectName": "Cambridge Past Papers & Exam Archives",
+          "topics": [
+            {
+              "title": "PapaCambridge — O-Level and IGCSE Past Papers",
+              "type": "Practice",
+              "language": "English",
+              "url": "https://pastpapers.papacambridge.com/",
+              "badge": "📝 Past Papers"
             }
           ]
         }

@@ -19,6 +19,12 @@
             steps: ['Revision capsule', 'Mixed MCQs', 'Timed mock', 'Error-log retry']
         },
         {
+            id: 'it-skills', title: 'IT & Digital Skills Starter', subtitle: 'Programming / Web / Data / Digital Work', icon: 'fa-laptop-code',
+            description: 'Build practical digital confidence through coding basics, web skills, data tools and safe online habits.',
+            outcome: 'Complete a beginner-friendly sequence and choose a focused next skill to practise.',
+            steps: ['Learn programming and computer basics', 'Build a simple web page', 'Explore spreadsheets, SQL or data tools', 'Practise online safety and publish a small project']
+        },
+        {
             id: 'university', title: 'University CS Skills', subtitle: 'CS / SE / IT', icon: 'fa-code',
             description: 'Move from programming fundamentals to projects and portfolio-ready work.',
             outcome: 'Strengthen CS fundamentals and finish with a small project you can demonstrate.',
