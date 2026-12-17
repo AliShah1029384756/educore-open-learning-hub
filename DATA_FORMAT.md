@@ -90,7 +90,7 @@ Examples: `school`, `college`, `university`, `entry-tests`, `autism-special`.
 5. Do not add duplicate resources simply to increase counts.
 6. Keep the resource type aligned with the actual destination.
 7. Verify URLs before adding them.
-8. Keep at least three useful topics when creating a new subject unless the subject is intentionally a small curated collection.
+8. Aim for at least five useful topics per subject. When a subject has fewer than five, the website marks it as “More resources coming soon”; do not add weak or unrelated links just to reach the target.
 
 ## Duplicate Handling
 
@@ -178,4 +178,4 @@ Then check:
 
 ---
 
-**Last updated:** August 2026
+**Last updated:** December 2026
