@@ -832,6 +832,7 @@ main {
 .category-card.autism::before { background: #10b981; }
 .category-card.research::before { background: #ef4444; }
 .category-card.misc::before { background: #8b5cf6; }
+.category-card.skills::before { background: #0ea5e9; }
 
 .category-card:hover {
 	transform: translateY(-4px);
