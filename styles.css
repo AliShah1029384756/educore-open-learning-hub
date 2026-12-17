@@ -1621,3 +1621,14 @@ select:focus-visible,
 @keyframes educoreShimmer{to{background-position:-200% 0}}
 @media(max-width:700px){.discovery-controls{position:sticky;bottom:8px;z-index:25;padding:.75rem;border:1px solid var(--border);border-radius:16px;background:color-mix(in srgb,var(--bg-surface) 94%,transparent);backdrop-filter:blur(14px);box-shadow:var(--shadow-md)}.filters-row{display:flex;gap:.45rem;overflow-x:auto;padding-bottom:.15rem}.filter-select{min-width:112px;flex:0 0 auto}.clear-discovery-button{white-space:normal}.subject-skeleton{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.subject-skeleton span{animation:none}}
+
+
+/* Learning path outcomes and completion states */
+.path-outcome{margin:.5rem 0 .75rem;padding:.7rem .8rem;border-radius:12px;background:var(--bg-soft);color:var(--text-soft);font-size:.82rem}
+.path-share{margin:.2rem 0 .85rem;border:1px solid var(--border);border-radius:10px;padding:.5rem .7rem;background:var(--bg-surface);color:var(--text-main);font-size:.78rem;font-weight:800;cursor:pointer}
+.path-share:hover{border-color:var(--primary)}
+.path-next{display:block;margin-top:.6rem;color:var(--primary);font-weight:800;text-decoration:none}
+.path-complete{position:relative;overflow:hidden}
+.path-complete::after{content:'✦  ✧  ✦';position:absolute;right:12px;top:8px;color:var(--primary);letter-spacing:.25rem;animation:pathSparkle 1.8s ease-in-out infinite alternate}
+@keyframes pathSparkle{from{opacity:.35;transform:translateY(2px)}to{opacity:1;transform:translateY(-2px)}}
+@media(prefers-reduced-motion:reduce){.path-complete::after{animation:none}}
