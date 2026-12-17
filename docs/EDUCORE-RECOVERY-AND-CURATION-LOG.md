@@ -43,3 +43,20 @@ A historical comparison identified 46 resource entries whose URLs were absent fr
 2. Consolidate repeated board-wide past-paper and textbook links where they add no subject-specific value.
 3. Review the remaining historical-only resources individually before recovery.
 4. Test homepage category filters, Materials Library filters, mobile layouts, and GitHub Pages deployment.
+
+
+## Follow-up improvements — 2026-12-18
+
+- Expanded the IT & Digital Skills persona from two broad curated subjects to eight focused learning subjects covering web development, programming, data analysis, cybersecurity, cloud/DevOps, AI literacy, freelancing, and productivity. Each new track has four starter destinations.
+- Added two further learning destinations to each of the 18 University subjects, covering core texts, official documentation, open courseware, practical exercises, and Pakistan's federal legal information portal where relevant.
+- Added a dedicated IT & Digital Skills learning path with a four-step beginner progression.
+- Centralized the repeated PapaCambridge archive destination under one Cambridge archive subject and the repeated Punjab University archive destination under one commerce/arts archive subject. Subject-specific past-paper links remain in their relevant subjects.
+- Standardized the school and college shared exam-resource subjects under the name "Past Papers & Board Resources". The audit found one school-wide hub and one intermediate-wide hub in the current dataset; the subject-specific past-paper links were not removed.
+- Kept the homepage statistics runtime-generated. The resource KPI is explicitly labelled as **unique resource links**; cross-listed URLs count once, while the subject count is based on merged subject entries.
+- Hardened the shared site-shell theme preference handling for browsers where local storage is unavailable and close the mobile navigation menu when returning to desktop width.
+
+## Validation still required
+
+- Run the repository's data validation and link-check workflows on this branch.
+- Verify GitHub Pages deployment after merge, including the category filter for `skills-it`, the shared header on secondary pages, and the mobile homepage navigation.
+- External destinations are curated from established providers but have not all been individually HTTP-checked in this change; link-check results must be reviewed before describing them as verified.
