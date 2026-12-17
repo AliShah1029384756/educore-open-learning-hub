@@ -428,14 +428,11 @@ document.addEventListener('DOMContentLoaded', async () => {
     }
 
     updateStats();
-    renderCategories();
-    renderFeaturedCategories();
-    setupEventListeners();
     restoreDiscoveryStateFromUrl();
     renderCategories();
     renderFeaturedCategories();
+    setupEventListeners();
     setActiveCategory(activeCategory || allData.categories[0].id, false);
-    updateBreadcrumb();
     renderSubjects();
 });
 
@@ -748,6 +745,8 @@ async function loadData() {
                 <p class="no-results-text">Please refresh the page or check your internet connection.</p>
             </div>
         `;
+    } finally {
+        subjectsContainer.setAttribute('aria-busy', 'false');
     }
 }
 
