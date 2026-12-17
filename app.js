@@ -1378,7 +1378,8 @@ function setupEventListeners() {
     window.addEventListener('resize', setHeaderOffset);
     window.addEventListener('popstate', () => {
         restoreDiscoveryStateFromUrl();
-        if (searchInput.value.trim()) hideFeaturedSection();
+        const hasSharedState = new URLSearchParams(window.location.search).has('cat') || Boolean(searchInput.value.trim());
+        if (hasSharedState) hideFeaturedSection();
         else showFeaturedSection();
         renderCategories();
         updateBreadcrumb();
