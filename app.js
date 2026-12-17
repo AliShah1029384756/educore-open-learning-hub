@@ -1088,12 +1088,58 @@ function createWhatsAppShareUrl(title, url) {
     return `https://wa.me/?text=${encodeURIComponent(message)}`;
 }
 
+function renderActiveFilterChips() {
+    const container = document.getElementById('activeFilterChips');
+    if (!container) return;
+    const chips = [];
+    const category = allData.categories?.find(item => item.id === activeCategory);
+    if (activeCategory && allData.categories?.[0]?.id !== activeCategory) {
+        chips.push({ key: 'category', label: cleanCategoryTitle(category?.title || category?.name || activeCategory) });
+    }
+    if (activeFilters.language !== 'all') chips.push({ key: 'language', label: `Language: ${activeFilters.language}` });
+    if (activeFilters.type !== 'all') chips.push({ key: 'type', label: `Type: ${activeFilters.type}` });
+    if (activeFilters.level !== 'all') chips.push({ key: 'level', label: `Level: ${activeFilters.level}` });
+    const query = searchInput?.value.trim();
+    if (query) chips.push({ key: 'search', label: `Search: ${query}` });
+    container.innerHTML = chips.map(chip => `<button class="active-filter-chip" type="button" data-clear-filter="${chip.key}" aria-label="Remove ${chip.label} filter">${chip.label}<span aria-hidden="true"> ×</span></button>`).join('') +
+        (chips.length ? '<button class="clear-all-chips" type="button" data-clear-filter="all">Clear all</button>' : '');
+    container.querySelectorAll('[data-clear-filter]').forEach(button => {
+        button.addEventListener('click', () => {
+            const key = button.dataset.clearFilter;
+            if (key === 'all') {
+                activeFilters.language = 'all';
+                activeFilters.type = 'all';
+                activeFilters.level = 'all';
+                searchInput.value = '';
+                heroSearchInput.value = '';
+                activeCategory = allData.categories[0].id;
+                showFeaturedSection();
+            } else if (key === 'search') {
+                searchInput.value = '';
+                heroSearchInput.value = '';
+            } else if (key === 'category') {
+                activeCategory = allData.categories[0].id;
+                showFeaturedSection();
+            } else {
+                activeFilters[key] = 'all';
+                const select = document.getElementById(key === 'language' ? 'languageFilter' : key === 'type' ? 'typeFilter' : 'levelFilter');
+                if (select) select.value = 'all';
+            }
+            syncDiscoveryUrl(true);
+            renderCategories();
+            updateBreadcrumb();
+            renderSubjects();
+        });
+    });
+}
+
 function renderSubjects() {
     if (!allData.categories || !activeCategory) {
         return;
     }
 
     const query = searchInput.value.trim().toLowerCase();
+    renderActiveFilterChips();
     const cards = [];
     searchResultsMap.clear();
     noResults.querySelector('.no-results-title').textContent = defaultNoResultsTitle;
