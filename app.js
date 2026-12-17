@@ -254,7 +254,7 @@ const uiLabels = {
         cardDescription: 'Curated resources with direct links and practical learning support.',
         openTopics: 'Open Topics',
         openResource: 'Open Resource',
-        verifiedFree: 'Verified Free',
+        verifiedFree: 'External source',
         recommendedLevel: 'Recommended level',
         recommendedResources: 'Recommended Related Resources',
         bookmarkAdded: 'Saved to bookmarks',
@@ -823,8 +823,10 @@ function renderFeaturedCategories() {
         school: '🎒',
         college: '🏫',
         university: '🎓',
+        'entry-test': '📝',
         'entry-tests': '📝',
         'autism-special': '🧠',
+        'special-education': '🧠',
         research: '🔬',
         miscellaneous: '📌'
     };
@@ -833,8 +835,10 @@ function renderFeaturedCategories() {
         school: 'school',
         college: 'college',
         university: 'university',
+        'entry-test': 'entry',
         'entry-tests': 'entry',
         'autism-special': 'autism',
+        'special-education': 'autism',
         research: 'research',
         miscellaneous: 'misc'
     };
@@ -1320,6 +1324,8 @@ function setupEventListeners() {
     window.addEventListener('resize', setHeaderOffset);
     window.addEventListener('popstate', () => {
         restoreDiscoveryStateFromUrl();
+        if (searchInput.value.trim()) hideFeaturedSection();
+        else showFeaturedSection();
         renderCategories();
         updateBreadcrumb();
         renderSubjects();
@@ -1337,6 +1343,7 @@ function setupEventListeners() {
             if (typeFilter) typeFilter.value = 'all';
             if (levelFilter) levelFilter.value = 'all';
             setActiveCategory(allData.categories[0].id, false);
+            showFeaturedSection();
             syncDiscoveryUrl(true);
             renderSubjects();
         });
@@ -1517,6 +1524,9 @@ function showTopicModal(subjectName, category, topicsOverride = null) {
         const levelLabel = level.charAt(0).toUpperCase() + level.slice(1);
         const previewUrl = topic.previewUrl || topic.url;
         const shareUrl = createWhatsAppShareUrl(topic.title, topic.url);
+        const reportUrl = new URL('https://github.com/AliShah1029384756/educore-open-learning-hub/issues/new');
+        reportUrl.searchParams.set('title', `Broken resource link: ${topic.title}`);
+        reportUrl.searchParams.set('body', `Please review this EduCore resource link.\n\n- Category: ${cleanCategoryTitle(category.title)}\n- Subject: ${subject.subjectName}\n- Resource: ${topic.title}\n- URL: ${topic.url}\n\nWhat happened?`);
 
         return `
             <article class="topic-item" data-topic-id="${topicId}" data-topic-url="${topic.url}" data-topic-title="${topic.title}">
@@ -1524,7 +1534,7 @@ function showTopicModal(subjectName, category, topicsOverride = null) {
                     <span class="badge type-${type}">${topic.badge || topic.type}</span>
                     <span class="badge language">${topic.language || 'Mixed'}</span>
                     <span class="badge level">${levelLabel}</span>
-                    <span class="badge verified"><i class="fas fa-circle-check"></i> ${getUiText('verifiedFree')}</span>
+                    <span class="badge source"><i class="fas fa-arrow-up-right-from-square"></i> ${getUiText('verifiedFree')}</span>
                 </div>
 
                 <h4 class="topic-title">${topic.title}</h4>
@@ -1542,6 +1552,10 @@ function showTopicModal(subjectName, category, topicsOverride = null) {
                     <a href="${shareUrl}" target="_blank" rel="noopener noreferrer" class="topic-link topic-share-btn">
                         <i class="fab fa-whatsapp"></i>
                         Share
+                    </a>
+                    <a href="${reportUrl.toString()}" target="_blank" rel="noopener noreferrer" class="topic-link topic-report-btn">
+                        <i class="fas fa-flag" aria-hidden="true"></i>
+                        Report link
                     </a>
                     <button type="button" class="bookmark-btn ${marked ? 'bookmarked' : ''}" data-topic-id="${topicId}" aria-label="${marked ? 'Remove bookmark' : 'Save bookmark'}">
                         ${marked ? '<i class="fas fa-heart"></i>' : '<i class="far fa-heart"></i>'}
