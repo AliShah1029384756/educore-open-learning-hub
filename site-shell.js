@@ -42,14 +42,21 @@
         });
 
         menu.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
+        window.addEventListener('resize', () => {
+            if (window.matchMedia('(min-width: 901px)').matches) closeMenu();
+        });
         document.addEventListener('keydown', event => {
             if (event.key === 'Escape') closeMenu();
         });
     }
 
     function getPreferredTheme() {
-        const savedTheme = localStorage.getItem('educore_v1_theme') || localStorage.getItem('theme');
-        if (savedTheme === 'dark' || savedTheme === 'light') return savedTheme;
+        try {
+            const savedTheme = localStorage.getItem('educore_v1_theme') || localStorage.getItem('theme');
+            if (savedTheme === 'dark' || savedTheme === 'light') return savedTheme;
+        } catch (error) {
+            console.warn('Theme preference is unavailable; using system preference.', error);
+        }
 
         const mediaQuery = window.matchMedia
             ? window.matchMedia('(prefers-color-scheme: dark)')
@@ -79,7 +86,9 @@
         if (button) {
             button.addEventListener('click', () => {
                 theme = theme === 'dark' ? 'light' : 'dark';
-                localStorage.setItem('educore_v1_theme', theme);
+                try { localStorage.setItem('educore_v1_theme', theme); } catch (error) {
+                    console.warn('Theme preference could not be saved.', error);
+                }
                 renderTheme();
             });
         }
