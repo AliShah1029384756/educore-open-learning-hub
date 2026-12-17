@@ -302,7 +302,7 @@ const uiLabels = {
         cardDescription: 'Curated resources with direct links / منتخب وسائل',
         openTopics: 'Open Topics / موضوعات کھولیں',
         openResource: 'Open Resource / وسیلہ کھولیں',
-        verifiedFree: 'Verified Free / تصدیق شدہ مفت',
+        verifiedFree: 'External source / بیرونی ذریعہ',
         recommendedLevel: 'Recommended level / تجویز کردہ سطح',
         recommendedResources: 'Recommended Related Resources / متعلقہ وسائل',
         bookmarkAdded: 'Saved to bookmarks / محفوظ ہوگیا',
