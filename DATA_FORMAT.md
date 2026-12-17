@@ -25,7 +25,9 @@ The primary dataset is `data.json`. `subjects.json` is a supplemental dataset me
               "type": "Practice",
               "language": "English",
               "url": "https://leetcode.com/problemset/",
-              "badge": "🛠️ LeetCode"
+              "badge": "🛠️ LeetCode",
+              "level": "intermediate",
+              "addedOn": "2026-12-17"
             }
           ]
         }
@@ -52,6 +54,8 @@ The primary dataset is `data.json`. `subjects.json` is a supplemental dataset me
 | `language` | string | Yes | Actual resource language |
 | `url` | URL | Yes | Direct HTTP/HTTPS destination |
 | `badge` | string | Recommended | Short source/type label |
+| `level` | enum | Recommended | `beginner`, `intermediate`, or `advanced`; learning difficulty, not an official grade |
+| `addedOn` | ISO date | Optional | Add only when the resource is actually added (`YYYY-MM-DD`); never guess historical dates |
 
 ## Valid Resource Types
 
