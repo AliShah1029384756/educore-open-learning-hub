@@ -14,6 +14,7 @@ const CORE_FILES = [
   './learning-dashboard.js',
   './learning-paths.js',
   './discovery-enhancements.js',
+  './pwa.js',
   './data.json',
   './subjects.json',
   './header.html',
