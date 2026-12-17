@@ -149,6 +149,7 @@
     const count = document.getElementById('libraryResultCount');
     const sort = document.getElementById('librarySort');
     let activeType = 'all';
+    const originalOrder = new Map(cards.map((card, index) => [card, index]));
 
     cards.forEach(card => {
         const title = card.querySelector('.rc-title')?.textContent || 'Learning resource';
@@ -197,15 +198,15 @@
         empty.classList.toggle('show', visible === 0);
         count.textContent = query ? visible + ' result' + (visible === 1 ? '' : 's') + ' for “' + query + '”' : 'Showing ' + visible + ' learning materials';
 
-        if (sort?.value === 'az') {
-            sections.forEach(section => {
-                section.querySelectorAll('.resource-grid').forEach(grid => {
-                    [...grid.querySelectorAll('.resource-card')]
-                        .sort((a, b) => a.querySelector('.rc-title').textContent.localeCompare(b.querySelector('.rc-title').textContent))
-                        .forEach(card => grid.append(card));
-                });
+        sections.forEach(section => {
+            section.querySelectorAll('.resource-grid').forEach(grid => {
+                const ordered = [...grid.querySelectorAll('.resource-card')];
+                ordered.sort((a, b) => sort?.value === 'az'
+                    ? a.querySelector('.rc-title').textContent.localeCompare(b.querySelector('.rc-title').textContent)
+                    : originalOrder.get(a) - originalOrder.get(b));
+                ordered.forEach(card => grid.append(card));
             });
-        }
+        });
     }
 
     buttons.forEach(button => button.addEventListener('click', () => {
@@ -219,6 +220,7 @@
     }));
     search?.addEventListener('input', applyFilters);
     sort?.addEventListener('change', applyFilters);
+    buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === 'all')));
     applyFilters();
 })();
 </script>
