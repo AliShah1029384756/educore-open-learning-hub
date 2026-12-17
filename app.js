@@ -1512,6 +1512,8 @@ function showTopicModal(subjectName, category, topicsOverride = null) {
 
     modalPreviousFocus = document.activeElement;
     modalTitle.textContent = `${subject.subjectName} (${cleanCategoryTitle(category.title)})`;
+    const modalBreadcrumb = document.getElementById('modalBreadcrumb');
+    if (modalBreadcrumb) modalBreadcrumb.textContent = `Home / ${cleanCategoryTitle(category.title)} / ${subject.subjectName}`;
     modalTitle.setAttribute('tabindex', '-1');
 
     modalTopics.innerHTML = topics.map(topic => {
