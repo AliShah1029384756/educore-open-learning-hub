@@ -1,7 +1,8 @@
 // EduCore local learning dashboard
 // Keeps progress private in the browser; no account or backend required.
 (() => {
-    const STORAGE_KEY = 'educore-learning-history';
+    const STORAGE_KEY = 'educore_v1_learning_history';
+    const LEGACY_STORAGE_KEY = 'educore-learning-history';
     const MAX_ITEMS = 12;
 
     function loadStyles() {
@@ -15,16 +16,19 @@
 
     function readHistory() {
         try {
-            const parsed = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+            const stored = localStorage.getItem(STORAGE_KEY) ?? localStorage.getItem(LEGACY_STORAGE_KEY) ?? '[]';
+            const parsed = JSON.parse(stored);
+            if (!localStorage.getItem(STORAGE_KEY) && localStorage.getItem(LEGACY_STORAGE_KEY)) {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(parsed));
+            }
             return Array.isArray(parsed) ? parsed : [];
         } catch {
-            localStorage.removeItem(STORAGE_KEY);
             return [];
         }
     }
 
     function writeHistory(items) {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(items.slice(0, MAX_ITEMS)));
+        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(items.slice(0, MAX_ITEMS))); } catch {}
     }
 
     function rememberResource(anchor) {
