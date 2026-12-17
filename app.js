@@ -638,7 +638,8 @@ function normalizeLanguage(languageValue = '') {
     return 'mixed';
 }
 
-function inferLevel(categoryId, subjectName = '', topicTitle = '') {
+function inferLevel(categoryId, subjectName = '', topicTitle = '', explicitLevel = '') {
+    if (['beginner', 'intermediate', 'advanced'].includes(String(explicitLevel).toLowerCase())) return String(explicitLevel).toLowerCase();
     const merged = `${categoryId} ${subjectName} ${topicTitle}`.toLowerCase();
 
     if (categoryId === 'school' || merged.includes('class 9') || merged.includes('class 10') || merged.includes('beginner')) {
@@ -1175,7 +1176,7 @@ function renderSubjects() {
                 const visibleTopics = scopedTopics.filter(topic => {
                     const normalizedType = normalizeType(topic.type);
                     const normalizedLanguage = normalizeLanguage(topic.language);
-                    const inferredLevel = inferLevel(category.id, subject.subjectName, topic.title);
+                    const inferredLevel = inferLevel(category.id, subject.subjectName, topic.title, topic.level);
 
                     const typeMatch = activeFilters.type === 'all' || normalizedType === activeFilters.type;
                     const languageMatch = activeFilters.language === 'all' || normalizedLanguage === activeFilters.language;
@@ -1209,7 +1210,7 @@ function renderSubjects() {
             const visibleTopics = subject.topics.filter(topic => {
                 const normalizedType = normalizeType(topic.type);
                 const normalizedLanguage = normalizeLanguage(topic.language);
-                const inferredLevel = inferLevel(category.id, subject.subjectName, topic.title);
+                const inferredLevel = inferLevel(category.id, subject.subjectName, topic.title, topic.level);
 
                 const typeMatch = activeFilters.type === 'all' || normalizedType === activeFilters.type;
                 const languageMatch = activeFilters.language === 'all' || normalizedLanguage === activeFilters.language;
@@ -1251,7 +1252,7 @@ function renderSubjects() {
         const icon = getTypeIcon(dominantType);
         const dominantLabel = dominantType.charAt(0).toUpperCase() + dominantType.slice(1);
         const languageSet = new Set(card.topicsToShow.map(topic => normalizeLanguage(topic.language)));
-        const levelSet = new Set(card.topicsToShow.map(topic => inferLevel(card.category.id, card.subject.subjectName, topic.title)));
+        const levelSet = new Set(card.topicsToShow.map(topic => inferLevel(card.category.id, card.subject.subjectName, topic.title, topic.level)));
         const languageText = Array.from(languageSet).map(item => item.charAt(0).toUpperCase() + item.slice(1)).join(' / ');
         const levelText = Array.from(levelSet).map(item => item.charAt(0).toUpperCase() + item.slice(1)).join(' / ');
         const typeCounts = card.topicsToShow.reduce((counts, topic) => {
@@ -1581,7 +1582,7 @@ function showTopicModal(subjectName, category, topicsOverride = null) {
         const topicId = getTopicId(category.id, subject.subjectName, topic.title);
         const marked = bookmarks.has(topicId);
         const type = normalizeType(topic.type);
-        const level = inferLevel(category.id, subject.subjectName, topic.title);
+        const level = inferLevel(category.id, subject.subjectName, topic.title, topic.level);
         const source = getSourceFromUrl(topic.url);
         const duration = inferDuration(topic.type);
         const levelLabel = level.charAt(0).toUpperCase() + level.slice(1);
