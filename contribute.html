@@ -29,6 +29,10 @@
         .step span { color:var(--text-muted); font-size:.86rem; line-height:1.5; }
         .checklist { display:grid; gap:.65rem; margin:1rem 0 0; padding:0; list-style:none; }
         .checklist li { display:flex; gap:.7rem; align-items:flex-start; padding:.7rem; border:1px solid var(--border); border-radius:12px; }
+        .checklist input{width:18px;height:18px;flex:0 0 18px;margin-top:.12rem;accent-color:var(--primary)}
+        .json-template{position:relative;margin-top:1rem;padding:1rem;border:1px solid var(--border);border-radius:16px;background:var(--bg-soft)}
+        .json-template pre{overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;font-size:.82rem;color:var(--text-main)}
+        .copy-template{margin-bottom:.75rem;padding:.55rem .8rem;border:0;border-radius:10px;background:var(--primary);color:#fff;font-weight:800;cursor:pointer}
         .checklist i { margin-top:.15rem; }
         .format-table { width:100%; border-collapse:collapse; margin-top:1rem; }
         .format-table th,.format-table td { padding:.75rem; text-align:left; border-bottom:1px solid var(--border); vertical-align:top; }
@@ -66,10 +70,10 @@
                 <p class="mission-label">Good Submission</p>
                 <h2>What we want</h2>
                 <ul class="checklist">
-                    <li><i class="fas fa-check" aria-hidden="true"></i><span>Free or genuinely open access for learners</span></li>
-                    <li><i class="fas fa-check" aria-hidden="true"></i><span>Directly useful for a subject, exam, skill or learning level</span></li>
-                    <li><i class="fas fa-check" aria-hidden="true"></i><span>Working, trustworthy and reasonably maintained source</span></li>
-                    <li><i class="fas fa-check" aria-hidden="true"></i><span>Clear title, language, type and learner-level information</span></li>
+                    <li><input type="checkbox" aria-label="Check free or open access"><span>Free or genuinely open access for learners</span></li>
+                    <li><input type="checkbox" aria-label="Check resource relevance"><span>Directly useful for a subject, exam, skill or learning level</span></li>
+                    <li><input type="checkbox" aria-label="Check resource source"><span>Working, trustworthy and reasonably maintained source</span></li>
+                    <li><input type="checkbox" aria-label="Check resource metadata"><span>Clear title, language, type and learner-level information</span></li>
                 </ul>
             </article>
             <article class="contribute-card">
@@ -100,6 +104,27 @@
             </table>
         </section>
 
+        <section class="page-section contribute-card">
+            <p class="mission-label">For GitHub Contributors</p>
+            <h2>Fork → edit → pull request</h2>
+            <div class="step-list">
+                <div class="step"><span class="step-number">1</span><strong>Fork the repository</strong><span>Create your own copy of the EduCore repository on GitHub.</span></div>
+                <div class="step"><span class="step-number">2</span><strong>Edit the dataset</strong><span>Add the resource to the correct category and subject in data.json. Follow DATA_FORMAT.md.</span></div>
+                <div class="step"><span class="step-number">3</span><strong>Open a pull request</strong><span>Explain why the resource is useful. Automated checks validate the dataset format.</span></div>
+            </div>
+            <div class="json-template">
+                <button class="copy-template" id="copyJsonTemplate" type="button"><i class="fas fa-copy" aria-hidden="true"></i> Copy JSON template</button>
+                <pre id="jsonTemplate">{
+  "title": "Clear resource title",
+  "type": "Read",
+  "language": "English",
+  "url": "https://example.org/learning-resource",
+  "badge": "Source name"
+}</pre>
+            </div>
+            <p class="review-note" style="padding:.8rem;margin-top:1rem">Use the real destination URL and accurate title, language and type. The example URL above is a placeholder, not a resource recommendation.</p>
+        </section>
+
         <section class="page-section contribute-card review-note">
             <h2>One important thing</h2>
             <p>Submitting a resource does not guarantee publication. EduCore is curated deliberately so the collection stays useful instead of becoming a large unreviewed link dump.</p>
@@ -112,5 +137,19 @@
     <div id="globalFooter"></div>
 </div>
 <script src="site-shell.js"></script>
+<script>
+(() => {
+    const button = document.getElementById('copyJsonTemplate');
+    const template = document.getElementById('jsonTemplate');
+    button?.addEventListener('click', async () => {
+        try {
+            await navigator.clipboard.writeText(template.textContent);
+            button.innerHTML = '<i class="fas fa-check" aria-hidden="true"></i> Copied';
+        } catch {
+            button.textContent = 'Select and copy the JSON above';
+        }
+    });
+})();
+</script>
 </body>
 </html>
