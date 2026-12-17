@@ -2448,6 +2448,15 @@
               "url": "https://education.github.com/pack",
               "badge": "🎁 Student Pack",
               "level": "advanced"
+            },
+            {
+              "title": "GitHub Skills: Hands-on Git and Collaboration Exercises",
+              "type": "Practice",
+              "language": "English",
+              "url": "https://skills.github.com/",
+              "badge": "GitHub Skills • Interactive",
+              "level": "beginner",
+              "addedOn": "2026-12-17"
             }
           ]
         },
@@ -2724,6 +2733,15 @@
               "url": "https://education.github.com/pack",
               "badge": "🎁 Student Pack",
               "level": "advanced"
+            },
+            {
+              "title": "Forage: Free Business and Management Job Simulations",
+              "type": "Practice",
+              "language": "English",
+              "url": "https://www.theforage.com/simulations?qfilter=all",
+              "badge": "Forage • Free simulations",
+              "level": "intermediate",
+              "addedOn": "2026-12-17"
             }
           ]
         },
@@ -2838,6 +2856,15 @@
               "url": "https://education.github.com/pack",
               "badge": "🎁 Student Pack",
               "level": "intermediate"
+            },
+            {
+              "title": "Discretica: Interactive Discrete Mathematics Practice",
+              "type": "Practice",
+              "language": "English",
+              "url": "https://discretica.app/",
+              "badge": "Discretica • Free starter practice",
+              "level": "advanced",
+              "addedOn": "2026-12-17"
             }
           ]
         }
@@ -3365,6 +3392,15 @@
               "language": "English",
               "url": "https://aem.cast.org/get-started/resources",
               "badge": "AEM Center at CAST",
+              "level": "intermediate",
+              "addedOn": "2026-12-17"
+            },
+            {
+              "title": "AEM Center: Accessible Learning Video Takeaways",
+              "type": "Video",
+              "language": "English",
+              "url": "https://aem.cast.org/get-started/aem-takeaways",
+              "badge": "AEM Center at CAST • Videos",
               "level": "intermediate",
               "addedOn": "2026-12-17"
             }
