@@ -766,9 +766,16 @@ function updateStats() {
     }
 
     const subjects = allData.categories.reduce((sum, category) => sum + category.subjects.length, 0);
-    const resources = allData.categories.reduce((sum, category) => {
-        return sum + category.subjects.reduce((topicSum, subject) => topicSum + subject.topics.length, 0);
-    }, 0);
+    const resourceUrls = new Set();
+    allData.categories.forEach(category => {
+        category.subjects.forEach(subject => {
+            subject.topics.forEach(topic => {
+                const url = String(topic.url || '').trim();
+                if (url) resourceUrls.add(url);
+            });
+        });
+    });
+    const resources = resourceUrls.size;
 
     subjectCount.textContent = String(subjects);
     resourceCount.textContent = String(resources);
