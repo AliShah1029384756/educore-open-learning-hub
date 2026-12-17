@@ -1613,6 +1613,10 @@ function showTopicModal(subjectName, category, topicsOverride = null) {
                         <i class="fas fa-flag" aria-hidden="true"></i>
                         Report link
                     </a>
+                    <button type="button" class="topic-link topic-copy-btn" data-copy-url="${topic.url}">
+                        <i class="fas fa-copy" aria-hidden="true"></i>
+                        Copy link
+                    </button>
                     <button type="button" class="bookmark-btn ${marked ? 'bookmarked' : ''}" data-topic-id="${topicId}" aria-label="${marked ? 'Remove bookmark' : 'Save bookmark'}">
                         ${marked ? '<i class="fas fa-heart"></i>' : '<i class="far fa-heart"></i>'}
                     </button>
@@ -1649,6 +1653,19 @@ function showTopicModal(subjectName, category, topicsOverride = null) {
             </section>
         `;
     }
+
+    modalTopics.querySelectorAll('.topic-copy-btn').forEach(button => {
+        button.addEventListener('click', async event => {
+            event.preventDefault();
+            event.stopPropagation();
+            try {
+                await navigator.clipboard.writeText(button.dataset.copyUrl);
+                showToast('Resource link copied');
+            } catch {
+                showToast('Copy is unavailable in this browser');
+            }
+        });
+    });
 
     modalTopics.querySelectorAll('.bookmark-btn').forEach(button => {
         button.addEventListener('click', event => {
