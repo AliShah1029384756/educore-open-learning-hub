@@ -969,6 +969,15 @@
               "url": "https://www.geeksforgeeks.org/c-plus-plus/",
               "badge": "📖 PF Notes",
               "level": "intermediate"
+            },
+            {
+              "title": "Data Structures Basics — GeeksforGeeks",
+              "type": "Read",
+              "language": "English",
+              "url": "https://www.geeksforgeeks.org/dsa/introduction-to-dsa/",
+              "badge": "📘 GeeksforGeeks",
+              "level": "intermediate",
+              "addedOn": "2026-12-18"
             }
           ]
         },
@@ -1661,6 +1670,15 @@
               "url": "https://see.stanford.edu/Course",
               "badge": "📖 Stanford",
               "level": "advanced"
+            },
+            {
+              "title": "Operating System Concepts — Practice Exercises (10th Edition)",
+              "type": "Practice",
+              "language": "English",
+              "url": "https://codex.cs.yale.edu/avi/os-book/OS10/regular-exercises/index-exer.html",
+              "badge": "🧠 OS Textbook Exercises",
+              "level": "advanced",
+              "addedOn": "2026-12-18"
             }
           ]
         },
@@ -2832,6 +2850,15 @@
               "url": "https://www.savemyexams.com/",
               "badge": "📖 Revision",
               "level": "intermediate"
+            },
+            {
+              "title": "Zainematics — O/A-Level Mathematics Lessons",
+              "type": "Video",
+              "language": "Urdu/English",
+              "url": "https://www.youtube.com/@ZAINEMATICS",
+              "badge": "🎥 Zainematics",
+              "level": "intermediate",
+              "addedOn": "2026-12-18"
             }
           ]
         },
@@ -2877,6 +2904,15 @@
               "url": "https://www.savemyexams.com/",
               "badge": "📖 Revision",
               "level": "intermediate"
+            },
+            {
+              "title": "FreeScienceLessons — GCSE Science Video Lessons",
+              "type": "Video",
+              "language": "English",
+              "url": "https://www.youtube.com/@Freesciencelessons",
+              "badge": "🎥 FreeScienceLessons",
+              "level": "intermediate",
+              "addedOn": "2026-12-18"
             }
           ]
         },
