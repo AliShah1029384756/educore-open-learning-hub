@@ -648,7 +648,7 @@ function inferLevel(categoryId, subjectName = '', topicTitle = '', explicitLevel
     if (['beginner', 'intermediate', 'advanced'].includes(String(explicitLevel).toLowerCase())) return String(explicitLevel).toLowerCase();
     const merged = `${categoryId} ${subjectName} ${topicTitle}`.toLowerCase();
 
-    if (categoryId === 'school' || merged.includes('class 9') || merged.includes('class 10') || merged.includes('beginner')) {
+    if (categoryId === 'school' || categoryId === 'primary-middle' || categoryId === 'skills-it' || merged.includes('class 9') || merged.includes('class 10') || merged.includes('beginner')) {
         return 'beginner';
     }
     if (categoryId === 'college' || categoryId === 'entry-test' || categoryId === 'entry-tests' || merged.includes('fsc') || merged.includes('ics') || merged.includes('intermediate')) {
