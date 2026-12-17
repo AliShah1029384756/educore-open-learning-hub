@@ -13,7 +13,7 @@ Historical GitHub snapshots show that the main dataset expanded substantially ov
 | Later expansion | 49 | 397 |
 | Current main dataset at audit | 53 | 423 |
 
-The current supplemental dataset contains 8 subjects and 24 resource entries. The application also contains curated additions in `app.js`; these are merged at runtime and must be included when validating the live totals.
+The current supplemental dataset contains 8 subjects and 24 resource entries. The application also contains curated additions in `app.js`; 15 additional curated subjects (47 resource entries) are added after category-aware merging. The current merged inventory is **79 subject placements and 330 unique resource destinations**.
 
 A historical comparison identified 46 resource entries whose URLs were absent from the current main `data.json` snapshot. They are not restored wholesale: some are generic search-result pages, repeated links, or links that require individual availability and relevance checks. Recovery should prefer direct, reputable resources and preserve the source context.
 
@@ -26,6 +26,7 @@ A historical comparison identified 46 resource entries whose URLs were absent fr
 - Changed homepage totals to load dynamically and count unique resource URLs rather than repeated placements of the same destination.
 - Added a Top Sources section to the Materials Library with official or established resources: eLearn.Punjab, MIT OpenCourseWare, OpenStax, MDN, PhET, Purdue OWL, and Kaggle Learn.
 - Expanded University coverage with engineering, medical/allied health, law/legal research, humanities/social sciences, and additional business resources.
+- Consolidated repeated board-wide PCTB, Sabaq and past-paper links into shared subject hubs; consolidated repeated intermediate-wide notes/past-paper links; consolidated generic university textbook/course/student-pack links. Removed generic repeated entry-test search links and kept the official NTS destination under the NTS track only.
 - Updated the data-format guide to reflect current category identifiers.
 
 ## Curation notes
