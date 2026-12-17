@@ -1088,6 +1088,12 @@ function createWhatsAppShareUrl(title, url) {
     return `https://wa.me/?text=${encodeURIComponent(message)}`;
 }
 
+function escapeChipText(value) {
+    return String(value).replace(/[&<>"']/g, character => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+    })[character]);
+}
+
 function renderActiveFilterChips() {
     const container = document.getElementById('activeFilterChips');
     if (!container) return;
@@ -1101,7 +1107,7 @@ function renderActiveFilterChips() {
     if (activeFilters.level !== 'all') chips.push({ key: 'level', label: `Level: ${activeFilters.level}` });
     const query = searchInput?.value.trim();
     if (query) chips.push({ key: 'search', label: `Search: ${query}` });
-    container.innerHTML = chips.map(chip => `<button class="active-filter-chip" type="button" data-clear-filter="${chip.key}" aria-label="Remove ${chip.label} filter">${chip.label}<span aria-hidden="true"> ×</span></button>`).join('') +
+    container.innerHTML = chips.map(chip => `<button class="active-filter-chip" type="button" data-clear-filter="${escapeChipText(chip.key)}" aria-label="Remove ${escapeChipText(chip.label)} filter">${escapeChipText(chip.label)}<span aria-hidden="true"> ×</span></button>`).join('') +
         (chips.length ? '<button class="clear-all-chips" type="button" data-clear-filter="all">Clear all</button>' : '');
     container.querySelectorAll('[data-clear-filter]').forEach(button => {
         button.addEventListener('click', () => {
