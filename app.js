@@ -429,6 +429,9 @@ document.addEventListener('DOMContentLoaded', async () => {
 
     updateStats();
     restoreDiscoveryStateFromUrl();
+    const hasSharedDiscoveryState = new URLSearchParams(window.location.search).has('cat') || Boolean(searchInput.value.trim());
+    if (hasSharedDiscoveryState) hideFeaturedSection();
+    else showFeaturedSection();
     renderCategories();
     renderFeaturedCategories();
     setupEventListeners();
@@ -641,7 +644,7 @@ function inferLevel(categoryId, subjectName = '', topicTitle = '') {
     if (categoryId === 'school' || merged.includes('class 9') || merged.includes('class 10') || merged.includes('beginner')) {
         return 'beginner';
     }
-    if (categoryId === 'college' || categoryId === 'entry-tests' || merged.includes('fsc') || merged.includes('ics') || merged.includes('intermediate')) {
+    if (categoryId === 'college' || categoryId === 'entry-test' || categoryId === 'entry-tests' || merged.includes('fsc') || merged.includes('ics') || merged.includes('intermediate')) {
         return 'intermediate';
     }
     if (categoryId === 'university' || categoryId === 'research' || merged.includes('advanced') || merged.includes('system design')) {
@@ -899,8 +902,10 @@ function renderCategories() {
         school: '<i class="fas fa-backpack"></i>',
         college: '<i class="fas fa-school"></i>',
         university: '<i class="fas fa-graduation-cap"></i>',
+        'entry-test': '<i class="fas fa-pen"></i>',
         'entry-tests': '<i class="fas fa-pen"></i>',
         'autism-special': '<i class="fas fa-heart"></i>',
+        'special-education': '<i class="fas fa-heart"></i>',
         research: '<i class="fas fa-flask"></i>',
         miscellaneous: '<i class="fas fa-folder"></i>'
     };
