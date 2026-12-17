@@ -48,7 +48,7 @@
     }
 
     function getPreferredTheme() {
-        const savedTheme = localStorage.getItem('theme');
+        const savedTheme = localStorage.getItem('educore_v1_theme') || localStorage.getItem('theme');
         if (savedTheme === 'dark' || savedTheme === 'light') return savedTheme;
 
         const mediaQuery = window.matchMedia
@@ -79,7 +79,7 @@
         if (button) {
             button.addEventListener('click', () => {
                 theme = theme === 'dark' ? 'light' : 'dark';
-                localStorage.setItem('theme', theme);
+                localStorage.setItem('educore_v1_theme', theme);
                 renderTheme();
             });
         }
