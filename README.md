@@ -16,7 +16,7 @@
 
 ## 🌐 Live EduCore
 
-**[Open EduCore](https://alishah1029384756.github.io/educore-open-learning-hub/)**
+**[Open EduCore](https://alishah1029384756.github.io/educore-open-learning-hub/)** · **[Portfolio browser preview](https://alishah1029384756.github.io/AliShah1029384756/demos/educore/)**
 
 **[Learning Paths](https://alishah1029384756.github.io/educore-open-learning-hub/learning-paths.html)** · **[Materials Library](https://alishah1029384756.github.io/educore-open-learning-hub/materials-library.html)** · **[About EduCore](https://alishah1029384756.github.io/educore-open-learning-hub/about.html)**
 
