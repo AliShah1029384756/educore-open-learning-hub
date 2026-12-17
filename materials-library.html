@@ -21,7 +21,18 @@
         .library-stat { padding:1rem; border:1px solid var(--border); border-radius:16px; background:var(--bg-surface); }
         .library-stat strong { display:block; font-size:1.45rem; }
         .library-stat span { color:var(--text-muted); font-size:.82rem; }
-        .library-toolbar { display:flex; gap:.65rem; flex-wrap:wrap; align-items:center; margin:1.5rem 0; }
+        .library-search-panel{max-width:820px;margin:1.5rem auto .8rem;padding:1.15rem;border:1px solid var(--border);border-radius:18px;background:var(--bg-surface);box-shadow:var(--shadow-sm)}
+        .library-search-panel label{display:block;margin-bottom:.55rem;font-weight:850}
+        .library-search-panel label i{color:var(--primary);margin-right:.35rem}
+        .library-search-panel input{width:100%;padding:.95rem 1rem;border:1px solid var(--border);border-radius:13px;background:var(--bg-main);color:var(--text-main);font:inherit}
+        .library-search-panel input:focus{outline:3px solid color-mix(in srgb,var(--primary) 24%,transparent);border-color:var(--primary)}
+        .library-search-panel p{margin:.55rem 0 0;color:var(--text-muted);font-size:.82rem}
+        .library-toolbar { display:flex; gap:.65rem; flex-wrap:wrap; align-items:center; margin:1rem 0; }
+        .library-sort-label{margin-left:auto;color:var(--text-muted);font-size:.85rem;font-weight:700}
+        .section-empty{display:none}
+        .rc-icon{width:36px;height:36px;display:grid;place-items:center;border-radius:11px;background:var(--bg-soft);color:var(--primary)}
+        .rc-level{margin-top:.55rem;color:var(--text-muted);font-size:.72rem}
+        .rc-open{margin-top:.7rem;color:var(--primary);font-size:.8rem;font-weight:850}
         .library-filter { border:1px solid var(--border); border-radius:12px; padding:.65rem .8rem; background:var(--bg-surface); color:var(--text-main); }
         .library-filter.active { border-color:var(--primary); }
         .material-section { margin:2rem 0; }
@@ -58,17 +69,24 @@
 
         <section class="library-stats" aria-label="Library overview">
             <div class="library-stat"><strong>4</strong><span>Material types</span></div>
-            <div class="library-stat"><strong>4</strong><span>Learner stages</span></div>
-            <div class="library-stat"><strong>20+</strong><span>Featured resources</span></div>
+            <div class="library-stat"><strong>4</strong><span>Learning areas</span></div>
+            <div class="library-stat"><strong>19</strong><span>Featured resources</span></div>
             <div class="library-stat"><strong>Free</strong><span>To discover and use</span></div>
         </section>
 
+        <section class="library-search-panel" aria-label="Search the materials library">
+            <label for="librarySearch"><i class="fas fa-magnifying-glass" aria-hidden="true"></i> Search learning materials</label>
+            <input id="librarySearch" type="search" placeholder="Search physics, Python, MDCAT, textbooks..." autocomplete="off">
+            <p id="libraryResultCount" role="status" aria-live="polite">Showing all materials</p>
+        </section>
         <section class="library-toolbar" aria-label="Material filters">
             <strong>Show:</strong>
             <button class="library-filter active" data-filter="all" type="button">All</button>
             <button class="library-filter" data-filter="video" type="button">Videos</button>
             <button class="library-filter" data-filter="reading" type="button">Reading</button>
             <button class="library-filter" data-filter="practice" type="button">Practice</button>
+            <label class="library-sort-label" for="librarySort">Sort</label>
+            <select id="librarySort" class="library-filter"><option value="default">Recommended</option><option value="az">A–Z</option></select>
         </section>
 
         <div class="library-note"><i class="fas fa-circle-info"></i> EduCore links to external resources. Availability and content on those sites can change, so the library is periodically curated and cleaned.</div>
@@ -123,20 +141,85 @@
 <script src="site-shell.js"></script>
 <script>
 (() => {
-    const buttons = document.querySelectorAll('.library-filter');
-    const cards = document.querySelectorAll('.resource-card');
+    const buttons = [...document.querySelectorAll('.library-filter[data-filter]')];
+    const cards = [...document.querySelectorAll('.resource-card')];
+    const sections = [...document.querySelectorAll('.material-section')];
     const empty = document.getElementById('emptyLibrary');
-    buttons.forEach(button => button.addEventListener('click', () => {
-        const filter = button.dataset.filter;
-        buttons.forEach(item => item.classList.toggle('active', item === button));
+    const search = document.getElementById('librarySearch');
+    const count = document.getElementById('libraryResultCount');
+    const sort = document.getElementById('librarySort');
+    let activeType = 'all';
+
+    cards.forEach(card => {
+        const title = card.querySelector('.rc-title')?.textContent || 'Learning resource';
+        const type = card.dataset.type || 'reading';
+        const icon = type === 'video' ? 'fa-circle-play' : type === 'practice' ? 'fa-laptop-code' : 'fa-book-open';
+        const iconNode = document.createElement('span');
+        iconNode.className = 'rc-icon';
+        iconNode.innerHTML = '<i class="fas ' + icon + '" aria-hidden="true"></i>';
+        card.prepend(iconNode);
+
+        const level = card.closest('.material-section')?.querySelector('h2')?.textContent || 'All levels';
+        const levelNode = document.createElement('span');
+        levelNode.className = 'rc-level';
+        levelNode.textContent = level;
+        card.append(levelNode);
+
+        const openLabel = document.createElement('span');
+        openLabel.className = 'rc-open';
+        openLabel.textContent = 'Open resource ↗';
+        card.append(openLabel);
+        card.setAttribute('aria-label', 'Open ' + title + ' in a new tab');
+    });
+
+    function applyFilters() {
+        const query = (search?.value || '').trim().toLowerCase();
         let visible = 0;
         cards.forEach(card => {
-            const show = filter === 'all' || card.dataset.type === filter;
+            const searchable = [
+                card.querySelector('.rc-title')?.textContent,
+                card.querySelector('.rc-desc')?.textContent,
+                card.querySelector('.rc-lang')?.textContent,
+                card.closest('.material-section')?.querySelector('h2')?.textContent,
+                card.closest('.material-section')?.querySelector('p')?.textContent
+            ].join(' ').toLowerCase();
+            const typeMatch = activeType === 'all' || card.dataset.type === activeType;
+            const searchMatch = !query || searchable.includes(query);
+            const show = typeMatch && searchMatch;
             card.classList.toggle('hidden', !show);
             if (show) visible++;
         });
+
+        sections.forEach(section => {
+            const hasVisibleCard = [...section.querySelectorAll('.resource-card')].some(card => !card.classList.contains('hidden'));
+            section.classList.toggle('section-empty', !hasVisibleCard);
+        });
         empty.classList.toggle('show', visible === 0);
+        count.textContent = query ? visible + ' result' + (visible === 1 ? '' : 's') + ' for “' + query + '”' : 'Showing ' + visible + ' learning materials';
+
+        if (sort?.value === 'az') {
+            sections.forEach(section => {
+                section.querySelectorAll('.resource-grid').forEach(grid => {
+                    [...grid.querySelectorAll('.resource-card')]
+                        .sort((a, b) => a.querySelector('.rc-title').textContent.localeCompare(b.querySelector('.rc-title').textContent))
+                        .forEach(card => grid.append(card));
+                });
+            });
+        }
+    }
+
+    buttons.forEach(button => button.addEventListener('click', () => {
+        activeType = button.dataset.filter;
+        buttons.forEach(item => {
+            const active = item === button;
+            item.classList.toggle('active', active);
+            item.setAttribute('aria-pressed', String(active));
+        });
+        applyFilters();
     }));
+    search?.addEventListener('input', applyFilters);
+    sort?.addEventListener('change', applyFilters);
+    applyFilters();
 })();
 </script>
 </body>
