@@ -18,7 +18,7 @@ function writeAppSetting(key, value) {
     try { localStorage.setItem(`educore_v1_${key}`, value); } catch {}
 }
 let currentTheme = readAppSetting('theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-let languageMode = readAppSetting('ui-language') || 'bilingual';
+let languageMode = readAppSetting('ui-language') || 'english';
 let isFirstLoad = true;
 let showAllTracks = false;
 let searchDebounceTimer = null;
