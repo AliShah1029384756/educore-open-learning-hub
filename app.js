@@ -902,10 +902,10 @@ function toggleTheme() {
 
     if (currentTheme === 'dark') {
         htmlElement.setAttribute('data-theme', 'dark');
-        themeToggle.innerHTML = '<i class="fas fa-moon"></i>';
+        if (themeToggle) themeToggle.innerHTML = '<i class="fas fa-moon"></i>';
     } else {
         htmlElement.removeAttribute('data-theme');
-        themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
+        if (themeToggle) themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
     }
 }
 
@@ -1689,6 +1689,7 @@ function scrollToContent() {
 function closeSidebar() {
     sidebar.classList.remove('open');
     sidebarOverlay.classList.remove('active');
+    if (hamburgerMenu) hamburgerMenu.setAttribute('aria-expanded', 'false');
 
     if (!topicModal.classList.contains('active')) {
         setBodyLocked(false);
@@ -1698,6 +1699,7 @@ function closeSidebar() {
 function openSidebar() {
     sidebar.classList.add('open');
     sidebarOverlay.classList.add('active');
+    if (hamburgerMenu) hamburgerMenu.setAttribute('aria-expanded', 'true');
     setBodyLocked(true);
 }
 
