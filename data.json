@@ -2737,6 +2737,13 @@
               "language": "English",
               "url": "https://www.khanacademy.org/khan-academy-kids",
               "badge": "🎥 Early Learning"
+            },
+            {
+              "title": "eLearn.Punjab Official Digital Textbooks",
+              "type": "Read",
+              "language": "Urdu/English",
+              "url": "https://www.elearn.gov.pk/",
+              "badge": "Official • PITB"
             }
           ]
         },
@@ -2784,6 +2791,13 @@
               "language": "English",
               "url": "https://www.khanacademy.org/khan-academy-kids",
               "badge": "🎥 Early Learning"
+            },
+            {
+              "title": "eLearn.Punjab Science Textbooks & Learning Media",
+              "type": "Read",
+              "language": "Urdu/English",
+              "url": "https://www.elearn.gov.pk/",
+              "badge": "Official • PITB"
             }
           ]
         },
@@ -3069,6 +3083,13 @@
               "language": "English",
               "url": "https://www.savemyexams.com/",
               "badge": "📖 Revision"
+            },
+            {
+              "title": "Cambridge International Resource Centre",
+              "type": "Read",
+              "language": "English",
+              "url": "https://www.cambridgeinternational.org/resource-centre/",
+              "badge": "Official • Cambridge"
             }
           ]
         }
