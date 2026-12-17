@@ -762,10 +762,10 @@ function initializeTheme() {
 
     if (currentTheme === 'dark') {
         htmlElement.setAttribute('data-theme', 'dark');
-        themeToggle.innerHTML = '<i class="fas fa-moon"></i>';
+        if (themeToggle) themeToggle.innerHTML = '<i class="fas fa-moon"></i>';
     } else {
         htmlElement.removeAttribute('data-theme');
-        themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
+        if (themeToggle) themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
     }
 }
 
@@ -1817,7 +1817,7 @@ function setupEventListeners() {
         }
     });
 
-    themeToggle.addEventListener('click', toggleTheme);
+    if (themeToggle) themeToggle.addEventListener('click', toggleTheme);
 
     if (languageToggle) {
         languageToggle.addEventListener('click', toggleLanguageMode);
