@@ -21,6 +21,7 @@ jobs:
           python - <<'PY'
           import json
           import sys
+          from datetime import date
           from pathlib import Path
           from urllib.parse import urlparse
 
@@ -32,7 +33,8 @@ jobs:
           topic_count = 0
           category_ids = set()
           allowed_types = {'Video', 'Read', 'Practice'}
-          allowed_languages = {'English', 'Urdu', 'Urdu/English', 'English/Urdu', 'Arabic'}
+          allowed_languages = {'English', 'Urdu', 'Urdu/English', 'English/Urdu', 'Arabic', 'Hindi', 'Hindi/Urdu', 'Music/Visual'}
+          allowed_levels = {'beginner', 'intermediate', 'advanced'}
 
           def add_error(message):
               errors.append(message)
@@ -117,6 +119,17 @@ jobs:
 
                           if resource_type not in allowed_types:
                               add_error(f'{path}: unsupported type {resource_type!r} for {title!r}')
+
+                          level = str(topic.get('level', '')).strip().lower()
+                          if level and level not in allowed_levels:
+                              add_error(f'{path}: unsupported level {level!r} for {title!r}')
+
+                          added_on = str(topic.get('addedOn', '')).strip()
+                          if added_on:
+                              try:
+                                  date.fromisoformat(added_on)
+                              except ValueError:
+                                  add_error(f'{path}: addedOn must use YYYY-MM-DD for {title!r}')
 
                           if language and language not in allowed_languages:
                               warnings.append(f'{path}: review language {language!r} for {title!r}')
