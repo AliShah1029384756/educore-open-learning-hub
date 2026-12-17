@@ -13,9 +13,9 @@ Historical GitHub snapshots show that the main dataset expanded substantially ov
 | Later expansion | 49 | 397 |
 | Current main dataset at audit | 53 | 423 |
 
-The current supplemental dataset contains 8 subjects and 24 resource entries. The application also contains curated additions in `app.js`; 15 additional curated subjects (47 resource entries) are added after category-aware merging. The current merged inventory is **79 subject placements and 330 unique resource destinations**.
+The current supplemental dataset contains 8 subjects and 24 resource entries. The application also contains curated additions in `app.js`; 15 additional curated subjects (47 resource entries) are added after category-aware merging. The current merged inventory is **79 subject placements and 334 unique resource destinations**.
 
-A historical comparison identified 46 resource entries whose URLs were absent from the current main `data.json` snapshot. They are not restored wholesale: some are generic search-result pages, repeated links, or links that require individual availability and relevance checks. Recovery should prefer direct, reputable resources and preserve the source context.
+A historical comparison identified 46 resource entries whose URLs were absent from the current main `data.json` snapshot; 45 historical entries remain absent from the current merged inventory after this recovery pass. Four suitable historical learning resources have been recovered or replaced with current authoritative destinations: GeeksforGeeks DSA, the Yale-hosted Operating System Concepts exercises, Zainematics mathematics lessons, and FreeScienceLessons science videos. The remaining historical links are not restored wholesale: some are generic search-result pages, repeated links, or links that require individual availability and relevance checks. Recovery should prefer direct, reputable resources and preserve the source context.
 
 ## Changes in this implementation branch
 
