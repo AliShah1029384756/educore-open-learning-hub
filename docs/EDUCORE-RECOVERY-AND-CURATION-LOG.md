@@ -47,7 +47,7 @@ A historical comparison identified 46 resource entries whose URLs were absent fr
 
 ## Follow-up improvements — 2026-12-18
 
-- Expanded the IT & Digital Skills persona from two broad curated subjects to eight focused learning subjects covering web development, programming, data analysis, cybersecurity, cloud/DevOps, AI literacy, freelancing, and productivity. Each new track has four starter destinations.
+- Expanded the IT & Digital Skills persona from two broad curated subjects to eight focused learning subjects covering web development, programming, data analysis, cybersecurity, cloud/DevOps, AI literacy, freelancing, and productivity. Each new track now has at least five starter destinations, matching the hub's minimum-content threshold.
 - Added two further learning destinations to each of the 18 University subjects, covering core texts, official documentation, open courseware, practical exercises, and Pakistan's federal legal information portal where relevant.
 - Added a dedicated IT & Digital Skills learning path with a four-step beginner progression.
 - Centralized the repeated PapaCambridge archive destination under one Cambridge archive subject and the repeated Punjab University archive destination under one commerce/arts archive subject. Subject-specific past-paper links remain in their relevant subjects.
