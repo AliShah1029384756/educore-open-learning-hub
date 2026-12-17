@@ -832,6 +832,7 @@ main {
 .category-card.autism::before { background: #10b981; }
 .category-card.research::before { background: #ef4444; }
 .category-card.misc::before { background: #8b5cf6; }
+.category-card.skills::before { background: #0ea5e9; }
 
 .category-card:hover {
 	transform: translateY(-4px);
@@ -1639,3 +1640,18 @@ select:focus-visible,
 .active-filter-chip,.clear-all-chips{display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--border);border-radius:999px;padding:.35rem .7rem;background:var(--bg-surface);color:var(--text-soft);font-size:.76rem;font-weight:750;cursor:pointer}
 .active-filter-chip:hover{border-color:var(--primary);color:var(--primary)}
 .clear-all-chips{border-color:transparent;background:var(--bg-soft);color:var(--primary)}
+
+
+/* Goal-based entry points for first-time EduCore visitors */
+.persona-section { margin: 1.5rem 0 2rem; }
+.persona-heading { display:flex; justify-content:space-between; align-items:end; gap:1rem; margin-bottom:1rem; }
+.persona-heading h2 { margin:.25rem 0 .45rem; font-size:clamp(1.35rem,2.4vw,1.8rem); }
+.persona-heading p:not(.mission-label) { margin:0; max-width:720px; color:var(--text-soft); }
+.persona-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.8rem; }
+.persona-card { display:flex; flex-direction:column; gap:.45rem; min-height:150px; padding:1rem; border:1px solid var(--border); border-radius:16px; background:var(--bg-surface); color:var(--text-main); text-decoration:none; box-shadow:var(--shadow-sm); transition:transform .18s ease,border-color .18s ease; }
+.persona-card:hover,.persona-card:focus-visible { transform:translateY(-2px); border-color:var(--primary); outline:none; }
+.persona-icon { font-size:1.45rem; }
+.persona-title { font-weight:850; }
+.persona-copy { color:var(--text-soft); font-size:.83rem; line-height:1.45; }
+@media(max-width:900px){.persona-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:480px){.persona-grid{grid-template-columns:1fr 1fr;gap:.55rem}.persona-card{min-height:155px;padding:.8rem}.persona-copy{font-size:.78rem}}

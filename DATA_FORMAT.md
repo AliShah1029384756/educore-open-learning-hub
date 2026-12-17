@@ -83,7 +83,7 @@ Category IDs should be:
 - stable
 - composed of letters, numbers, hyphens or underscores
 
-Examples: `school`, `college`, `university`, `entry-tests`, `autism-special`.
+Current EduCore examples: `primary-middle`, `school`, `college`, `entry-test`, `university`, `commerce-arts`, `cambridge`, `special-education`, and `skills-it`.
 
 ## Curation Rules
 

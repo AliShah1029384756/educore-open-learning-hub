@@ -66,30 +66,6 @@
               "level": "beginner"
             },
             {
-              "title": "PCTB Physics Textbook (Punjab Board PDF)",
-              "type": "Read",
-              "language": "Urdu/English",
-              "url": "https://pctb.punjab.gov.pk/E-Books",
-              "badge": "📖 Textbook",
-              "level": "beginner"
-            },
-            {
-              "title": "Punjab Board Past Papers Hub (All Subjects)",
-              "type": "Practice",
-              "language": "Urdu/English",
-              "url": "https://www.ilmkidunya.com/past-papers/",
-              "badge": "📝 Board Hub",
-              "level": "beginner"
-            },
-            {
-              "title": "Sabaq Foundation Learning Portal",
-              "type": "Video",
-              "language": "Urdu",
-              "url": "https://sabaq.pk",
-              "badge": "🎥 Sabaq",
-              "level": "beginner"
-            },
-            {
               "title": "Physics Wallah Basics Playlist",
               "type": "Video",
               "language": "Hindi/Urdu",
@@ -156,30 +132,6 @@
               "language": "English",
               "url": "https://phet.colorado.edu/en/simulations/filter?subjects=chemistry",
               "badge": "🔬 Labs",
-              "level": "beginner"
-            },
-            {
-              "title": "Punjab Board Past Papers Hub (All Subjects)",
-              "type": "Practice",
-              "language": "Urdu/English",
-              "url": "https://www.ilmkidunya.com/past-papers/",
-              "badge": "📝 Board Hub",
-              "level": "beginner"
-            },
-            {
-              "title": "Sabaq Foundation Learning Portal",
-              "type": "Video",
-              "language": "Urdu",
-              "url": "https://sabaq.pk",
-              "badge": "🎥 Sabaq",
-              "level": "beginner"
-            },
-            {
-              "title": "PCTB Official eBooks Repository",
-              "type": "Read",
-              "language": "Urdu/English",
-              "url": "https://pctb.punjab.gov.pk/E-Books",
-              "badge": "📖 Official Books",
               "level": "beginner"
             },
             {
@@ -252,30 +204,6 @@
               "level": "beginner"
             },
             {
-              "title": "Punjab Board Past Papers Hub (All Subjects)",
-              "type": "Practice",
-              "language": "Urdu/English",
-              "url": "https://www.ilmkidunya.com/past-papers/",
-              "badge": "📝 Board Hub",
-              "level": "beginner"
-            },
-            {
-              "title": "Sabaq Foundation Learning Portal",
-              "type": "Video",
-              "language": "Urdu",
-              "url": "https://sabaq.pk",
-              "badge": "🎥 Sabaq",
-              "level": "beginner"
-            },
-            {
-              "title": "PCTB Official eBooks Repository",
-              "type": "Read",
-              "language": "Urdu/English",
-              "url": "https://pctb.punjab.gov.pk/E-Books",
-              "badge": "📖 Official Books",
-              "level": "beginner"
-            },
-            {
               "title": "IXL Math Skills Practice",
               "type": "Practice",
               "language": "English",
@@ -337,35 +265,11 @@
               "level": "beginner"
             },
             {
-              "title": "PCTB Biology Textbook (PDF)",
-              "type": "Read",
-              "language": "Urdu/English",
-              "url": "https://pctb.punjab.gov.pk/E-Books",
-              "badge": "📖 Textbook",
-              "level": "beginner"
-            },
-            {
               "title": "Biology Past Papers Punjab Board",
               "type": "Practice",
               "language": "English/Urdu",
               "url": "https://www.ilmkidunya.com/past-papers/9th-class-biology-past-papers/",
               "badge": "📝 Past Papers",
-              "level": "beginner"
-            },
-            {
-              "title": "Punjab Board Past Papers Hub (All Subjects)",
-              "type": "Practice",
-              "language": "Urdu/English",
-              "url": "https://www.ilmkidunya.com/past-papers/",
-              "badge": "📝 Board Hub",
-              "level": "beginner"
-            },
-            {
-              "title": "Sabaq Foundation Learning Portal",
-              "type": "Video",
-              "language": "Urdu",
-              "url": "https://sabaq.pk",
-              "badge": "🎥 Sabaq",
               "level": "beginner"
             },
             {
@@ -430,30 +334,6 @@
               "level": "beginner"
             },
             {
-              "title": "Punjab Board Past Papers Hub (All Subjects)",
-              "type": "Practice",
-              "language": "Urdu/English",
-              "url": "https://www.ilmkidunya.com/past-papers/",
-              "badge": "📝 Board Hub",
-              "level": "beginner"
-            },
-            {
-              "title": "Sabaq Foundation Learning Portal",
-              "type": "Video",
-              "language": "Urdu",
-              "url": "https://sabaq.pk",
-              "badge": "🎥 Sabaq",
-              "level": "beginner"
-            },
-            {
-              "title": "PCTB Official eBooks Repository",
-              "type": "Read",
-              "language": "Urdu/English",
-              "url": "https://pctb.punjab.gov.pk/E-Books",
-              "badge": "📖 Official Books",
-              "level": "beginner"
-            },
-            {
               "title": "Scratch Coding Activities",
               "type": "Practice",
               "language": "English",
@@ -515,30 +395,6 @@
               "level": "beginner"
             },
             {
-              "title": "Punjab Board Past Papers Hub (All Subjects)",
-              "type": "Practice",
-              "language": "Urdu/English",
-              "url": "https://www.ilmkidunya.com/past-papers/",
-              "badge": "📝 Board Hub",
-              "level": "beginner"
-            },
-            {
-              "title": "Sabaq Foundation Learning Portal",
-              "type": "Video",
-              "language": "Urdu",
-              "url": "https://sabaq.pk",
-              "badge": "🎥 Sabaq",
-              "level": "beginner"
-            },
-            {
-              "title": "PCTB Official eBooks Repository",
-              "type": "Read",
-              "language": "Urdu/English",
-              "url": "https://pctb.punjab.gov.pk/E-Books",
-              "badge": "📖 Official Books",
-              "level": "beginner"
-            },
-            {
               "title": "Grammarly Writing Handbook",
               "type": "Read",
               "language": "English",
@@ -589,30 +445,6 @@
               "language": "English/Urdu",
               "url": "https://www.pakistanbix.com/islamiat-mcqs/",
               "badge": "🛠️ MCQs",
-              "level": "beginner"
-            },
-            {
-              "title": "PCTB Islamiat Textbook (PDF)",
-              "type": "Read",
-              "language": "Urdu",
-              "url": "https://pctb.punjab.gov.pk/E-Books",
-              "badge": "📖 Textbook",
-              "level": "beginner"
-            },
-            {
-              "title": "Punjab Board Past Papers Hub (All Subjects)",
-              "type": "Practice",
-              "language": "Urdu/English",
-              "url": "https://www.ilmkidunya.com/past-papers/",
-              "badge": "📝 Board Hub",
-              "level": "beginner"
-            },
-            {
-              "title": "Sabaq Foundation Learning Portal",
-              "type": "Video",
-              "language": "Urdu",
-              "url": "https://sabaq.pk",
-              "badge": "🎥 Sabaq",
               "level": "beginner"
             },
             {
@@ -677,30 +509,6 @@
               "level": "beginner"
             },
             {
-              "title": "Punjab Board Past Papers Hub (All Subjects)",
-              "type": "Practice",
-              "language": "Urdu/English",
-              "url": "https://www.ilmkidunya.com/past-papers/",
-              "badge": "📝 Board Hub",
-              "level": "beginner"
-            },
-            {
-              "title": "Sabaq Foundation Learning Portal",
-              "type": "Video",
-              "language": "Urdu",
-              "url": "https://sabaq.pk",
-              "badge": "🎥 Sabaq",
-              "level": "beginner"
-            },
-            {
-              "title": "PCTB Official eBooks Repository",
-              "type": "Read",
-              "language": "Urdu/English",
-              "url": "https://pctb.punjab.gov.pk/E-Books",
-              "badge": "📖 Official Books",
-              "level": "beginner"
-            },
-            {
               "title": "Federal Board Model Papers",
               "type": "Practice",
               "language": "Urdu/English",
@@ -730,14 +538,6 @@
               "level": "beginner"
             },
             {
-              "title": "Punjab Board Urdu Textbook (PDF)",
-              "type": "Read",
-              "language": "Urdu",
-              "url": "https://pctb.punjab.gov.pk/E-Books",
-              "badge": "📖 Textbook",
-              "level": "beginner"
-            },
-            {
               "title": "Urdu Essay + Letter Writing Guide",
               "type": "Read",
               "language": "Urdu",
@@ -754,28 +554,38 @@
               "level": "beginner"
             },
             {
-              "title": "Punjab Board Past Papers Hub (All Subjects)",
-              "type": "Practice",
-              "language": "Urdu/English",
-              "url": "https://www.ilmkidunya.com/past-papers/",
-              "badge": "📝 Board Hub",
-              "level": "beginner"
-            },
-            {
-              "title": "Sabaq Foundation Learning Portal",
-              "type": "Video",
-              "language": "Urdu",
-              "url": "https://sabaq.pk",
-              "badge": "🎥 Sabaq",
-              "level": "beginner"
-            },
-            {
               "title": "Grammarly Writing Handbook",
               "type": "Read",
               "language": "English",
               "url": "https://www.grammarly.com/blog/",
               "badge": "📖 Writing",
               "level": "beginner"
+            }
+          ]
+        },
+        {
+          "subjectName": "Board-Wide Textbooks & Past Papers",
+          "topics": [
+            {
+              "title": "Punjab Curriculum & Textbook Board — Official E-Books",
+              "type": "Read",
+              "language": "Urdu/English",
+              "url": "https://pctb.punjab.gov.pk/E-Books",
+              "badge": "📚 PCTB Official"
+            },
+            {
+              "title": "Punjab Board Past Papers Hub — All Subjects",
+              "type": "Practice",
+              "language": "Urdu/English",
+              "url": "https://www.ilmkidunya.com/past-papers/",
+              "badge": "📝 Past Papers"
+            },
+            {
+              "title": "Sabaq Foundation — Learning Portal",
+              "type": "Video",
+              "language": "Urdu",
+              "url": "https://sabaq.pk",
+              "badge": "🎥 Sabaq"
             }
           ]
         }
@@ -842,30 +652,6 @@
               "language": "English",
               "url": "https://www.pakistanbix.com/physics-mcqs/",
               "badge": "🛠️ MCQs",
-              "level": "intermediate"
-            },
-            {
-              "title": "Inter Part 1/2 Past Papers Mega Index",
-              "type": "Practice",
-              "language": "Urdu/English",
-              "url": "https://www.ilmkidunya.com/past-papers/intermediate-past-papers.aspx",
-              "badge": "📝 Inter Papers",
-              "level": "intermediate"
-            },
-            {
-              "title": "KIPS Notes and Study Resources Guide",
-              "type": "Read",
-              "language": "Urdu/English",
-              "url": "https://www.ilmkidunya.com/study-resources/",
-              "badge": "📖 Study Resources",
-              "level": "intermediate"
-            },
-            {
-              "title": "One-Day Before Exam Revision Tips",
-              "type": "Read",
-              "language": "Urdu/English",
-              "url": "https://www.ilmkidunya.com/articles/",
-              "badge": "📌 Exam Tips",
               "level": "intermediate"
             },
             {
@@ -946,30 +732,6 @@
               "level": "intermediate"
             },
             {
-              "title": "Inter Part 1/2 Past Papers Mega Index",
-              "type": "Practice",
-              "language": "Urdu/English",
-              "url": "https://www.ilmkidunya.com/past-papers/intermediate-past-papers.aspx",
-              "badge": "📝 Inter Papers",
-              "level": "intermediate"
-            },
-            {
-              "title": "KIPS Notes and Study Resources Guide",
-              "type": "Read",
-              "language": "Urdu/English",
-              "url": "https://www.ilmkidunya.com/study-resources/",
-              "badge": "📖 Study Resources",
-              "level": "intermediate"
-            },
-            {
-              "title": "One-Day Before Exam Revision Tips",
-              "type": "Read",
-              "language": "Urdu/English",
-              "url": "https://www.ilmkidunya.com/articles/",
-              "badge": "📌 Exam Tips",
-              "level": "intermediate"
-            },
-            {
               "title": "Topical MCQs for Entry Test Linkage",
               "type": "Practice",
               "language": "English",
@@ -1044,30 +806,6 @@
               "language": "English",
               "url": "https://www.khanacademy.org/math",
               "badge": "🛠️ Practice",
-              "level": "intermediate"
-            },
-            {
-              "title": "Inter Part 1/2 Past Papers Mega Index",
-              "type": "Practice",
-              "language": "Urdu/English",
-              "url": "https://www.ilmkidunya.com/past-papers/intermediate-past-papers.aspx",
-              "badge": "📝 Inter Papers",
-              "level": "intermediate"
-            },
-            {
-              "title": "KIPS Notes and Study Resources Guide",
-              "type": "Read",
-              "language": "Urdu/English",
-              "url": "https://www.ilmkidunya.com/study-resources/",
-              "badge": "📖 Study Resources",
-              "level": "intermediate"
-            },
-            {
-              "title": "One-Day Before Exam Revision Tips",
-              "type": "Read",
-              "language": "Urdu/English",
-              "url": "https://www.ilmkidunya.com/articles/",
-              "badge": "📌 Exam Tips",
               "level": "intermediate"
             },
             {
@@ -1148,30 +886,6 @@
               "level": "intermediate"
             },
             {
-              "title": "Inter Part 1/2 Past Papers Mega Index",
-              "type": "Practice",
-              "language": "Urdu/English",
-              "url": "https://www.ilmkidunya.com/past-papers/intermediate-past-papers.aspx",
-              "badge": "📝 Inter Papers",
-              "level": "intermediate"
-            },
-            {
-              "title": "KIPS Notes and Study Resources Guide",
-              "type": "Read",
-              "language": "Urdu/English",
-              "url": "https://www.ilmkidunya.com/study-resources/",
-              "badge": "📖 Study Resources",
-              "level": "intermediate"
-            },
-            {
-              "title": "One-Day Before Exam Revision Tips",
-              "type": "Read",
-              "language": "Urdu/English",
-              "url": "https://www.ilmkidunya.com/articles/",
-              "badge": "📌 Exam Tips",
-              "level": "intermediate"
-            },
-            {
               "title": "Topical MCQs for Entry Test Linkage",
               "type": "Practice",
               "language": "English",
@@ -1241,30 +955,6 @@
               "level": "intermediate"
             },
             {
-              "title": "Inter Part 1/2 Past Papers Mega Index",
-              "type": "Practice",
-              "language": "Urdu/English",
-              "url": "https://www.ilmkidunya.com/past-papers/intermediate-past-papers.aspx",
-              "badge": "📝 Inter Papers",
-              "level": "intermediate"
-            },
-            {
-              "title": "KIPS Notes and Study Resources Guide",
-              "type": "Read",
-              "language": "Urdu/English",
-              "url": "https://www.ilmkidunya.com/study-resources/",
-              "badge": "📖 Study Resources",
-              "level": "intermediate"
-            },
-            {
-              "title": "One-Day Before Exam Revision Tips",
-              "type": "Read",
-              "language": "Urdu/English",
-              "url": "https://www.ilmkidunya.com/articles/",
-              "badge": "📌 Exam Tips",
-              "level": "intermediate"
-            },
-            {
               "title": "C++ Practice Problems (HackerRank)",
               "type": "Practice",
               "language": "English",
@@ -1279,6 +969,15 @@
               "url": "https://www.geeksforgeeks.org/c-plus-plus/",
               "badge": "📖 PF Notes",
               "level": "intermediate"
+            },
+            {
+              "title": "Data Structures Basics — GeeksforGeeks",
+              "type": "Read",
+              "language": "English",
+              "url": "https://www.geeksforgeeks.org/dsa/introduction-to-dsa/",
+              "badge": "📘 GeeksforGeeks",
+              "level": "intermediate",
+              "addedOn": "2026-12-18"
             }
           ]
         },
@@ -1323,30 +1022,6 @@
               "language": "English/Urdu",
               "url": "https://www.ilmkidunya.com/past-papers/icom-part-1-accounting-past-papers/",
               "badge": "📝 Past Papers",
-              "level": "intermediate"
-            },
-            {
-              "title": "Inter Part 1/2 Past Papers Mega Index",
-              "type": "Practice",
-              "language": "Urdu/English",
-              "url": "https://www.ilmkidunya.com/past-papers/intermediate-past-papers.aspx",
-              "badge": "📝 Inter Papers",
-              "level": "intermediate"
-            },
-            {
-              "title": "KIPS Notes and Study Resources Guide",
-              "type": "Read",
-              "language": "Urdu/English",
-              "url": "https://www.ilmkidunya.com/study-resources/",
-              "badge": "📖 Study Resources",
-              "level": "intermediate"
-            },
-            {
-              "title": "One-Day Before Exam Revision Tips",
-              "type": "Read",
-              "language": "Urdu/English",
-              "url": "https://www.ilmkidunya.com/articles/",
-              "badge": "📌 Exam Tips",
               "level": "intermediate"
             },
             {
@@ -1403,30 +1078,6 @@
               "level": "intermediate"
             },
             {
-              "title": "Inter Part 1/2 Past Papers Mega Index",
-              "type": "Practice",
-              "language": "Urdu/English",
-              "url": "https://www.ilmkidunya.com/past-papers/intermediate-past-papers.aspx",
-              "badge": "📝 Inter Papers",
-              "level": "intermediate"
-            },
-            {
-              "title": "KIPS Notes and Study Resources Guide",
-              "type": "Read",
-              "language": "Urdu/English",
-              "url": "https://www.ilmkidunya.com/study-resources/",
-              "badge": "📖 Study Resources",
-              "level": "intermediate"
-            },
-            {
-              "title": "One-Day Before Exam Revision Tips",
-              "type": "Read",
-              "language": "Urdu/English",
-              "url": "https://www.ilmkidunya.com/articles/",
-              "badge": "📌 Exam Tips",
-              "level": "intermediate"
-            },
-            {
               "title": "Investopedia Finance Basics",
               "type": "Read",
               "language": "English",
@@ -1470,30 +1121,6 @@
               "url": "https://www.ilmkidunya.com/past-papers/fsc-part-1-islamiat-past-papers/",
               "badge": "📝 Past Papers",
               "level": "intermediate"
-            },
-            {
-              "title": "Inter Part 1/2 Past Papers Mega Index",
-              "type": "Practice",
-              "language": "Urdu/English",
-              "url": "https://www.ilmkidunya.com/past-papers/intermediate-past-papers.aspx",
-              "badge": "📝 Inter Papers",
-              "level": "intermediate"
-            },
-            {
-              "title": "KIPS Notes and Study Resources Guide",
-              "type": "Read",
-              "language": "Urdu/English",
-              "url": "https://www.ilmkidunya.com/study-resources/",
-              "badge": "📖 Study Resources",
-              "level": "intermediate"
-            },
-            {
-              "title": "One-Day Before Exam Revision Tips",
-              "type": "Read",
-              "language": "Urdu/English",
-              "url": "https://www.ilmkidunya.com/articles/",
-              "badge": "📌 Exam Tips",
-              "level": "intermediate"
             }
           ]
         },
@@ -1522,30 +1149,6 @@
               "language": "English/Urdu",
               "url": "https://www.pakistanbix.com/pakistan-studies-mcqs/",
               "badge": "🛠️ MCQs",
-              "level": "intermediate"
-            },
-            {
-              "title": "Inter Part 1/2 Past Papers Mega Index",
-              "type": "Practice",
-              "language": "Urdu/English",
-              "url": "https://www.ilmkidunya.com/past-papers/intermediate-past-papers.aspx",
-              "badge": "📝 Inter Papers",
-              "level": "intermediate"
-            },
-            {
-              "title": "KIPS Notes and Study Resources Guide",
-              "type": "Read",
-              "language": "Urdu/English",
-              "url": "https://www.ilmkidunya.com/study-resources/",
-              "badge": "📖 Study Resources",
-              "level": "intermediate"
-            },
-            {
-              "title": "One-Day Before Exam Revision Tips",
-              "type": "Read",
-              "language": "Urdu/English",
-              "url": "https://www.ilmkidunya.com/articles/",
-              "badge": "📌 Exam Tips",
               "level": "intermediate"
             }
           ]
@@ -1576,30 +1179,32 @@
               "url": "https://www.ilmkidunya.com/past-papers/fsc-part-1-urdu-past-papers/",
               "badge": "📝 Past Papers",
               "level": "intermediate"
-            },
+            }
+          ]
+        },
+        {
+          "subjectName": "Intermediate Board-Wide Study & Exam Resources",
+          "topics": [
             {
-              "title": "Inter Part 1/2 Past Papers Mega Index",
+              "title": "Intermediate Part I & II Past Papers — All Subjects",
               "type": "Practice",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/past-papers/intermediate-past-papers.aspx",
-              "badge": "📝 Inter Papers",
-              "level": "intermediate"
+              "badge": "📝 Past Papers"
             },
             {
-              "title": "KIPS Notes and Study Resources Guide",
+              "title": "Intermediate Study Resources & Notes",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/study-resources/",
-              "badge": "📖 Study Resources",
-              "level": "intermediate"
+              "badge": "📚 Study Resources"
             },
             {
-              "title": "One-Day Before Exam Revision Tips",
+              "title": "Exam Preparation & Revision Articles",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/articles/",
-              "badge": "📌 Exam Tips",
-              "level": "intermediate"
+              "badge": "✍️ Revision"
             }
           ]
         }
@@ -1677,22 +1282,6 @@
               "level": "intermediate"
             },
             {
-              "title": "Official Announcements and Dates",
-              "type": "Read",
-              "language": "English",
-              "url": "https://www.nts.org.pk/",
-              "badge": "📅 Official Dates",
-              "level": "intermediate"
-            },
-            {
-              "title": "Preparation Strategy by Toppers",
-              "type": "Read",
-              "language": "Urdu/English",
-              "url": "https://www.youtube.com/results?search_query=mdcat+topper+strategy",
-              "badge": "🎯 Strategy",
-              "level": "intermediate"
-            },
-            {
               "title": "MDCAT Past Paper Discussion Videos",
               "type": "Video",
               "language": "Urdu",
@@ -1743,22 +1332,6 @@
               "language": "English",
               "url": "https://www.gotest.pk/",
               "badge": "⏱️ Timed Mock",
-              "level": "intermediate"
-            },
-            {
-              "title": "Official Announcements and Dates",
-              "type": "Read",
-              "language": "English",
-              "url": "https://www.nts.org.pk/",
-              "badge": "📅 Official Dates",
-              "level": "intermediate"
-            },
-            {
-              "title": "Preparation Strategy by Toppers",
-              "type": "Read",
-              "language": "Urdu/English",
-              "url": "https://www.youtube.com/results?search_query=mdcat+topper+strategy",
-              "badge": "🎯 Strategy",
               "level": "intermediate"
             }
           ]
@@ -1815,14 +1388,6 @@
               "level": "intermediate"
             },
             {
-              "title": "Preparation Strategy by Toppers",
-              "type": "Read",
-              "language": "Urdu/English",
-              "url": "https://www.youtube.com/results?search_query=mdcat+topper+strategy",
-              "badge": "🎯 Strategy",
-              "level": "intermediate"
-            },
-            {
               "title": "Analytical Reasoning Practice Sets",
               "type": "Practice",
               "language": "English",
@@ -1858,22 +1423,6 @@
               "url": "https://www.gotest.pk/",
               "badge": "⏱️ Timed Mock",
               "level": "intermediate"
-            },
-            {
-              "title": "Official Announcements and Dates",
-              "type": "Read",
-              "language": "English",
-              "url": "https://www.nts.org.pk/",
-              "badge": "📅 Official Dates",
-              "level": "intermediate"
-            },
-            {
-              "title": "Preparation Strategy by Toppers",
-              "type": "Read",
-              "language": "Urdu/English",
-              "url": "https://www.youtube.com/results?search_query=mdcat+topper+strategy",
-              "badge": "🎯 Strategy",
-              "level": "intermediate"
             }
           ]
         },
@@ -1902,22 +1451,6 @@
               "language": "English",
               "url": "https://www.gotest.pk/",
               "badge": "⏱️ Timed Mock",
-              "level": "intermediate"
-            },
-            {
-              "title": "Official Announcements and Dates",
-              "type": "Read",
-              "language": "English",
-              "url": "https://www.nts.org.pk/",
-              "badge": "📅 Official Dates",
-              "level": "intermediate"
-            },
-            {
-              "title": "Preparation Strategy by Toppers",
-              "type": "Read",
-              "language": "Urdu/English",
-              "url": "https://www.youtube.com/results?search_query=mdcat+topper+strategy",
-              "badge": "🎯 Strategy",
               "level": "intermediate"
             },
             {
@@ -1988,30 +1521,6 @@
               "level": "advanced"
             },
             {
-              "title": "OpenStax Free University Textbooks",
-              "type": "Read",
-              "language": "English",
-              "url": "https://openstax.org/subjects",
-              "badge": "📚 Textbooks",
-              "level": "advanced"
-            },
-            {
-              "title": "Coursera Free Audit Courses",
-              "type": "Video",
-              "language": "English",
-              "url": "https://www.coursera.org/courses?query=computer%20science",
-              "badge": "🎥 Free Audit",
-              "level": "advanced"
-            },
-            {
-              "title": "GitHub Student Developer Pack",
-              "type": "Read",
-              "language": "English",
-              "url": "https://education.github.com/pack",
-              "badge": "🎁 Student Pack",
-              "level": "advanced"
-            },
-            {
               "title": "NeetCode Roadmap",
               "type": "Practice",
               "language": "English",
@@ -2063,30 +1572,6 @@
               "url": "https://cppreference.com/",
               "badge": "📖 Docs",
               "level": "advanced"
-            },
-            {
-              "title": "OpenStax Free University Textbooks",
-              "type": "Read",
-              "language": "English",
-              "url": "https://openstax.org/subjects",
-              "badge": "📚 Textbooks",
-              "level": "advanced"
-            },
-            {
-              "title": "Coursera Free Audit Courses",
-              "type": "Video",
-              "language": "English",
-              "url": "https://www.coursera.org/courses?query=computer%20science",
-              "badge": "🎥 Free Audit",
-              "level": "advanced"
-            },
-            {
-              "title": "GitHub Student Developer Pack",
-              "type": "Read",
-              "language": "English",
-              "url": "https://education.github.com/pack",
-              "badge": "🎁 Student Pack",
-              "level": "advanced"
             }
           ]
         },
@@ -2131,30 +1616,6 @@
               "language": "English",
               "url": "https://www.geeksforgeeks.org/database-management-system/",
               "badge": "📖 Notes",
-              "level": "advanced"
-            },
-            {
-              "title": "OpenStax Free University Textbooks",
-              "type": "Read",
-              "language": "English",
-              "url": "https://openstax.org/subjects",
-              "badge": "📚 Textbooks",
-              "level": "advanced"
-            },
-            {
-              "title": "Coursera Free Audit Courses",
-              "type": "Video",
-              "language": "English",
-              "url": "https://www.coursera.org/courses?query=computer%20science",
-              "badge": "🎥 Free Audit",
-              "level": "advanced"
-            },
-            {
-              "title": "GitHub Student Developer Pack",
-              "type": "Read",
-              "language": "English",
-              "url": "https://education.github.com/pack",
-              "badge": "🎁 Student Pack",
               "level": "advanced"
             },
             {
@@ -2203,36 +1664,21 @@
               "level": "intermediate"
             },
             {
-              "title": "OpenStax Free University Textbooks",
-              "type": "Read",
-              "language": "English",
-              "url": "https://openstax.org/subjects",
-              "badge": "📚 Textbooks",
-              "level": "advanced"
-            },
-            {
-              "title": "Coursera Free Audit Courses",
-              "type": "Video",
-              "language": "English",
-              "url": "https://www.coursera.org/courses?query=computer%20science",
-              "badge": "🎥 Free Audit",
-              "level": "advanced"
-            },
-            {
-              "title": "GitHub Student Developer Pack",
-              "type": "Read",
-              "language": "English",
-              "url": "https://education.github.com/pack",
-              "badge": "🎁 Student Pack",
-              "level": "advanced"
-            },
-            {
               "title": "Stanford CS Classroom Material",
               "type": "Read",
               "language": "English",
               "url": "https://see.stanford.edu/Course",
               "badge": "📖 Stanford",
               "level": "advanced"
+            },
+            {
+              "title": "Operating System Concepts — Practice Exercises (10th Edition)",
+              "type": "Practice",
+              "language": "English",
+              "url": "https://codex.cs.yale.edu/avi/os-book/OS10/regular-exercises/index-exer.html",
+              "badge": "🧠 OS Textbook Exercises",
+              "level": "advanced",
+              "addedOn": "2026-12-18"
             }
           ]
         },
@@ -2288,30 +1734,6 @@
               "level": "advanced"
             },
             {
-              "title": "OpenStax Free University Textbooks",
-              "type": "Read",
-              "language": "English",
-              "url": "https://openstax.org/subjects",
-              "badge": "📚 Textbooks",
-              "level": "advanced"
-            },
-            {
-              "title": "Coursera Free Audit Courses",
-              "type": "Video",
-              "language": "English",
-              "url": "https://www.coursera.org/courses?query=computer%20science",
-              "badge": "🎥 Free Audit",
-              "level": "advanced"
-            },
-            {
-              "title": "GitHub Student Developer Pack",
-              "type": "Read",
-              "language": "English",
-              "url": "https://education.github.com/pack",
-              "badge": "🎁 Student Pack",
-              "level": "advanced"
-            },
-            {
               "title": "Frontend Mentor Projects",
               "type": "Practice",
               "language": "English",
@@ -2357,30 +1779,6 @@
               "level": "advanced"
             },
             {
-              "title": "OpenStax Free University Textbooks",
-              "type": "Read",
-              "language": "English",
-              "url": "https://openstax.org/subjects",
-              "badge": "📚 Textbooks",
-              "level": "advanced"
-            },
-            {
-              "title": "Coursera Free Audit Courses",
-              "type": "Video",
-              "language": "English",
-              "url": "https://www.coursera.org/courses?query=computer%20science",
-              "badge": "🎥 Free Audit",
-              "level": "advanced"
-            },
-            {
-              "title": "GitHub Student Developer Pack",
-              "type": "Read",
-              "language": "English",
-              "url": "https://education.github.com/pack",
-              "badge": "🎁 Student Pack",
-              "level": "advanced"
-            },
-            {
               "title": "Stanford CS Classroom Material",
               "type": "Read",
               "language": "English",
@@ -2423,30 +1821,6 @@
               "language": "Urdu",
               "url": "https://www.youtube.com/results?search_query=git+github+tutorial+urdu",
               "badge": "🎥 Git Urdu",
-              "level": "advanced"
-            },
-            {
-              "title": "OpenStax Free University Textbooks",
-              "type": "Read",
-              "language": "English",
-              "url": "https://openstax.org/subjects",
-              "badge": "📚 Textbooks",
-              "level": "advanced"
-            },
-            {
-              "title": "Coursera Free Audit Courses",
-              "type": "Video",
-              "language": "English",
-              "url": "https://www.coursera.org/courses?query=computer%20science",
-              "badge": "🎥 Free Audit",
-              "level": "advanced"
-            },
-            {
-              "title": "GitHub Student Developer Pack",
-              "type": "Read",
-              "language": "English",
-              "url": "https://education.github.com/pack",
-              "badge": "🎁 Student Pack",
               "level": "advanced"
             },
             {
@@ -2504,30 +1878,6 @@
               "level": "advanced"
             },
             {
-              "title": "OpenStax Free University Textbooks",
-              "type": "Read",
-              "language": "English",
-              "url": "https://openstax.org/subjects",
-              "badge": "📚 Textbooks",
-              "level": "advanced"
-            },
-            {
-              "title": "Coursera Free Audit Courses",
-              "type": "Video",
-              "language": "English",
-              "url": "https://www.coursera.org/courses?query=computer%20science",
-              "badge": "🎥 Free Audit",
-              "level": "advanced"
-            },
-            {
-              "title": "GitHub Student Developer Pack",
-              "type": "Read",
-              "language": "English",
-              "url": "https://education.github.com/pack",
-              "badge": "🎁 Student Pack",
-              "level": "advanced"
-            },
-            {
               "title": "Fast.ai Practical Deep Learning",
               "type": "Video",
               "language": "English",
@@ -2573,30 +1923,6 @@
               "level": "advanced"
             },
             {
-              "title": "OpenStax Free University Textbooks",
-              "type": "Read",
-              "language": "English",
-              "url": "https://openstax.org/subjects",
-              "badge": "📚 Textbooks",
-              "level": "advanced"
-            },
-            {
-              "title": "Coursera Free Audit Courses",
-              "type": "Video",
-              "language": "English",
-              "url": "https://www.coursera.org/courses?query=computer%20science",
-              "badge": "🎥 Free Audit",
-              "level": "advanced"
-            },
-            {
-              "title": "GitHub Student Developer Pack",
-              "type": "Read",
-              "language": "English",
-              "url": "https://education.github.com/pack",
-              "badge": "🎁 Student Pack",
-              "level": "advanced"
-            },
-            {
               "title": "OWASP Top 10",
               "type": "Read",
               "language": "English",
@@ -2639,30 +1965,6 @@
               "language": "Urdu",
               "url": "https://www.youtube.com/results?search_query=calculus+university+level+urdu",
               "badge": "🎥 Urdu Math",
-              "level": "advanced"
-            },
-            {
-              "title": "OpenStax Free University Textbooks",
-              "type": "Read",
-              "language": "English",
-              "url": "https://openstax.org/subjects",
-              "badge": "📚 Textbooks",
-              "level": "advanced"
-            },
-            {
-              "title": "Coursera Free Audit Courses",
-              "type": "Video",
-              "language": "English",
-              "url": "https://www.coursera.org/courses?query=computer%20science",
-              "badge": "🎥 Free Audit",
-              "level": "advanced"
-            },
-            {
-              "title": "GitHub Student Developer Pack",
-              "type": "Read",
-              "language": "English",
-              "url": "https://education.github.com/pack",
-              "badge": "🎁 Student Pack",
               "level": "advanced"
             }
           ]
@@ -2711,30 +2013,6 @@
               "level": "advanced"
             },
             {
-              "title": "OpenStax Free University Textbooks",
-              "type": "Read",
-              "language": "English",
-              "url": "https://openstax.org/subjects",
-              "badge": "📚 Textbooks",
-              "level": "advanced"
-            },
-            {
-              "title": "Coursera Free Audit Courses",
-              "type": "Video",
-              "language": "English",
-              "url": "https://www.coursera.org/courses?query=computer%20science",
-              "badge": "🎥 Free Audit",
-              "level": "advanced"
-            },
-            {
-              "title": "GitHub Student Developer Pack",
-              "type": "Read",
-              "language": "English",
-              "url": "https://education.github.com/pack",
-              "badge": "🎁 Student Pack",
-              "level": "advanced"
-            },
-            {
               "title": "Forage: Free Business and Management Job Simulations",
               "type": "Practice",
               "language": "English",
@@ -2742,6 +2020,30 @@
               "badge": "Forage • Free simulations",
               "level": "intermediate",
               "addedOn": "2026-12-17"
+            },
+            {
+              "title": "OpenStax Free Business Textbooks",
+              "type": "Read",
+              "language": "English",
+              "url": "https://openstax.org/new-subjects/business-books",
+              "badge": "📚 OpenStax",
+              "level": "beginner"
+            },
+            {
+              "title": "Khan Academy — Finance and Capital Markets",
+              "type": "Video",
+              "language": "English",
+              "url": "https://www.khanacademy.org/math/core-finance",
+              "badge": "📊 Khan Academy",
+              "level": "beginner"
+            },
+            {
+              "title": "AccountingCoach — Free Accounting Materials",
+              "type": "Practice",
+              "language": "English",
+              "url": "https://www.accountingcoach.com/materials",
+              "badge": "🧾 AccountingCoach",
+              "level": "beginner"
             }
           ]
         },
@@ -2781,28 +2083,28 @@
               "level": "intermediate"
             },
             {
-              "title": "OpenStax Free University Textbooks",
+              "title": "Engineering LibreTexts — Open Engineering Library",
               "type": "Read",
               "language": "English",
-              "url": "https://openstax.org/subjects",
-              "badge": "📚 Textbooks",
+              "url": "https://eng.libretexts.org/",
+              "badge": "📘 LibreTexts",
               "level": "intermediate"
             },
             {
-              "title": "Coursera Free Audit Courses",
+              "title": "MIT OpenCourseWare — Engineering Courses",
               "type": "Video",
               "language": "English",
-              "url": "https://www.coursera.org/courses?query=computer%20science",
-              "badge": "🎥 Free Audit",
+              "url": "https://ocw.mit.edu/",
+              "badge": "🎓 MIT OCW",
               "level": "intermediate"
             },
             {
-              "title": "GitHub Student Developer Pack",
-              "type": "Read",
-              "language": "English",
-              "url": "https://education.github.com/pack",
-              "badge": "🎁 Student Pack",
-              "level": "intermediate"
+              "title": "PhET Physics and Circuits Simulations",
+              "type": "Practice",
+              "language": "Multiple languages",
+              "url": "https://phet.colorado.edu/en/simulations/filter?subjects=physics",
+              "badge": "🔬 PhET",
+              "level": "beginner"
             }
           ]
         },
@@ -2834,30 +2136,6 @@
               "level": "intermediate"
             },
             {
-              "title": "OpenStax Free University Textbooks",
-              "type": "Read",
-              "language": "English",
-              "url": "https://openstax.org/subjects",
-              "badge": "📚 Textbooks",
-              "level": "intermediate"
-            },
-            {
-              "title": "Coursera Free Audit Courses",
-              "type": "Video",
-              "language": "English",
-              "url": "https://www.coursera.org/courses?query=computer%20science",
-              "badge": "🎥 Free Audit",
-              "level": "intermediate"
-            },
-            {
-              "title": "GitHub Student Developer Pack",
-              "type": "Read",
-              "language": "English",
-              "url": "https://education.github.com/pack",
-              "badge": "🎁 Student Pack",
-              "level": "intermediate"
-            },
-            {
               "title": "Discretica: Interactive Discrete Mathematics Practice",
               "type": "Practice",
               "language": "English",
@@ -2865,6 +2143,140 @@
               "badge": "Discretica • Free starter practice",
               "level": "advanced",
               "addedOn": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "subjectName": "Mechanical & Civil Engineering Foundations",
+          "topics": [
+            {
+              "title": "MIT OpenCourseWare — Engineering and Science Courses",
+              "type": "Video",
+              "language": "English",
+              "url": "https://ocw.mit.edu/",
+              "badge": "🎓 MIT OCW",
+              "level": "intermediate"
+            },
+            {
+              "title": "Engineering LibreTexts — Open Textbooks",
+              "type": "Read",
+              "language": "English",
+              "url": "https://eng.libretexts.org/",
+              "badge": "📘 LibreTexts",
+              "level": "intermediate"
+            },
+            {
+              "title": "PhET — Physics and Mathematics Simulations",
+              "type": "Practice",
+              "language": "Multiple languages",
+              "url": "https://phet.colorado.edu/en/",
+              "badge": "🔬 PhET",
+              "level": "beginner"
+            }
+          ]
+        },
+        {
+          "subjectName": "Medical & Allied Health Foundations",
+          "topics": [
+            {
+              "title": "OpenStax Anatomy & Physiology",
+              "type": "Read",
+              "language": "English",
+              "url": "https://openstax.org/subjects/anatomy-and-physiology",
+              "badge": "🫀 OpenStax",
+              "level": "beginner"
+            },
+            {
+              "title": "Geeky Medics — Free Clinical Skills Guides",
+              "type": "Read",
+              "language": "English",
+              "url": "https://geekymedics.com/",
+              "badge": "🩺 Geeky Medics",
+              "level": "intermediate"
+            },
+            {
+              "title": "Geeky Medics — Free Medical Question Bank",
+              "type": "Practice",
+              "language": "English",
+              "url": "https://app.geekymedics.com/free-questions/",
+              "badge": "🧠 Geeky Medics",
+              "level": "intermediate"
+            }
+          ]
+        },
+        {
+          "subjectName": "Law & Legal Research (Pakistan)",
+          "topics": [
+            {
+              "title": "Pakistan Code — Federal Laws Database",
+              "type": "Read",
+              "language": "Urdu/English",
+              "url": "https://www.pakistancode.gov.pk/english/",
+              "badge": "⚖️ Ministry of Law & Justice",
+              "level": "intermediate"
+            },
+            {
+              "title": "Cornell Legal Information Institute — US Legal Reference (Comparative Only)",
+              "type": "Read",
+              "language": "English",
+              "url": "https://www.law.cornell.edu/",
+              "badge": "⚖️ Cornell LII",
+              "level": "intermediate"
+            }
+          ]
+        },
+        {
+          "subjectName": "Arts, Humanities & Social Sciences",
+          "topics": [
+            {
+              "title": "Open Yale Courses — Humanities and Social Sciences",
+              "type": "Video",
+              "language": "English",
+              "url": "https://oyc.yale.edu/courses",
+              "badge": "🎓 Open Yale",
+              "level": "intermediate"
+            },
+            {
+              "title": "OpenStax Psychology Textbook",
+              "type": "Read",
+              "language": "English",
+              "url": "https://openstax.org/subjects/psychology",
+              "badge": "📚 OpenStax",
+              "level": "beginner"
+            },
+            {
+              "title": "OpenStax Social Sciences Textbooks",
+              "type": "Read",
+              "language": "English",
+              "url": "https://openstax.org/new-subjects/social-sciences-books",
+              "badge": "📚 OpenStax",
+              "level": "beginner"
+            }
+          ]
+        },
+        {
+          "subjectName": "General University Study & Developer Resources",
+          "topics": [
+            {
+              "title": "OpenStax — Free University Textbooks",
+              "type": "Read",
+              "language": "English",
+              "url": "https://openstax.org/subjects",
+              "badge": "📚 OpenStax"
+            },
+            {
+              "title": "Coursera — Computer Science Course Catalogue",
+              "type": "Read",
+              "language": "English",
+              "url": "https://www.coursera.org/courses?query=computer%20science",
+              "badge": "🎓 Course Catalogue"
+            },
+            {
+              "title": "GitHub Student Developer Pack — Eligibility & Offers",
+              "type": "Read",
+              "language": "English",
+              "url": "https://education.github.com/pack",
+              "badge": "💻 GitHub Education"
             }
           ]
         }
@@ -2971,14 +2383,6 @@
               "level": "intermediate"
             },
             {
-              "title": "Economics Notes (I.Com / FA Level)",
-              "type": "Read",
-              "language": "Urdu/English",
-              "url": "https://www.ilmkidunya.com/study-resources/",
-              "badge": "📖 Notes",
-              "level": "intermediate"
-            },
-            {
               "title": "Punjab University Past Papers Archive",
               "type": "Practice",
               "language": "Urdu/English",
@@ -3021,14 +2425,6 @@
               "language": "Urdu",
               "url": "https://www.youtube.com/results?search_query=sociology+lectures+urdu+beginners",
               "badge": "🎥 Sociology",
-              "level": "intermediate"
-            },
-            {
-              "title": "FA Education (Ilm-ul-Taleem) Notes",
-              "type": "Read",
-              "language": "Urdu",
-              "url": "https://www.ilmkidunya.com/study-resources/",
-              "badge": "📖 Education",
               "level": "intermediate"
             },
             {
@@ -3454,6 +2850,15 @@
               "url": "https://www.savemyexams.com/",
               "badge": "📖 Revision",
               "level": "intermediate"
+            },
+            {
+              "title": "Zainematics — O/A-Level Mathematics Lessons",
+              "type": "Video",
+              "language": "Urdu/English",
+              "url": "https://www.youtube.com/@ZAINEMATICS",
+              "badge": "🎥 Zainematics",
+              "level": "intermediate",
+              "addedOn": "2026-12-18"
             }
           ]
         },
@@ -3499,6 +2904,15 @@
               "url": "https://www.savemyexams.com/",
               "badge": "📖 Revision",
               "level": "intermediate"
+            },
+            {
+              "title": "FreeScienceLessons — GCSE Science Video Lessons",
+              "type": "Video",
+              "language": "English",
+              "url": "https://www.youtube.com/@Freesciencelessons",
+              "badge": "🎥 FreeScienceLessons",
+              "level": "intermediate",
+              "addedOn": "2026-12-18"
             }
           ]
         },
@@ -3548,6 +2962,11 @@
           ]
         }
       ]
+    },
+    {
+      "id": "skills-it",
+      "title": "💻 IT Skills & Digital Learning",
+      "subjects": []
     }
   ]
 }
