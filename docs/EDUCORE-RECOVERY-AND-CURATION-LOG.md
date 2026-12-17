@@ -1,0 +1,44 @@
+# EduCore Recovery & Curation Log
+
+Updated: 2026-12-18
+
+## Recovery baseline
+
+Historical GitHub snapshots show that the main dataset expanded substantially over time:
+
+| Snapshot | Subjects | Resource entries |
+|---|---:|---:|
+| Earlier historical snapshot | 43 | 124 |
+| Expanded snapshot | 48 | 219 |
+| Later expansion | 49 | 397 |
+| Current main dataset at audit | 53 | 423 |
+
+The current supplemental dataset contains 8 subjects and 24 resource entries. The application also contains curated additions in `app.js`; these are merged at runtime and must be included when validating the live totals.
+
+A historical comparison identified 46 resource entries whose URLs were absent from the current main `data.json` snapshot. They are not restored wholesale: some are generic search-result pages, repeated links, or links that require individual availability and relevance checks. Recovery should prefer direct, reputable resources and preserve the source context.
+
+## Changes in this implementation branch
+
+- Corrected the curated category mappings for `entry-test` and `special-education`.
+- Connected orphaned research additions to the University track.
+- Added a dedicated `skills-it` category and connected career/productivity and digital-skills additions.
+- Added goal-based homepage entry points for Matric/O-Levels, FSc/ICS/I.Com, entry tests, university, primary/parents, IT skills, and teachers/tutors.
+- Changed homepage totals to load dynamically and count unique resource URLs rather than repeated placements of the same destination.
+- Added a Top Sources section to the Materials Library with official or established resources: eLearn.Punjab, MIT OpenCourseWare, OpenStax, MDN, PhET, Purdue OWL, and Kaggle Learn.
+- Expanded University coverage with engineering, medical/allied health, law/legal research, humanities/social sciences, and additional business resources.
+- Updated the data-format guide to reflect current category identifiers.
+
+## Curation notes
+
+- A resource count is a count of unique destinations, not the number of times a link is cross-listed under different subjects.
+- Do not add filler merely to meet a minimum resource count.
+- Do not restore historical links solely because they existed in an earlier commit.
+- For Pakistan-specific legal study, Pakistan Code is a federal-law discovery source; learners should verify applicable provincial laws and consult the relevant Gazette or official source when accuracy is critical.
+- Clinical/medical resources are for education and revision, not a substitute for supervised training or professional clinical guidance.
+
+## Next validation work
+
+1. Check external destinations and remove or repair broken links.
+2. Consolidate repeated board-wide past-paper and textbook links where they add no subject-specific value.
+3. Review the remaining historical-only resources individually before recovery.
+4. Test homepage category filters, Materials Library filters, mobile layouts, and GitHub Pages deployment.
