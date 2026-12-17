@@ -574,7 +574,13 @@ function mergeCuratedAdditions() {
     }
 
     allData.categories.forEach(category => {
-        const additions = curatedAdditions[category.id] || [];
+        const additions = [...(curatedAdditions[category.id] || [])];
+        if (category.id === 'university') {
+            additions.push(...(curatedAdditions.research || []));
+        }
+        if (category.id === 'skills-it') {
+            additions.push(...(curatedAdditions.miscellaneous || []));
+        }
         additions.forEach(subject => {
             const alreadyExists = category.subjects.some(existing => existing.subjectName === subject.subjectName);
             if (!alreadyExists) {
@@ -764,13 +770,13 @@ function updateStats() {
         return sum + category.subjects.reduce((topicSum, subject) => topicSum + subject.topics.length, 0);
     }, 0);
 
-    subjectCount.textContent = `${subjects}+`;
-    resourceCount.textContent = `${resources}+`;
+    subjectCount.textContent = String(subjects);
+    resourceCount.textContent = String(resources);
 
     const kpis = document.querySelectorAll('.header-kpis span');
     if (kpis.length >= 2) {
-        kpis[0].innerHTML = `<i class="fas fa-graduation-cap"></i> ${subjects}+ ${getUiText('kpiSubjectsLabel')}`;
-        kpis[1].innerHTML = `<i class="fas fa-link"></i> ${resources}+ ${getUiText('kpiResourcesLabel')}`;
+        kpis[0].innerHTML = `<i class="fas fa-graduation-cap"></i> ${subjects} ${getUiText('kpiSubjectsLabel')}`;
+        kpis[1].innerHTML = `<i class="fas fa-link"></i> ${resources} ${getUiText('kpiResourcesLabel')}`;
     }
 
     const languageKpi = document.getElementById('kpiLanguageLabel');
@@ -794,10 +800,9 @@ function getCategoryDisplayTitle(category) {
         school: 'School / سکول',
         college: 'College / کالج',
         university: 'University / یونیورسٹی',
-        'entry-tests': 'Entry Tests / انٹری ٹیسٹس',
-        'autism-special': 'Special Learning / اسپیشل لرننگ',
-        research: 'Research / ریسرچ',
-        miscellaneous: 'Misc / دیگر'
+        'entry-test': 'Entry Tests / انٹری ٹیسٹس',
+        'special-education': 'Special Learning / اسپیشل لرننگ',
+        'skills-it': 'IT Skills / ڈیجیٹل مہارتیں'
     };
 
     return translations[category.id] || base;
@@ -832,7 +837,8 @@ function renderFeaturedCategories() {
         'autism-special': '🧠',
         'special-education': '🧠',
         research: '🔬',
-        miscellaneous: '📌'
+        miscellaneous: '📌',
+        'skills-it': '💻'
     };
 
     const categoryColors = {
@@ -844,7 +850,8 @@ function renderFeaturedCategories() {
         'autism-special': 'autism',
         'special-education': 'autism',
         research: 'research',
-        miscellaneous: 'misc'
+        miscellaneous: 'misc',
+        'skills-it': 'skills'
     };
 
     const categoriesToRender = showAllTracks ? allData.categories : allData.categories.slice(0, 4);
