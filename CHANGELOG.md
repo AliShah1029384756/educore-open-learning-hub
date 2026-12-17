@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-17 — Discovery and learning experience improvements
+
+- Reworked the homepage discovery flow with a four-track first view, expandable additional tracks, clearer entry points, loading skeletons and a recoverable empty state.
+- Added shareable category/search/filter URLs, browser-history restoration, debounced search and versioned local-storage migrations.
+- Added subject resource-type breakdowns, low-resource “coming soon” labels and subject breadcrumbs.
+- Added search, result counts, resource-type filtering and alphabetical sorting to the Materials Library.
+- Expanded Learning Paths with expected outcomes, shareable links, completion feedback and next-path suggestions.
+- Simplified the About mission, improved the contributor checklist and added a copyable JSON example.
+- Added broken-link reporting, a sitemap, robots.txt, scheduled external-link checks and lightweight offline caching.
+- Added official eLearn.Punjab and Cambridge International resources.
+
+
 All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
