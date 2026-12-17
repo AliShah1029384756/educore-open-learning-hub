@@ -1113,6 +1113,9 @@ function renderActiveFilterChips() {
                 searchInput.value = '';
                 heroSearchInput.value = '';
                 activeCategory = allData.categories[0].id;
+                if (languageFilter) languageFilter.value = 'all';
+                if (typeFilter) typeFilter.value = 'all';
+                if (levelFilter) levelFilter.value = 'all';
                 showFeaturedSection();
             } else if (key === 'search') {
                 searchInput.value = '';
