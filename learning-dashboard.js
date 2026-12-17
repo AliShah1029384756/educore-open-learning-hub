@@ -61,7 +61,7 @@
         }
         dashboard.innerHTML = `<div class="learning-dashboard-heading"><div><span class="dashboard-kicker">CONTINUE LEARNING</span><h2>Pick up where you left off</h2></div><button type="button" class="dashboard-clear" id="clearLearningHistory">Clear history</button></div><div class="learning-history-grid">${history.slice(0, 6).map(item => `<a class="learning-history-card" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer"><span class="history-icon"><i class="fas fa-play"></i></span><span class="history-copy"><strong>${escapeHtml(item.title)}</strong><small>${formatAge(item.visitedAt)}</small></span><i class="fas fa-arrow-up-right-from-square history-arrow" aria-hidden="true"></i></a>`).join('')}</div>`;
         document.getElementById('clearLearningHistory')?.addEventListener('click', () => {
-            localStorage.removeItem(STORAGE_KEY);
+            localStorage.setItem(STORAGE_KEY, '[]');
             renderDashboard();
         });
     }
