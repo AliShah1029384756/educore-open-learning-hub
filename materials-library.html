@@ -39,6 +39,9 @@
         .material-section-header { display:flex; justify-content:space-between; align-items:end; gap:1rem; margin-bottom:1rem; }
         .material-section-header p { margin:0; color:var(--text-muted); }
         .resource-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; }
+        .resource-card-wrap{display:flex;flex-direction:column;gap:.4rem;min-width:0}
+        .rc-copy{align-self:flex-start;border:1px solid var(--border);border-radius:9px;padding:.35rem .65rem;background:var(--bg-surface);color:var(--text-muted);font-size:.74rem;font-weight:800;cursor:pointer}
+        .rc-copy:hover{border-color:var(--primary);color:var(--primary)}
         .resource-card { position:relative; display:flex; flex-direction:column; min-height:185px; padding:1rem; border:1px solid var(--border); border-radius:18px; background:var(--bg-surface); color:inherit; text-decoration:none; box-shadow:var(--shadow-sm); transition:transform .18s ease,border-color .18s ease; }
         .resource-card:hover { transform:translateY(-3px); border-color:var(--primary); }
         .resource-card.hidden { display:none; }
@@ -184,6 +187,25 @@
         openLabel.textContent = 'Open resource ↗';
         card.append(openLabel);
         card.setAttribute('aria-label', 'Open ' + title + ' in a new tab');
+
+        const wrapper = document.createElement('div');
+        wrapper.className = 'resource-card-wrap';
+        card.parentNode.insertBefore(wrapper, card);
+        wrapper.append(card);
+        const copyButton = document.createElement('button');
+        copyButton.className = 'rc-copy';
+        copyButton.type = 'button';
+        copyButton.textContent = 'Copy link';
+        copyButton.setAttribute('aria-label', 'Copy link to ' + title);
+        copyButton.addEventListener('click', async () => {
+            try {
+                await navigator.clipboard.writeText(card.href);
+                copyButton.textContent = 'Copied!';
+            } catch {
+                copyButton.textContent = 'Copy unavailable';
+            }
+        });
+        wrapper.append(copyButton);
     });
 
     function applyFilters() {
@@ -201,6 +223,7 @@
             const searchMatch = !query || searchable.includes(query);
             const show = typeMatch && searchMatch;
             card.classList.toggle('hidden', !show);
+            card.parentElement?.classList.toggle('hidden', !show);
             if (show) visible++;
         });
 
@@ -213,11 +236,15 @@
 
         sections.forEach(section => {
             section.querySelectorAll('.resource-grid').forEach(grid => {
-                const ordered = [...grid.querySelectorAll('.resource-card')];
-                ordered.sort((a, b) => sort?.value === 'az'
-                    ? a.querySelector('.rc-title').textContent.localeCompare(b.querySelector('.rc-title').textContent)
-                    : originalOrder.get(a) - originalOrder.get(b));
-                ordered.forEach(card => grid.append(card));
+                const ordered = [...grid.querySelectorAll('.resource-card-wrap')];
+                ordered.sort((a, b) => {
+                    const cardA = a.querySelector('.resource-card');
+                    const cardB = b.querySelector('.resource-card');
+                    return sort?.value === 'az'
+                        ? cardA.querySelector('.rc-title').textContent.localeCompare(cardB.querySelector('.rc-title').textContent)
+                        : originalOrder.get(cardA) - originalOrder.get(cardB);
+                });
+                ordered.forEach(wrapper => grid.append(wrapper));
             });
         });
     }
