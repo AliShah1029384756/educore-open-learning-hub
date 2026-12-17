@@ -279,3 +279,11 @@ Released under the **MIT License**. See [`LICENSE`](LICENSE).
 - **Full live learning hub:** https://alishah1029384756.github.io/educore-open-learning-hub/
 - **Portfolio projects page:** https://alishah1029384756.github.io/AliShah1029384756/projects.html
 - **All project demos:** https://alishah1029384756.github.io/AliShah1029384756/demos/
+
+## Portfolio Links
+
+- **Interactive demo:** https://alishah1029384756.github.io/AliShah1029384756/demos/educore/ — standalone browser preview; see its page for scope and simulation disclosures.
+- **Case study:** https://alishah1029384756.github.io/AliShah1029384756/projects/educore.html
+- **Full live learning hub:** https://alishah1029384756.github.io/educore-open-learning-hub/
+- **Portfolio projects page:** https://alishah1029384756.github.io/AliShah1029384756/projects.html
+- **All project demos:** https://alishah1029384756.github.io/AliShah1029384756/demos/
