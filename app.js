@@ -5,9 +5,23 @@
 let allData = {};
 let activeCategory = null;
 let bookmarks = new Set();
-let currentTheme = localStorage.getItem('theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-let languageMode = localStorage.getItem('ui-language') || 'bilingual';
+function readAppSetting(key, legacyKey = key) {
+    try {
+        const current = localStorage.getItem(`educore_v1_${key}`);
+        if (current !== null) return current;
+        const legacy = localStorage.getItem(legacyKey);
+        if (legacy !== null) localStorage.setItem(`educore_v1_${key}`, legacy);
+        return legacy;
+    } catch { return null; }
+}
+function writeAppSetting(key, value) {
+    try { localStorage.setItem(`educore_v1_${key}`, value); } catch {}
+}
+let currentTheme = readAppSetting('theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+let languageMode = readAppSetting('ui-language') || 'bilingual';
 let isFirstLoad = true;
+let showAllTracks = false;
+let searchDebounceTimer = null;
 let modalPreviousFocus = null;
 const searchResultsMap = new Map();
 const activeFilters = {
@@ -417,7 +431,10 @@ document.addEventListener('DOMContentLoaded', async () => {
     renderCategories();
     renderFeaturedCategories();
     setupEventListeners();
-    setActiveCategory(allData.categories[0].id, false);
+    restoreDiscoveryStateFromUrl();
+    renderCategories();
+    renderFeaturedCategories();
+    setActiveCategory(activeCategory || allData.categories[0].id, false);
     updateBreadcrumb();
     renderSubjects();
 });
@@ -462,7 +479,7 @@ function initializeLanguageMode() {
 
 function toggleLanguageMode() {
     languageMode = languageMode === 'bilingual' ? 'english' : 'bilingual';
-    localStorage.setItem('ui-language', languageMode);
+    writeAppSetting('ui-language', languageMode);
     applyLanguageMode();
     applyLocalizedText();
     renderCategories();
@@ -570,7 +587,7 @@ function mergeCuratedAdditions() {
 function toggleTheme() {
     const htmlElement = document.documentElement;
     currentTheme = currentTheme === 'light' ? 'dark' : 'light';
-    localStorage.setItem('theme', currentTheme);
+    writeAppSetting('theme', currentTheme);
 
     if (currentTheme === 'dark') {
         htmlElement.setAttribute('data-theme', 'dark');
@@ -582,14 +599,23 @@ function toggleTheme() {
 }
 
 function loadBookmarks() {
-    const stored = localStorage.getItem('educore-bookmarks');
-    if (stored) {
-        bookmarks = new Set(JSON.parse(stored));
+    try {
+        const stored = localStorage.getItem('educore_v1_bookmarks') ?? localStorage.getItem('educore-bookmarks');
+        if (stored) {
+            const parsed = JSON.parse(stored);
+            if (Array.isArray(parsed)) {
+                bookmarks = new Set(parsed);
+                localStorage.setItem('educore_v1_bookmarks', JSON.stringify(parsed));
+            }
+        }
+    } catch (error) {
+        console.warn('Saved bookmarks could not be restored:', error);
+        bookmarks = new Set();
     }
 }
 
 function saveBookmarks() {
-    localStorage.setItem('educore-bookmarks', JSON.stringify(Array.from(bookmarks)));
+    try { localStorage.setItem('educore_v1_bookmarks', JSON.stringify(Array.from(bookmarks))); } catch {}
 }
 
 function getTopicId(categoryId, subjectName, topicTitle) {
@@ -814,7 +840,8 @@ function renderFeaturedCategories() {
         miscellaneous: 'misc'
     };
 
-    featuredSection.innerHTML = allData.categories.map(category => {
+    const categoriesToRender = showAllTracks ? allData.categories : allData.categories.slice(0, 4);
+    featuredSection.innerHTML = categoriesToRender.map(category => {
         const icon = categoryIcons[category.id] || '📚';
         const color = categoryColors[category.id] || 'misc';
         const topicCount = category.subjects.reduce((sum, subject) => sum + subject.topics.length, 0);
@@ -830,7 +857,9 @@ function renderFeaturedCategories() {
                 <p class="category-description">${getUiText('recommendedLevel')}: ${levelLabel}</p>
             </article>
         `;
-    }).join('');
+    }).join('') + (allData.categories.length > 4
+        ? `<button class="more-tracks-toggle" id="moreTracksToggle" type="button" aria-expanded="${showAllTracks}">${showAllTracks ? 'Show fewer tracks' : `More learning tracks (+${allData.categories.length - 4})`}</button>`
+        : '');
 
     document.querySelectorAll('.category-card').forEach(card => {
         card.addEventListener('click', () => {
@@ -848,6 +877,14 @@ function renderFeaturedCategories() {
             }
         });
     });
+
+    const moreTracksToggle = document.getElementById('moreTracksToggle');
+    if (moreTracksToggle) {
+        moreTracksToggle.addEventListener('click', () => {
+            showAllTracks = !showAllTracks;
+            renderFeaturedCategories();
+        });
+    }
 }
 
 function renderCategories() {
@@ -963,10 +1000,42 @@ function setActiveCategory(categoryId, hideFeatured = true) {
 
     if (hideFeatured) {
         hideFeaturedSection();
+        syncDiscoveryUrl(true);
     }
 
     renderCategories();
     updateBreadcrumb();
+}
+
+function restoreDiscoveryStateFromUrl() {
+    const params = new URLSearchParams(window.location.search);
+    const requestedCategory = params.get('cat');
+    activeCategory = allData.categories.some(category => category.id === requestedCategory)
+        ? requestedCategory
+        : (allData.categories[0]?.id || null);
+    activeFilters.language = ['all', 'urdu', 'english', 'mixed'].includes(params.get('lang')) ? params.get('lang') : 'all';
+    activeFilters.type = ['all', 'video', 'read', 'practice'].includes(params.get('type')) ? params.get('type') : 'all';
+    activeFilters.level = ['all', 'beginner', 'intermediate', 'advanced'].includes(params.get('level')) ? params.get('level') : 'all';
+    const query = params.get('q') || '';
+    if (searchInput) searchInput.value = query;
+    if (heroSearchInput) heroSearchInput.value = query;
+    if (languageFilter) languageFilter.value = activeFilters.language;
+    if (typeFilter) typeFilter.value = activeFilters.type;
+    if (levelFilter) levelFilter.value = activeFilters.level;
+}
+
+function syncDiscoveryUrl(push = false) {
+    const url = new URL(window.location.href);
+    const params = url.searchParams;
+    if (activeCategory) params.set('cat', activeCategory); else params.delete('cat');
+    const query = searchInput?.value.trim() || '';
+    if (query) params.set('q', query); else params.delete('q');
+    if (activeFilters.language !== 'all') params.set('lang', activeFilters.language); else params.delete('lang');
+    if (activeFilters.type !== 'all') params.set('type', activeFilters.type); else params.delete('type');
+    if (activeFilters.level !== 'all') params.set('level', activeFilters.level); else params.delete('level');
+    const nextUrl = `${url.pathname}${params.toString() ? `?${params.toString()}` : ''}${url.hash}`;
+    if (push) window.history.pushState({}, '', nextUrl);
+    else window.history.replaceState({}, '', nextUrl);
 }
 
 function normalizeType(typeValue = '') {
@@ -1105,10 +1174,14 @@ function renderSubjects() {
         noResults.classList.remove('hidden');
         noResults.querySelector('.no-results-title').textContent = getUiText('noResultsTitle');
         noResults.querySelector('.no-results-text').textContent = getUiText('noResultsText');
+        const clearButton = document.getElementById('clearDiscoveryState');
+        if (clearButton) clearButton.hidden = false;
         return;
     }
 
     noResults.classList.add('hidden');
+    const clearButton = document.getElementById('clearDiscoveryState');
+    if (clearButton) clearButton.hidden = true;
 
     subjectsContainer.innerHTML = cards.map(card => {
         const dominantType = getDominantType(card.topicsToShow);
@@ -1118,6 +1191,17 @@ function renderSubjects() {
         const levelSet = new Set(card.topicsToShow.map(topic => inferLevel(card.category.id, card.subject.subjectName, topic.title)));
         const languageText = Array.from(languageSet).map(item => item.charAt(0).toUpperCase() + item.slice(1)).join(' / ');
         const levelText = Array.from(levelSet).map(item => item.charAt(0).toUpperCase() + item.slice(1)).join(' / ');
+        const typeCounts = card.topicsToShow.reduce((counts, topic) => {
+            const type = normalizeType(topic.type);
+            if (type in counts) counts[type] += 1;
+            return counts;
+        }, { video: 0, read: 0, practice: 0 });
+        const resourceBreakdown = [
+            typeCounts.video ? `${typeCounts.video} videos` : '',
+            typeCounts.read ? `${typeCounts.read} readings` : '',
+            typeCounts.practice ? `${typeCounts.practice} practice sets` : ''
+        ].filter(Boolean).join(' · ');
+        const comingSoon = card.subject.topics.length < 5;
 
         return `
             <article class="subject-card fade-in" data-subject-key="${card.key}">
@@ -1134,6 +1218,8 @@ function renderSubjects() {
                 </div>
 
                 <p class="card-description">${getUiText('cardDescription')}</p>
+                <p class="subject-resource-breakdown">${resourceBreakdown}</p>
+                ${comingSoon ? '<span class="subject-coming-soon">More resources coming soon</span>' : ''}
                 <button class="subject-open" type="button">${getUiText('openTopics')}</button>
             </article>
         `;
@@ -1233,15 +1319,46 @@ function openSidebar() {
 
 function setupEventListeners() {
     window.addEventListener('resize', setHeaderOffset);
+    window.addEventListener('popstate', () => {
+        restoreDiscoveryStateFromUrl();
+        renderCategories();
+        updateBreadcrumb();
+        renderSubjects();
+    });
+
+    const emptyStateClear = document.getElementById('clearDiscoveryState');
+    if (emptyStateClear) {
+        emptyStateClear.addEventListener('click', () => {
+            searchInput.value = '';
+            heroSearchInput.value = '';
+            activeFilters.language = 'all';
+            activeFilters.type = 'all';
+            activeFilters.level = 'all';
+            if (languageFilter) languageFilter.value = 'all';
+            if (typeFilter) typeFilter.value = 'all';
+            if (levelFilter) levelFilter.value = 'all';
+            setActiveCategory(allData.categories[0].id, false);
+            syncDiscoveryUrl(true);
+            renderSubjects();
+        });
+    }
+
+    const scheduleSearchRender = () => {
+        window.clearTimeout(searchDebounceTimer);
+        searchDebounceTimer = window.setTimeout(() => {
+            renderSubjects();
+            syncDiscoveryUrl(false);
+        }, 180);
+    };
 
     searchInput.addEventListener('input', event => {
         heroSearchInput.value = event.target.value;
-        renderSubjects();
+        scheduleSearchRender();
     });
 
     heroSearchInput.addEventListener('input', event => {
         searchInput.value = event.target.value;
-        renderSubjects();
+        scheduleSearchRender();
     });
 
     getStartedBtn.addEventListener('click', () => {
@@ -1269,6 +1386,7 @@ function setupEventListeners() {
     if (languageFilter) {
         languageFilter.addEventListener('change', event => {
             activeFilters.language = event.target.value;
+            syncDiscoveryUrl(true);
             renderSubjects();
         });
     }
@@ -1276,6 +1394,7 @@ function setupEventListeners() {
     if (typeFilter) {
         typeFilter.addEventListener('change', event => {
             activeFilters.type = event.target.value;
+            syncDiscoveryUrl(true);
             renderSubjects();
         });
     }
@@ -1283,6 +1402,7 @@ function setupEventListeners() {
     if (levelFilter) {
         levelFilter.addEventListener('change', event => {
             activeFilters.level = event.target.value;
+            syncDiscoveryUrl(true);
             renderSubjects();
         });
     }
@@ -1297,6 +1417,7 @@ function setupEventListeners() {
             if (typeFilter) typeFilter.value = 'all';
             if (levelFilter) levelFilter.value = 'all';
 
+            syncDiscoveryUrl(true);
             renderSubjects();
         });
     }
