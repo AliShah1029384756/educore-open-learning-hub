@@ -14,77 +14,88 @@
               "type": "Video",
               "language": "Urdu",
               "url": "https://sabaq.pk/video-tutorials/pakistan-9th-physics",
-              "badge": "🎥 Sabaq.pk"
+              "badge": "🎥 Sabaq.pk",
+              "level": "beginner"
             },
             {
               "title": "Class 10 Physics Complete Lectures (Urdu)",
               "type": "Video",
               "language": "Urdu",
               "url": "https://sabaq.pk/video-tutorials/pakistan-10th-physics",
-              "badge": "🎥 Sabaq.pk"
+              "badge": "🎥 Sabaq.pk",
+              "level": "beginner"
             },
             {
               "title": "Physics Chapter Notes + Solved Exercises (9th)",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/9th-class/physics/",
-              "badge": "📖 Notes"
+              "badge": "📖 Notes",
+              "level": "beginner"
             },
             {
               "title": "Physics Chapter Notes + Solved Exercises (10th)",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/10th-class/physics/",
-              "badge": "📖 Notes"
+              "badge": "📖 Notes",
+              "level": "beginner"
             },
             {
               "title": "Physics MCQs Practice (Chapter-wise)",
               "type": "Practice",
               "language": "English",
               "url": "https://www.pakistanbix.com/physics-mcqs/",
-              "badge": "🛠️ MCQs"
+              "badge": "🛠️ MCQs",
+              "level": "beginner"
             },
             {
               "title": "Punjab Board Physics Past Papers (5 Years)",
               "type": "Practice",
               "language": "English/Urdu",
               "url": "https://www.ilmkidunya.com/past-papers/9th-class-physics-past-papers/",
-              "badge": "📝 Past Papers"
+              "badge": "📝 Past Papers",
+              "level": "beginner"
             },
             {
               "title": "PhET Interactive Physics Simulations",
               "type": "Practice",
               "language": "English",
               "url": "https://phet.colorado.edu/en/simulations/filter?subjects=physics",
-              "badge": "🔬 Visual Labs"
+              "badge": "🔬 Visual Labs",
+              "level": "beginner"
             },
             {
               "title": "PCTB Physics Textbook (Punjab Board PDF)",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://pctb.punjab.gov.pk/E-Books",
-              "badge": "📖 Textbook"
+              "badge": "📖 Textbook",
+              "level": "beginner"
             },
             {
               "title": "Punjab Board Past Papers Hub (All Subjects)",
               "type": "Practice",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/past-papers/",
-              "badge": "📝 Board Hub"
+              "badge": "📝 Board Hub",
+              "level": "beginner"
             },
             {
               "title": "Sabaq Foundation Learning Portal",
               "type": "Video",
               "language": "Urdu",
               "url": "https://sabaq.pk",
-              "badge": "🎥 Sabaq"
+              "badge": "🎥 Sabaq",
+              "level": "beginner"
             },
             {
               "title": "Physics Wallah Basics Playlist",
               "type": "Video",
               "language": "Hindi/Urdu",
               "url": "https://www.youtube.com/results?search_query=physics+wallah+class+10+physics",
-              "badge": "🎥 Concept Boost"
+              "badge": "🎥 Concept Boost",
+              "level": "beginner"
             }
           ]
         },
@@ -96,77 +107,88 @@
               "type": "Video",
               "language": "Urdu",
               "url": "https://sabaq.pk/video-tutorials/pakistan-9th-chemistry",
-              "badge": "🎥 Sabaq.pk"
+              "badge": "🎥 Sabaq.pk",
+              "level": "beginner"
             },
             {
               "title": "Class 10 Chemistry Lectures (Sabaq.pk)",
               "type": "Video",
               "language": "Urdu",
               "url": "https://sabaq.pk/video-tutorials/pakistan-10th-chemistry",
-              "badge": "🎥 Sabaq.pk"
+              "badge": "🎥 Sabaq.pk",
+              "level": "beginner"
             },
             {
               "title": "Chemistry Notes & Solved MCQs (9th)",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/9th-class/chemistry/",
-              "badge": "📖 IlmKiDunya"
+              "badge": "📖 IlmKiDunya",
+              "level": "beginner"
             },
             {
               "title": "Chemistry Notes & Solved MCQs (10th)",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/10th-class/chemistry/",
-              "badge": "📖 IlmKiDunya"
+              "badge": "📖 IlmKiDunya",
+              "level": "beginner"
             },
             {
               "title": "Periodic Table - Interactive Tool",
               "type": "Read",
               "language": "English",
               "url": "https://ptable.com/",
-              "badge": "📖 Interactive"
+              "badge": "📖 Interactive",
+              "level": "beginner"
             },
             {
               "title": "Chemistry Past Papers Punjab Board",
               "type": "Practice",
               "language": "English/Urdu",
               "url": "https://www.ilmkidunya.com/past-papers/9th-class-chemistry-past-papers/",
-              "badge": "📝 Past Papers"
+              "badge": "📝 Past Papers",
+              "level": "beginner"
             },
             {
               "title": "PhET Chemistry Simulations (Acids, Atoms)",
               "type": "Practice",
               "language": "English",
               "url": "https://phet.colorado.edu/en/simulations/filter?subjects=chemistry",
-              "badge": "🔬 Labs"
+              "badge": "🔬 Labs",
+              "level": "beginner"
             },
             {
               "title": "Punjab Board Past Papers Hub (All Subjects)",
               "type": "Practice",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/past-papers/",
-              "badge": "📝 Board Hub"
+              "badge": "📝 Board Hub",
+              "level": "beginner"
             },
             {
               "title": "Sabaq Foundation Learning Portal",
               "type": "Video",
               "language": "Urdu",
               "url": "https://sabaq.pk",
-              "badge": "🎥 Sabaq"
+              "badge": "🎥 Sabaq",
+              "level": "beginner"
             },
             {
               "title": "PCTB Official eBooks Repository",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://pctb.punjab.gov.pk/E-Books",
-              "badge": "📖 Official Books"
+              "badge": "📖 Official Books",
+              "level": "beginner"
             },
             {
               "title": "ChemCollective Virtual Lab Activities",
               "type": "Practice",
               "language": "English",
               "url": "https://chemcollective.org/activities",
-              "badge": "🧪 Virtual Lab"
+              "badge": "🧪 Virtual Lab",
+              "level": "beginner"
             }
           ]
         },
@@ -178,84 +200,96 @@
               "type": "Video",
               "language": "Urdu",
               "url": "https://sabaq.pk/video-tutorials/pakistan-9th-maths",
-              "badge": "🎥 Sabaq.pk"
+              "badge": "🎥 Sabaq.pk",
+              "level": "beginner"
             },
             {
               "title": "10th Class Maths Full Lectures (Urdu)",
               "type": "Video",
               "language": "Urdu",
               "url": "https://sabaq.pk/video-tutorials/pakistan-10th-maths",
-              "badge": "🎥 Sabaq.pk"
+              "badge": "🎥 Sabaq.pk",
+              "level": "beginner"
             },
             {
               "title": "Maths Solved Exercises + Notes (9th)",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/9th-class/maths/",
-              "badge": "📖 Notes"
+              "badge": "📖 Notes",
+              "level": "beginner"
             },
             {
               "title": "Maths Solved Exercises + Notes (10th)",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/10th-class/maths/",
-              "badge": "📖 Notes"
+              "badge": "📖 Notes",
+              "level": "beginner"
             },
             {
               "title": "Interactive Math Practice (Khan Academy)",
               "type": "Practice",
               "language": "English",
               "url": "https://www.khanacademy.org/math",
-              "badge": "🛠️ Khan Academy"
+              "badge": "🛠️ Khan Academy",
+              "level": "beginner"
             },
             {
               "title": "Maths Past Papers (Board Exams)",
               "type": "Practice",
               "language": "English/Urdu",
               "url": "https://www.ilmkidunya.com/past-papers/9th-class-maths-past-papers/",
-              "badge": "📝 Past Papers"
+              "badge": "📝 Past Papers",
+              "level": "beginner"
             },
             {
               "title": "Formula Sheet - Matric Math",
               "type": "Read",
               "language": "English",
               "url": "https://www.slideshare.net/search?searchfrom=header&q=matric+maths+formulas",
-              "badge": "📖 Formulas"
+              "badge": "📖 Formulas",
+              "level": "beginner"
             },
             {
               "title": "Punjab Board Past Papers Hub (All Subjects)",
               "type": "Practice",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/past-papers/",
-              "badge": "📝 Board Hub"
+              "badge": "📝 Board Hub",
+              "level": "beginner"
             },
             {
               "title": "Sabaq Foundation Learning Portal",
               "type": "Video",
               "language": "Urdu",
               "url": "https://sabaq.pk",
-              "badge": "🎥 Sabaq"
+              "badge": "🎥 Sabaq",
+              "level": "beginner"
             },
             {
               "title": "PCTB Official eBooks Repository",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://pctb.punjab.gov.pk/E-Books",
-              "badge": "📖 Official Books"
+              "badge": "📖 Official Books",
+              "level": "beginner"
             },
             {
               "title": "IXL Math Skills Practice",
               "type": "Practice",
               "language": "English",
               "url": "https://www.ixl.com/math",
-              "badge": "🛠️ Skills"
+              "badge": "🛠️ Skills",
+              "level": "beginner"
             },
             {
               "title": "Math Revision Worksheets (Printable)",
               "type": "Read",
               "language": "English",
               "url": "https://www.mathworksheets4kids.com/",
-              "badge": "📄 Worksheets"
+              "badge": "📄 Worksheets",
+              "level": "beginner"
             }
           ]
         },
@@ -267,77 +301,88 @@
               "type": "Video",
               "language": "Urdu",
               "url": "https://sabaq.pk/video-tutorials/pakistan-9th-biology",
-              "badge": "🎥 Sabaq.pk"
+              "badge": "🎥 Sabaq.pk",
+              "level": "beginner"
             },
             {
               "title": "Biology 10th Class Full Lectures (Urdu)",
               "type": "Video",
               "language": "Urdu",
               "url": "https://sabaq.pk/video-tutorials/pakistan-10th-biology",
-              "badge": "🎥 Sabaq.pk"
+              "badge": "🎥 Sabaq.pk",
+              "level": "beginner"
             },
             {
               "title": "Biology Notes + Diagrams (9th)",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/9th-class/biology/",
-              "badge": "📖 Notes"
+              "badge": "📖 Notes",
+              "level": "beginner"
             },
             {
               "title": "Biology Notes + Diagrams (10th)",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/10th-class/biology/",
-              "badge": "📖 Notes"
+              "badge": "📖 Notes",
+              "level": "beginner"
             },
             {
               "title": "3D Biology Simulations (PhET)",
               "type": "Practice",
               "language": "English",
               "url": "https://phet.colorado.edu/en/simulations/filter?subjects=biology",
-              "badge": "🔬 3D Labs"
+              "badge": "🔬 3D Labs",
+              "level": "beginner"
             },
             {
               "title": "PCTB Biology Textbook (PDF)",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://pctb.punjab.gov.pk/E-Books",
-              "badge": "📖 Textbook"
+              "badge": "📖 Textbook",
+              "level": "beginner"
             },
             {
               "title": "Biology Past Papers Punjab Board",
               "type": "Practice",
               "language": "English/Urdu",
               "url": "https://www.ilmkidunya.com/past-papers/9th-class-biology-past-papers/",
-              "badge": "📝 Past Papers"
+              "badge": "📝 Past Papers",
+              "level": "beginner"
             },
             {
               "title": "Punjab Board Past Papers Hub (All Subjects)",
               "type": "Practice",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/past-papers/",
-              "badge": "📝 Board Hub"
+              "badge": "📝 Board Hub",
+              "level": "beginner"
             },
             {
               "title": "Sabaq Foundation Learning Portal",
               "type": "Video",
               "language": "Urdu",
               "url": "https://sabaq.pk",
-              "badge": "🎥 Sabaq"
+              "badge": "🎥 Sabaq",
+              "level": "beginner"
             },
             {
               "title": "Biology Dictionary and Concepts",
               "type": "Read",
               "language": "English",
               "url": "https://www.biologyonline.com/dictionary",
-              "badge": "📖 Dictionary"
+              "badge": "📖 Dictionary",
+              "level": "beginner"
             },
             {
               "title": "Khan Academy Biology Unit Practice",
               "type": "Practice",
               "language": "English",
               "url": "https://www.khanacademy.org/science/biology",
-              "badge": "🛠️ Unit Practice"
+              "badge": "🛠️ Unit Practice",
+              "level": "beginner"
             }
           ]
         },
@@ -349,70 +394,80 @@
               "type": "Video",
               "language": "Urdu",
               "url": "https://sabaq.pk/video-tutorials/pakistan-9th-computer-science",
-              "badge": "🎥 Sabaq.pk"
+              "badge": "🎥 Sabaq.pk",
+              "level": "beginner"
             },
             {
               "title": "Computer 10th Class Lectures (Urdu)",
               "type": "Video",
               "language": "Urdu",
               "url": "https://sabaq.pk/video-tutorials/pakistan-10th-computer-science",
-              "badge": "🎥 Sabaq.pk"
+              "badge": "🎥 Sabaq.pk",
+              "level": "beginner"
             },
             {
               "title": "Introduction to HTML/CSS (W3Schools)",
               "type": "Read",
               "language": "English",
               "url": "https://www.w3schools.com/html/",
-              "badge": "📖 Web Dev"
+              "badge": "📖 Web Dev",
+              "level": "beginner"
             },
             {
               "title": "Python Beginner Projects (freeCodeCamp)",
               "type": "Practice",
               "language": "English",
               "url": "https://www.freecodecamp.org/news/python-projects-for-beginners/",
-              "badge": "🐍 Python"
+              "badge": "🐍 Python",
+              "level": "beginner"
             },
             {
               "title": "Computer MCQs Chapter-wise",
               "type": "Practice",
               "language": "English/Urdu",
               "url": "https://www.pakistanbix.com/computer-mcqs/",
-              "badge": "🛠️ MCQs"
+              "badge": "🛠️ MCQs",
+              "level": "beginner"
             },
             {
               "title": "Punjab Board Past Papers Hub (All Subjects)",
               "type": "Practice",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/past-papers/",
-              "badge": "📝 Board Hub"
+              "badge": "📝 Board Hub",
+              "level": "beginner"
             },
             {
               "title": "Sabaq Foundation Learning Portal",
               "type": "Video",
               "language": "Urdu",
               "url": "https://sabaq.pk",
-              "badge": "🎥 Sabaq"
+              "badge": "🎥 Sabaq",
+              "level": "beginner"
             },
             {
               "title": "PCTB Official eBooks Repository",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://pctb.punjab.gov.pk/E-Books",
-              "badge": "📖 Official Books"
+              "badge": "📖 Official Books",
+              "level": "beginner"
             },
             {
               "title": "Scratch Coding Activities",
               "type": "Practice",
               "language": "English",
               "url": "https://scratch.mit.edu/ideas",
-              "badge": "🧩 Scratch"
+              "badge": "🧩 Scratch",
+              "level": "beginner"
             },
             {
               "title": "CS Unplugged Activities",
               "type": "Read",
               "language": "English",
               "url": "https://www.csunplugged.org/en/resources/",
-              "badge": "📖 CS Activities"
+              "badge": "📖 CS Activities",
+              "level": "beginner"
             }
           ]
         },
@@ -424,70 +479,80 @@
               "type": "Video",
               "language": "Urdu",
               "url": "https://www.youtube.com/results?search_query=english+grammar+in+urdu+class+9",
-              "badge": "🎥 Grammar"
+              "badge": "🎥 Grammar",
+              "level": "beginner"
             },
             {
               "title": "Active & Passive Voice - Easy Tricks",
               "type": "Video",
               "language": "Urdu",
               "url": "https://www.youtube.com/results?search_query=active+passive+voice+tricks+urdu",
-              "badge": "🎥 Tricks"
+              "badge": "🎥 Tricks",
+              "level": "beginner"
             },
             {
               "title": "English Notes + Essays (Punjab Board)",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/9th-class/english/",
-              "badge": "📖 Notes"
+              "badge": "📖 Notes",
+              "level": "beginner"
             },
             {
               "title": "Interactive Grammar Exercises",
               "type": "Practice",
               "language": "English",
               "url": "https://www.perfect-english-grammar.com/grammar-exercises.html",
-              "badge": "🛠️ Exercises"
+              "badge": "🛠️ Exercises",
+              "level": "beginner"
             },
             {
               "title": "English Past Papers (Board Exams)",
               "type": "Practice",
               "language": "English",
               "url": "https://www.ilmkidunya.com/past-papers/9th-class-english-past-papers/",
-              "badge": "📝 Past Papers"
+              "badge": "📝 Past Papers",
+              "level": "beginner"
             },
             {
               "title": "Punjab Board Past Papers Hub (All Subjects)",
               "type": "Practice",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/past-papers/",
-              "badge": "📝 Board Hub"
+              "badge": "📝 Board Hub",
+              "level": "beginner"
             },
             {
               "title": "Sabaq Foundation Learning Portal",
               "type": "Video",
               "language": "Urdu",
               "url": "https://sabaq.pk",
-              "badge": "🎥 Sabaq"
+              "badge": "🎥 Sabaq",
+              "level": "beginner"
             },
             {
               "title": "PCTB Official eBooks Repository",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://pctb.punjab.gov.pk/E-Books",
-              "badge": "📖 Official Books"
+              "badge": "📖 Official Books",
+              "level": "beginner"
             },
             {
               "title": "Grammarly Writing Handbook",
               "type": "Read",
               "language": "English",
               "url": "https://www.grammarly.com/blog/",
-              "badge": "📖 Writing"
+              "badge": "📖 Writing",
+              "level": "beginner"
             },
             {
               "title": "Essay and Paragraph Practice Topics",
               "type": "Practice",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/urdu-essays",
-              "badge": "📝 Writing Practice"
+              "badge": "📝 Writing Practice",
+              "level": "beginner"
             }
           ]
         },
@@ -499,63 +564,72 @@
               "type": "Video",
               "language": "Urdu",
               "url": "https://sabaq.pk/video-tutorials/pakistan-9th-islamiat",
-              "badge": "🎥 Sabaq.pk"
+              "badge": "🎥 Sabaq.pk",
+              "level": "beginner"
             },
             {
               "title": "Islamiat 10th Class Lectures (Urdu)",
               "type": "Video",
               "language": "Urdu",
               "url": "https://sabaq.pk/video-tutorials/pakistan-10th-islamiat",
-              "badge": "🎥 Sabaq.pk"
+              "badge": "🎥 Sabaq.pk",
+              "level": "beginner"
             },
             {
               "title": "Islamiat Notes + Short Questions",
               "type": "Read",
               "language": "Urdu",
               "url": "https://www.ilmkidunya.com/9th-class/islamiat/",
-              "badge": "📖 Notes"
+              "badge": "📖 Notes",
+              "level": "beginner"
             },
             {
               "title": "Islamic Studies MCQs Practice",
               "type": "Practice",
               "language": "English/Urdu",
               "url": "https://www.pakistanbix.com/islamiat-mcqs/",
-              "badge": "🛠️ MCQs"
+              "badge": "🛠️ MCQs",
+              "level": "beginner"
             },
             {
               "title": "PCTB Islamiat Textbook (PDF)",
               "type": "Read",
               "language": "Urdu",
               "url": "https://pctb.punjab.gov.pk/E-Books",
-              "badge": "📖 Textbook"
+              "badge": "📖 Textbook",
+              "level": "beginner"
             },
             {
               "title": "Punjab Board Past Papers Hub (All Subjects)",
               "type": "Practice",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/past-papers/",
-              "badge": "📝 Board Hub"
+              "badge": "📝 Board Hub",
+              "level": "beginner"
             },
             {
               "title": "Sabaq Foundation Learning Portal",
               "type": "Video",
               "language": "Urdu",
               "url": "https://sabaq.pk",
-              "badge": "🎥 Sabaq"
+              "badge": "🎥 Sabaq",
+              "level": "beginner"
             },
             {
               "title": "Federal Board Model Papers",
               "type": "Practice",
               "language": "Urdu/English",
               "url": "https://fbise.edu.pk/",
-              "badge": "📝 Federal Board"
+              "badge": "📝 Federal Board",
+              "level": "beginner"
             },
             {
               "title": "Textbook Resource Center (PTB)",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://ptb.punjab.gov.pk/",
-              "badge": "📖 PTB"
+              "badge": "📖 PTB",
+              "level": "beginner"
             }
           ]
         },
@@ -567,70 +641,80 @@
               "type": "Video",
               "language": "Urdu",
               "url": "https://sabaq.pk/video-tutorials/pakistan-9th-pak-studies",
-              "badge": "🎥 Sabaq.pk"
+              "badge": "🎥 Sabaq.pk",
+              "level": "beginner"
             },
             {
               "title": "Pakistan Studies 10th Lectures (Urdu)",
               "type": "Video",
               "language": "Urdu",
               "url": "https://sabaq.pk/video-tutorials/pakistan-10th-pak-studies",
-              "badge": "🎥 Sabaq.pk"
+              "badge": "🎥 Sabaq.pk",
+              "level": "beginner"
             },
             {
               "title": "Geography & History Notes + Maps",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/9th-class/pakistan-studies/",
-              "badge": "📖 Notes"
+              "badge": "📖 Notes",
+              "level": "beginner"
             },
             {
               "title": "Pak Studies MCQs (Chapter-wise)",
               "type": "Practice",
               "language": "English",
               "url": "https://www.pakistanbix.com/pakistan-studies-mcqs/",
-              "badge": "🛠️ MCQs"
+              "badge": "🛠️ MCQs",
+              "level": "beginner"
             },
             {
               "title": "Pak Studies Past Papers",
               "type": "Practice",
               "language": "English/Urdu",
               "url": "https://www.ilmkidunya.com/past-papers/9th-class-pakistan-studies-past-papers/",
-              "badge": "📝 Past Papers"
+              "badge": "📝 Past Papers",
+              "level": "beginner"
             },
             {
               "title": "Punjab Board Past Papers Hub (All Subjects)",
               "type": "Practice",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/past-papers/",
-              "badge": "📝 Board Hub"
+              "badge": "📝 Board Hub",
+              "level": "beginner"
             },
             {
               "title": "Sabaq Foundation Learning Portal",
               "type": "Video",
               "language": "Urdu",
               "url": "https://sabaq.pk",
-              "badge": "🎥 Sabaq"
+              "badge": "🎥 Sabaq",
+              "level": "beginner"
             },
             {
               "title": "PCTB Official eBooks Repository",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://pctb.punjab.gov.pk/E-Books",
-              "badge": "📖 Official Books"
+              "badge": "📖 Official Books",
+              "level": "beginner"
             },
             {
               "title": "Federal Board Model Papers",
               "type": "Practice",
               "language": "Urdu/English",
               "url": "https://fbise.edu.pk/",
-              "badge": "📝 Federal Board"
+              "badge": "📝 Federal Board",
+              "level": "beginner"
             },
             {
               "title": "Textbook Resource Center (PTB)",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://ptb.punjab.gov.pk/",
-              "badge": "📖 PTB"
+              "badge": "📖 PTB",
+              "level": "beginner"
             }
           ]
         },
@@ -642,49 +726,56 @@
               "type": "Video",
               "language": "Urdu",
               "url": "https://www.youtube.com/results?search_query=urdu+grammar+class+9+10+lectures",
-              "badge": "🎥 Grammar"
+              "badge": "🎥 Grammar",
+              "level": "beginner"
             },
             {
               "title": "Punjab Board Urdu Textbook (PDF)",
               "type": "Read",
               "language": "Urdu",
               "url": "https://pctb.punjab.gov.pk/E-Books",
-              "badge": "📖 Textbook"
+              "badge": "📖 Textbook",
+              "level": "beginner"
             },
             {
               "title": "Urdu Essay + Letter Writing Guide",
               "type": "Read",
               "language": "Urdu",
               "url": "https://www.ilmkidunya.com/urdu-essays",
-              "badge": "📝 Writing"
+              "badge": "📝 Writing",
+              "level": "beginner"
             },
             {
               "title": "Urdu Past Papers (Board Exams)",
               "type": "Practice",
               "language": "Urdu",
               "url": "https://www.ilmkidunya.com/past-papers/9th-class-urdu-past-papers/",
-              "badge": "📝 Past Papers"
+              "badge": "📝 Past Papers",
+              "level": "beginner"
             },
             {
               "title": "Punjab Board Past Papers Hub (All Subjects)",
               "type": "Practice",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/past-papers/",
-              "badge": "📝 Board Hub"
+              "badge": "📝 Board Hub",
+              "level": "beginner"
             },
             {
               "title": "Sabaq Foundation Learning Portal",
               "type": "Video",
               "language": "Urdu",
               "url": "https://sabaq.pk",
-              "badge": "🎥 Sabaq"
+              "badge": "🎥 Sabaq",
+              "level": "beginner"
             },
             {
               "title": "Grammarly Writing Handbook",
               "type": "Read",
               "language": "English",
               "url": "https://www.grammarly.com/blog/",
-              "badge": "📖 Writing"
+              "badge": "📖 Writing",
+              "level": "beginner"
             }
           ]
         }
@@ -702,84 +793,96 @@
               "type": "Video",
               "language": "Urdu",
               "url": "https://sabaq.pk/video-tutorials/pakistan-fsc-physics",
-              "badge": "🎥 Sabaq.pk"
+              "badge": "🎥 Sabaq.pk",
+              "level": "intermediate"
             },
             {
               "title": "FSc Part 2 Physics Full Lectures (Urdu)",
               "type": "Video",
               "language": "Urdu",
               "url": "https://www.youtube.com/results?search_query=fsc+part+2+physics+lectures+urdu",
-              "badge": "🎥 Lectures"
+              "badge": "🎥 Lectures",
+              "level": "intermediate"
             },
             {
               "title": "FSc Physics Solved Numericals + Notes (Part 1)",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/study-resources/fsc-part-1-physics-notes/",
-              "badge": "📖 Notes"
+              "badge": "📖 Notes",
+              "level": "intermediate"
             },
             {
               "title": "FSc Physics Solved Numericals + Notes (Part 2)",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/study-resources/fsc-part-2-physics-notes/",
-              "badge": "📖 Notes"
+              "badge": "📖 Notes",
+              "level": "intermediate"
             },
             {
               "title": "Physics Concepts - Khan Academy",
               "type": "Video",
               "language": "English",
               "url": "https://www.khanacademy.org/science/physics",
-              "badge": "🎥 Concepts"
+              "badge": "🎥 Concepts",
+              "level": "intermediate"
             },
             {
               "title": "FSc Physics Past Papers (5 Years)",
               "type": "Practice",
               "language": "English/Urdu",
               "url": "https://www.ilmkidunya.com/past-papers/fsc-part-1-physics-past-papers/",
-              "badge": "📝 Past Papers"
+              "badge": "📝 Past Papers",
+              "level": "intermediate"
             },
             {
               "title": "Physics MCQs for FSc + Entry Test",
               "type": "Practice",
               "language": "English",
               "url": "https://www.pakistanbix.com/physics-mcqs/",
-              "badge": "🛠️ MCQs"
+              "badge": "🛠️ MCQs",
+              "level": "intermediate"
             },
             {
               "title": "Inter Part 1/2 Past Papers Mega Index",
               "type": "Practice",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/past-papers/intermediate-past-papers.aspx",
-              "badge": "📝 Inter Papers"
+              "badge": "📝 Inter Papers",
+              "level": "intermediate"
             },
             {
               "title": "KIPS Notes and Study Resources Guide",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/study-resources/",
-              "badge": "📖 Study Resources"
+              "badge": "📖 Study Resources",
+              "level": "intermediate"
             },
             {
               "title": "One-Day Before Exam Revision Tips",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/articles/",
-              "badge": "📌 Exam Tips"
+              "badge": "📌 Exam Tips",
+              "level": "intermediate"
             },
             {
               "title": "Topical MCQs for Entry Test Linkage",
               "type": "Practice",
               "language": "English",
               "url": "https://www.pakistanbix.com/",
-              "badge": "🛠️ Topic MCQs"
+              "badge": "🛠️ Topic MCQs",
+              "level": "intermediate"
             },
             {
               "title": "Nearpeer Concept Videos",
               "type": "Video",
               "language": "Urdu/English",
               "url": "https://nearpeer.net/",
-              "badge": "🎥 Nearpeer"
+              "badge": "🎥 Nearpeer",
+              "level": "intermediate"
             }
           ]
         },
@@ -791,84 +894,96 @@
               "type": "Video",
               "language": "Urdu",
               "url": "https://sabaq.pk/video-tutorials/pakistan-fsc-chemistry",
-              "badge": "🎥 Sabaq.pk"
+              "badge": "🎥 Sabaq.pk",
+              "level": "intermediate"
             },
             {
               "title": "FSc Part 2 Chemistry Lectures (Urdu)",
               "type": "Video",
               "language": "Urdu",
               "url": "https://www.youtube.com/results?search_query=fsc+part+2+chemistry+lectures+urdu",
-              "badge": "🎥 Lectures"
+              "badge": "🎥 Lectures",
+              "level": "intermediate"
             },
             {
               "title": "Organic Chemistry Mechanisms (Khan Academy)",
               "type": "Video",
               "language": "English",
               "url": "https://www.khanacademy.org/science/organic-chemistry",
-              "badge": "🎥 Organic Chem"
+              "badge": "🎥 Organic Chem",
+              "level": "intermediate"
             },
             {
               "title": "FSc Chemistry Notes Part 1 (Solved)",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/study-resources/fsc-part-1-chemistry-notes/",
-              "badge": "📖 Notes"
+              "badge": "📖 Notes",
+              "level": "intermediate"
             },
             {
               "title": "FSc Chemistry Notes Part 2 (Solved)",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/study-resources/fsc-part-2-chemistry-notes/",
-              "badge": "📖 Notes"
+              "badge": "📖 Notes",
+              "level": "intermediate"
             },
             {
               "title": "Chemistry MCQs for Board + MDCAT",
               "type": "Practice",
               "language": "English",
               "url": "https://www.pakistanbix.com/chemistry-mcqs/",
-              "badge": "🛠️ MCQs"
+              "badge": "🛠️ MCQs",
+              "level": "intermediate"
             },
             {
               "title": "Chemistry Past Papers (FSc Punjab Board)",
               "type": "Practice",
               "language": "English/Urdu",
               "url": "https://www.ilmkidunya.com/past-papers/fsc-part-1-chemistry-past-papers/",
-              "badge": "📝 Past Papers"
+              "badge": "📝 Past Papers",
+              "level": "intermediate"
             },
             {
               "title": "Inter Part 1/2 Past Papers Mega Index",
               "type": "Practice",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/past-papers/intermediate-past-papers.aspx",
-              "badge": "📝 Inter Papers"
+              "badge": "📝 Inter Papers",
+              "level": "intermediate"
             },
             {
               "title": "KIPS Notes and Study Resources Guide",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/study-resources/",
-              "badge": "📖 Study Resources"
+              "badge": "📖 Study Resources",
+              "level": "intermediate"
             },
             {
               "title": "One-Day Before Exam Revision Tips",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/articles/",
-              "badge": "📌 Exam Tips"
+              "badge": "📌 Exam Tips",
+              "level": "intermediate"
             },
             {
               "title": "Topical MCQs for Entry Test Linkage",
               "type": "Practice",
               "language": "English",
               "url": "https://www.pakistanbix.com/",
-              "badge": "🛠️ Topic MCQs"
+              "badge": "🛠️ Topic MCQs",
+              "level": "intermediate"
             },
             {
               "title": "Nearpeer Concept Videos",
               "type": "Video",
               "language": "Urdu/English",
               "url": "https://nearpeer.net/",
-              "badge": "🎥 Nearpeer"
+              "badge": "🎥 Nearpeer",
+              "level": "intermediate"
             }
           ]
         },
@@ -880,84 +995,96 @@
               "type": "Video",
               "language": "Urdu",
               "url": "https://sabaq.pk/video-tutorials/pakistan-fsc-maths",
-              "badge": "🎥 Sabaq.pk"
+              "badge": "🎥 Sabaq.pk",
+              "level": "intermediate"
             },
             {
               "title": "FSc Maths Part 2 Full Lectures (Urdu)",
               "type": "Video",
               "language": "Urdu",
               "url": "https://www.youtube.com/results?search_query=fsc+part+2+maths+lectures+urdu",
-              "badge": "🎥 Lectures"
+              "badge": "🎥 Lectures",
+              "level": "intermediate"
             },
             {
               "title": "Linear Algebra - Khan Academy",
               "type": "Video",
               "language": "English",
               "url": "https://www.khanacademy.org/math/linear-algebra",
-              "badge": "🎥 Linear Algebra"
+              "badge": "🎥 Linear Algebra",
+              "level": "intermediate"
             },
             {
               "title": "FSc Maths Solved Exercises + Notes (Part 1)",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/study-resources/fsc-part-1-maths-notes/",
-              "badge": "📖 Notes"
+              "badge": "📖 Notes",
+              "level": "intermediate"
             },
             {
               "title": "FSc Maths Solved Exercises + Notes (Part 2)",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/study-resources/fsc-part-2-maths-notes/",
-              "badge": "📖 Notes"
+              "badge": "📖 Notes",
+              "level": "intermediate"
             },
             {
               "title": "Maths Past Papers (FSc Board)",
               "type": "Practice",
               "language": "English/Urdu",
               "url": "https://www.ilmkidunya.com/past-papers/fsc-part-1-maths-past-papers/",
-              "badge": "📝 Past Papers"
+              "badge": "📝 Past Papers",
+              "level": "intermediate"
             },
             {
               "title": "Math Practice Problems (Khan Academy)",
               "type": "Practice",
               "language": "English",
               "url": "https://www.khanacademy.org/math",
-              "badge": "🛠️ Practice"
+              "badge": "🛠️ Practice",
+              "level": "intermediate"
             },
             {
               "title": "Inter Part 1/2 Past Papers Mega Index",
               "type": "Practice",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/past-papers/intermediate-past-papers.aspx",
-              "badge": "📝 Inter Papers"
+              "badge": "📝 Inter Papers",
+              "level": "intermediate"
             },
             {
               "title": "KIPS Notes and Study Resources Guide",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/study-resources/",
-              "badge": "📖 Study Resources"
+              "badge": "📖 Study Resources",
+              "level": "intermediate"
             },
             {
               "title": "One-Day Before Exam Revision Tips",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/articles/",
-              "badge": "📌 Exam Tips"
+              "badge": "📌 Exam Tips",
+              "level": "intermediate"
             },
             {
               "title": "Paul's Online Math Notes",
               "type": "Read",
               "language": "English",
               "url": "https://tutorial.math.lamar.edu/",
-              "badge": "📖 Advanced Notes"
+              "badge": "📖 Advanced Notes",
+              "level": "intermediate"
             },
             {
               "title": "Symbolab Practice Problems",
               "type": "Practice",
               "language": "English",
               "url": "https://www.symbolab.com/practice",
-              "badge": "🛠️ Solver Practice"
+              "badge": "🛠️ Solver Practice",
+              "level": "intermediate"
             }
           ]
         },
@@ -969,84 +1096,96 @@
               "type": "Video",
               "language": "Urdu",
               "url": "https://sabaq.pk/video-tutorials/pakistan-fsc-biology",
-              "badge": "🎥 Sabaq.pk"
+              "badge": "🎥 Sabaq.pk",
+              "level": "intermediate"
             },
             {
               "title": "FSc Part 2 Biology Full Lectures (Urdu)",
               "type": "Video",
               "language": "Urdu",
               "url": "https://www.youtube.com/results?search_query=fsc+part+2+biology+lectures+urdu",
-              "badge": "🎥 Lectures"
+              "badge": "🎥 Lectures",
+              "level": "intermediate"
             },
             {
               "title": "Human Physiology - Khan Academy",
               "type": "Video",
               "language": "English",
               "url": "https://www.khanacademy.org/science/biology/human-biology",
-              "badge": "🎥 Physiology"
+              "badge": "🎥 Physiology",
+              "level": "intermediate"
             },
             {
               "title": "Biology Notes + Diagrams (Part 1)",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/fsc-part-1-biology-notes/",
-              "badge": "📖 Notes"
+              "badge": "📖 Notes",
+              "level": "intermediate"
             },
             {
               "title": "Biology Notes + Diagrams (Part 2)",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/fsc-part-2-biology-notes/",
-              "badge": "📖 Notes"
+              "badge": "📖 Notes",
+              "level": "intermediate"
             },
             {
               "title": "Biology Past Papers (FSc Board)",
               "type": "Practice",
               "language": "English/Urdu",
               "url": "https://www.ilmkidunya.com/past-papers/fsc-part-1-biology-past-papers/",
-              "badge": "📝 Past Papers"
+              "badge": "📝 Past Papers",
+              "level": "intermediate"
             },
             {
               "title": "Biology MCQs for MDCAT Prep",
               "type": "Practice",
               "language": "English",
               "url": "https://www.pakistanbix.com/biology-mcqs/",
-              "badge": "🛠️ MCQs"
+              "badge": "🛠️ MCQs",
+              "level": "intermediate"
             },
             {
               "title": "Inter Part 1/2 Past Papers Mega Index",
               "type": "Practice",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/past-papers/intermediate-past-papers.aspx",
-              "badge": "📝 Inter Papers"
+              "badge": "📝 Inter Papers",
+              "level": "intermediate"
             },
             {
               "title": "KIPS Notes and Study Resources Guide",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/study-resources/",
-              "badge": "📖 Study Resources"
+              "badge": "📖 Study Resources",
+              "level": "intermediate"
             },
             {
               "title": "One-Day Before Exam Revision Tips",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/articles/",
-              "badge": "📌 Exam Tips"
+              "badge": "📌 Exam Tips",
+              "level": "intermediate"
             },
             {
               "title": "Topical MCQs for Entry Test Linkage",
               "type": "Practice",
               "language": "English",
               "url": "https://www.pakistanbix.com/",
-              "badge": "🛠️ Topic MCQs"
+              "badge": "🛠️ Topic MCQs",
+              "level": "intermediate"
             },
             {
               "title": "Nearpeer Concept Videos",
               "type": "Video",
               "language": "Urdu/English",
               "url": "https://nearpeer.net/",
-              "badge": "🎥 Nearpeer"
+              "badge": "🎥 Nearpeer",
+              "level": "intermediate"
             }
           ]
         },
@@ -1058,77 +1197,88 @@
               "type": "Video",
               "language": "Urdu",
               "url": "https://sabaq.pk/video-tutorials/pakistan-ics-computer",
-              "badge": "🎥 Sabaq.pk"
+              "badge": "🎥 Sabaq.pk",
+              "level": "intermediate"
             },
             {
               "title": "C Language Full Course for ICS (Urdu)",
               "type": "Video",
               "language": "Urdu",
               "url": "https://www.youtube.com/results?search_query=ics+computer+c+language+urdu",
-              "badge": "🎥 C Programming"
+              "badge": "🎥 C Programming",
+              "level": "intermediate"
             },
             {
               "title": "Database Concepts & SQL (Urdu)",
               "type": "Video",
               "language": "Urdu",
               "url": "https://www.youtube.com/results?search_query=ics+computer+database+urdu",
-              "badge": "🎥 Databases"
+              "badge": "🎥 Databases",
+              "level": "intermediate"
             },
             {
               "title": "ICS Computer Notes (Solved)",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/ics-part-1-computer-notes/",
-              "badge": "📖 Notes"
+              "badge": "📖 Notes",
+              "level": "intermediate"
             },
             {
               "title": "Interactive SQL Practice (W3Schools)",
               "type": "Practice",
               "language": "English",
               "url": "https://www.w3schools.com/sql/",
-              "badge": "🛠️ SQL Lab"
+              "badge": "🛠️ SQL Lab",
+              "level": "intermediate"
             },
             {
               "title": "ICS Computer Past Papers",
               "type": "Practice",
               "language": "English/Urdu",
               "url": "https://www.ilmkidunya.com/past-papers/ics-part-1-computer-past-papers/",
-              "badge": "📝 Past Papers"
+              "badge": "📝 Past Papers",
+              "level": "intermediate"
             },
             {
               "title": "Inter Part 1/2 Past Papers Mega Index",
               "type": "Practice",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/past-papers/intermediate-past-papers.aspx",
-              "badge": "📝 Inter Papers"
+              "badge": "📝 Inter Papers",
+              "level": "intermediate"
             },
             {
               "title": "KIPS Notes and Study Resources Guide",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/study-resources/",
-              "badge": "📖 Study Resources"
+              "badge": "📖 Study Resources",
+              "level": "intermediate"
             },
             {
               "title": "One-Day Before Exam Revision Tips",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/articles/",
-              "badge": "📌 Exam Tips"
+              "badge": "📌 Exam Tips",
+              "level": "intermediate"
             },
             {
               "title": "C++ Practice Problems (HackerRank)",
               "type": "Practice",
               "language": "English",
               "url": "https://www.hackerrank.com/domains/cpp",
-              "badge": "🛠️ C++ Practice"
+              "badge": "🛠️ C++ Practice",
+              "level": "intermediate"
             },
             {
               "title": "Programming Fundamentals Notes",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.geeksforgeeks.org/c-plus-plus/",
-              "badge": "📖 PF Notes"
+              "badge": "📖 PF Notes",
+              "level": "intermediate"
             }
           ]
         },
@@ -1140,70 +1290,80 @@
               "type": "Video",
               "language": "Urdu",
               "url": "https://www.youtube.com/results?search_query=icom+accounting+part+1+urdu",
-              "badge": "🎥 Basic Acc"
+              "badge": "🎥 Basic Acc",
+              "level": "intermediate"
             },
             {
               "title": "Principles of Accounting Part 2 (Urdu)",
               "type": "Video",
               "language": "Urdu",
               "url": "https://www.youtube.com/results?search_query=icom+accounting+part+2+urdu",
-              "badge": "🎥 Adv Acc"
+              "badge": "🎥 Adv Acc",
+              "level": "intermediate"
             },
             {
               "title": "Accounting Concepts & Quizzes (Online)",
               "type": "Practice",
               "language": "English",
               "url": "https://www.accountingcoach.com/",
-              "badge": "🛠️ Acc Coach"
+              "badge": "🛠️ Acc Coach",
+              "level": "intermediate"
             },
             {
               "title": "I.Com Accounting Notes (Solved)",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/icom-part-1-accounting-notes/",
-              "badge": "📖 Notes"
+              "badge": "📖 Notes",
+              "level": "intermediate"
             },
             {
               "title": "Accounting Past Papers (I.Com Board)",
               "type": "Practice",
               "language": "English/Urdu",
               "url": "https://www.ilmkidunya.com/past-papers/icom-part-1-accounting-past-papers/",
-              "badge": "📝 Past Papers"
+              "badge": "📝 Past Papers",
+              "level": "intermediate"
             },
             {
               "title": "Inter Part 1/2 Past Papers Mega Index",
               "type": "Practice",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/past-papers/intermediate-past-papers.aspx",
-              "badge": "📝 Inter Papers"
+              "badge": "📝 Inter Papers",
+              "level": "intermediate"
             },
             {
               "title": "KIPS Notes and Study Resources Guide",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/study-resources/",
-              "badge": "📖 Study Resources"
+              "badge": "📖 Study Resources",
+              "level": "intermediate"
             },
             {
               "title": "One-Day Before Exam Revision Tips",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/articles/",
-              "badge": "📌 Exam Tips"
+              "badge": "📌 Exam Tips",
+              "level": "intermediate"
             },
             {
               "title": "Investopedia Finance Basics",
               "type": "Read",
               "language": "English",
               "url": "https://www.investopedia.com/financial-term-dictionary-4769738",
-              "badge": "📖 Glossary"
+              "badge": "📖 Glossary",
+              "level": "intermediate"
             },
             {
               "title": "Quizizz Business/Economics Practice",
               "type": "Practice",
               "language": "English",
               "url": "https://quizizz.com/",
-              "badge": "🛠️ Quizzes"
+              "badge": "🛠️ Quizzes",
+              "level": "intermediate"
             }
           ]
         },
@@ -1215,63 +1375,72 @@
               "type": "Video",
               "language": "Urdu",
               "url": "https://www.youtube.com/results?search_query=ics+economics+urdu+lectures",
-              "badge": "🎥 Economics"
+              "badge": "🎥 Economics",
+              "level": "intermediate"
             },
             {
               "title": "Khan Academy Economics",
               "type": "Video",
               "language": "English",
               "url": "https://www.khanacademy.org/economics-finance-domain",
-              "badge": "🎥 Khan Academy"
+              "badge": "🎥 Khan Academy",
+              "level": "intermediate"
             },
             {
               "title": "Economics Notes (FSc/I.Com Level)",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/fsc-part-1-economics-notes/",
-              "badge": "📖 Notes"
+              "badge": "📖 Notes",
+              "level": "intermediate"
             },
             {
               "title": "Economics Past Papers",
               "type": "Practice",
               "language": "English/Urdu",
               "url": "https://www.ilmkidunya.com/past-papers/icom-part-1-economics-past-papers/",
-              "badge": "📝 Past Papers"
+              "badge": "📝 Past Papers",
+              "level": "intermediate"
             },
             {
               "title": "Inter Part 1/2 Past Papers Mega Index",
               "type": "Practice",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/past-papers/intermediate-past-papers.aspx",
-              "badge": "📝 Inter Papers"
+              "badge": "📝 Inter Papers",
+              "level": "intermediate"
             },
             {
               "title": "KIPS Notes and Study Resources Guide",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/study-resources/",
-              "badge": "📖 Study Resources"
+              "badge": "📖 Study Resources",
+              "level": "intermediate"
             },
             {
               "title": "One-Day Before Exam Revision Tips",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/articles/",
-              "badge": "📌 Exam Tips"
+              "badge": "📌 Exam Tips",
+              "level": "intermediate"
             },
             {
               "title": "Investopedia Finance Basics",
               "type": "Read",
               "language": "English",
               "url": "https://www.investopedia.com/financial-term-dictionary-4769738",
-              "badge": "📖 Glossary"
+              "badge": "📖 Glossary",
+              "level": "intermediate"
             },
             {
               "title": "Quizizz Business/Economics Practice",
               "type": "Practice",
               "language": "English",
               "url": "https://quizizz.com/",
-              "badge": "🛠️ Quizzes"
+              "badge": "🛠️ Quizzes",
+              "level": "intermediate"
             }
           ]
         },
@@ -1283,42 +1452,48 @@
               "type": "Video",
               "language": "Urdu",
               "url": "https://sabaq.pk/video-tutorials/pakistan-fsc-islamiat",
-              "badge": "🎥 Sabaq.pk"
+              "badge": "🎥 Sabaq.pk",
+              "level": "intermediate"
             },
             {
               "title": "Islamiat Notes (FSc Punjab Board)",
               "type": "Read",
               "language": "Urdu",
               "url": "https://www.ilmkidunya.com/fsc-part-1-islamiat-notes/",
-              "badge": "📖 Notes"
+              "badge": "📖 Notes",
+              "level": "intermediate"
             },
             {
               "title": "Islamiat Past Papers (FSc Board)",
               "type": "Practice",
               "language": "Urdu",
               "url": "https://www.ilmkidunya.com/past-papers/fsc-part-1-islamiat-past-papers/",
-              "badge": "📝 Past Papers"
+              "badge": "📝 Past Papers",
+              "level": "intermediate"
             },
             {
               "title": "Inter Part 1/2 Past Papers Mega Index",
               "type": "Practice",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/past-papers/intermediate-past-papers.aspx",
-              "badge": "📝 Inter Papers"
+              "badge": "📝 Inter Papers",
+              "level": "intermediate"
             },
             {
               "title": "KIPS Notes and Study Resources Guide",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/study-resources/",
-              "badge": "📖 Study Resources"
+              "badge": "📖 Study Resources",
+              "level": "intermediate"
             },
             {
               "title": "One-Day Before Exam Revision Tips",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/articles/",
-              "badge": "📌 Exam Tips"
+              "badge": "📌 Exam Tips",
+              "level": "intermediate"
             }
           ]
         },
@@ -1330,42 +1505,48 @@
               "type": "Video",
               "language": "Urdu",
               "url": "https://www.youtube.com/results?search_query=fsc+pakistan+studies+lectures+urdu",
-              "badge": "🎥 Lectures"
+              "badge": "🎥 Lectures",
+              "level": "intermediate"
             },
             {
               "title": "Pak Studies Notes (FSc Level)",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/fsc-part-1-pakistan-studies-notes/",
-              "badge": "📖 Notes"
+              "badge": "📖 Notes",
+              "level": "intermediate"
             },
             {
               "title": "Pak Studies MCQs (FSc Level)",
               "type": "Practice",
               "language": "English/Urdu",
               "url": "https://www.pakistanbix.com/pakistan-studies-mcqs/",
-              "badge": "🛠️ MCQs"
+              "badge": "🛠️ MCQs",
+              "level": "intermediate"
             },
             {
               "title": "Inter Part 1/2 Past Papers Mega Index",
               "type": "Practice",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/past-papers/intermediate-past-papers.aspx",
-              "badge": "📝 Inter Papers"
+              "badge": "📝 Inter Papers",
+              "level": "intermediate"
             },
             {
               "title": "KIPS Notes and Study Resources Guide",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/study-resources/",
-              "badge": "📖 Study Resources"
+              "badge": "📖 Study Resources",
+              "level": "intermediate"
             },
             {
               "title": "One-Day Before Exam Revision Tips",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/articles/",
-              "badge": "📌 Exam Tips"
+              "badge": "📌 Exam Tips",
+              "level": "intermediate"
             }
           ]
         },
@@ -1377,42 +1558,48 @@
               "type": "Video",
               "language": "Urdu",
               "url": "https://www.youtube.com/results?search_query=fsc+urdu+lectures",
-              "badge": "🎥 Urdu"
+              "badge": "🎥 Urdu",
+              "level": "intermediate"
             },
             {
               "title": "Urdu Notes + Essays (FSc Punjab)",
               "type": "Read",
               "language": "Urdu",
               "url": "https://www.ilmkidunya.com/fsc-part-1-urdu-notes/",
-              "badge": "📖 Notes"
+              "badge": "📖 Notes",
+              "level": "intermediate"
             },
             {
               "title": "Urdu Past Papers (FSc Board)",
               "type": "Practice",
               "language": "Urdu",
               "url": "https://www.ilmkidunya.com/past-papers/fsc-part-1-urdu-past-papers/",
-              "badge": "📝 Past Papers"
+              "badge": "📝 Past Papers",
+              "level": "intermediate"
             },
             {
               "title": "Inter Part 1/2 Past Papers Mega Index",
               "type": "Practice",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/past-papers/intermediate-past-papers.aspx",
-              "badge": "📝 Inter Papers"
+              "badge": "📝 Inter Papers",
+              "level": "intermediate"
             },
             {
               "title": "KIPS Notes and Study Resources Guide",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/study-resources/",
-              "badge": "📖 Study Resources"
+              "badge": "📖 Study Resources",
+              "level": "intermediate"
             },
             {
               "title": "One-Day Before Exam Revision Tips",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/articles/",
-              "badge": "📌 Exam Tips"
+              "badge": "📌 Exam Tips",
+              "level": "intermediate"
             }
           ]
         }
@@ -1430,77 +1617,88 @@
               "type": "Video",
               "language": "Urdu",
               "url": "https://www.youtube.com/results?search_query=mdcat+biology+lectures+urdu",
-              "badge": "🎥 MDCAT Bio"
+              "badge": "🎥 MDCAT Bio",
+              "level": "intermediate"
             },
             {
               "title": "MDCAT Chemistry Crash Course (Urdu)",
               "type": "Video",
               "language": "Urdu",
               "url": "https://www.youtube.com/results?search_query=mdcat+chemistry+crash+course+urdu",
-              "badge": "🎥 Chemistry"
+              "badge": "🎥 Chemistry",
+              "level": "intermediate"
             },
             {
               "title": "MDCAT Physics Shortcuts & Tricks (Urdu)",
               "type": "Video",
               "language": "Urdu",
               "url": "https://www.youtube.com/results?search_query=mdcat+physics+tricks+urdu",
-              "badge": "🎥 Shortcuts"
+              "badge": "🎥 Shortcuts",
+              "level": "intermediate"
             },
             {
               "title": "MDCAT Past Papers + MCQ Bank",
               "type": "Practice",
               "language": "English",
               "url": "https://www.pakistanbix.com/mdcat-mcqs/",
-              "badge": "🛠️ Past Papers"
+              "badge": "🛠️ Past Papers",
+              "level": "intermediate"
             },
             {
               "title": "MDCAT Mock Tests Online (GoTest)",
               "type": "Practice",
               "language": "English",
               "url": "https://www.gotest.pk/mdcat-test-preparation-online/",
-              "badge": "🛠️ Mock Tests"
+              "badge": "🛠️ Mock Tests",
+              "level": "intermediate"
             },
             {
               "title": "PMC MDCAT Syllabus 2026 (Official)",
               "type": "Read",
               "language": "English",
               "url": "https://www.pmc.gov.pk/",
-              "badge": "📖 Syllabus"
+              "badge": "📖 Syllabus",
+              "level": "intermediate"
             },
             {
               "title": "Nearpeer MDCAT Course (Free Content)",
               "type": "Video",
               "language": "Urdu/English",
               "url": "https://nearpeer.com/",
-              "badge": "🎥 Nearpeer"
+              "badge": "🎥 Nearpeer",
+              "level": "intermediate"
             },
             {
               "title": "Timed Mock Tests (General)",
               "type": "Practice",
               "language": "English",
               "url": "https://www.gotest.pk/",
-              "badge": "⏱️ Timed Mock"
+              "badge": "⏱️ Timed Mock",
+              "level": "intermediate"
             },
             {
               "title": "Official Announcements and Dates",
               "type": "Read",
               "language": "English",
               "url": "https://www.nts.org.pk/",
-              "badge": "📅 Official Dates"
+              "badge": "📅 Official Dates",
+              "level": "intermediate"
             },
             {
               "title": "Preparation Strategy by Toppers",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.youtube.com/results?search_query=mdcat+topper+strategy",
-              "badge": "🎯 Strategy"
+              "badge": "🎯 Strategy",
+              "level": "intermediate"
             },
             {
               "title": "MDCAT Past Paper Discussion Videos",
               "type": "Video",
               "language": "Urdu",
               "url": "https://www.youtube.com/results?search_query=mdcat+past+paper+discussion",
-              "badge": "🎥 Paper Discussion"
+              "badge": "🎥 Paper Discussion",
+              "level": "intermediate"
             }
           ]
         },
@@ -1512,49 +1710,56 @@
               "type": "Video",
               "language": "Urdu",
               "url": "https://www.youtube.com/results?search_query=ecat+math+tricks+urdu",
-              "badge": "🎥 Math Tricks"
+              "badge": "🎥 Math Tricks",
+              "level": "intermediate"
             },
             {
               "title": "ECAT Physics Conceptual MCQs (Urdu)",
               "type": "Video",
               "language": "Urdu",
               "url": "https://www.youtube.com/results?search_query=ecat+physics+mcqs+urdu",
-              "badge": "🎥 Physics"
+              "badge": "🎥 Physics",
+              "level": "intermediate"
             },
             {
               "title": "UET ECAT Past Papers Online Test",
               "type": "Practice",
               "language": "English",
               "url": "https://www.gotest.pk/ecat-test-preparation-online/",
-              "badge": "🛠️ Mock Tests"
+              "badge": "🛠️ Mock Tests",
+              "level": "intermediate"
             },
             {
               "title": "ECAT Full Preparation Guide",
               "type": "Read",
               "language": "English",
               "url": "https://www.pakistanbix.com/ecat-mcqs/",
-              "badge": "📖 Guide"
+              "badge": "📖 Guide",
+              "level": "intermediate"
             },
             {
               "title": "Timed Mock Tests (General)",
               "type": "Practice",
               "language": "English",
               "url": "https://www.gotest.pk/",
-              "badge": "⏱️ Timed Mock"
+              "badge": "⏱️ Timed Mock",
+              "level": "intermediate"
             },
             {
               "title": "Official Announcements and Dates",
               "type": "Read",
               "language": "English",
               "url": "https://www.nts.org.pk/",
-              "badge": "📅 Official Dates"
+              "badge": "📅 Official Dates",
+              "level": "intermediate"
             },
             {
               "title": "Preparation Strategy by Toppers",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.youtube.com/results?search_query=mdcat+topper+strategy",
-              "badge": "🎯 Strategy"
+              "badge": "🎯 Strategy",
+              "level": "intermediate"
             }
           ]
         },
@@ -1566,56 +1771,64 @@
               "type": "Video",
               "language": "Urdu",
               "url": "https://www.youtube.com/results?search_query=nts+quantitative+reasoning+urdu",
-              "badge": "🎥 Quant Prep"
+              "badge": "🎥 Quant Prep",
+              "level": "intermediate"
             },
             {
               "title": "NTS Analytical Reasoning Tricks (Urdu)",
               "type": "Video",
               "language": "Urdu",
               "url": "https://www.youtube.com/results?search_query=nts+analytical+reasoning+urdu",
-              "badge": "🎥 Analytical"
+              "badge": "🎥 Analytical",
+              "level": "intermediate"
             },
             {
               "title": "NTS English Verbal Ability (Urdu)",
               "type": "Video",
               "language": "Urdu",
               "url": "https://www.youtube.com/results?search_query=nts+english+verbal+ability+urdu",
-              "badge": "🎥 Verbal"
+              "badge": "🎥 Verbal",
+              "level": "intermediate"
             },
             {
               "title": "NTS NAT Online Practice Tests",
               "type": "Practice",
               "language": "English",
               "url": "https://www.gotest.pk/nts-test-preparation-online/",
-              "badge": "🛠️ NTS Mock"
+              "badge": "🛠️ NTS Mock",
+              "level": "intermediate"
             },
             {
               "title": "NTS Past Papers (Official)",
               "type": "Practice",
               "language": "English",
               "url": "https://www.nts.org.pk/",
-              "badge": "📝 NTS Official"
+              "badge": "📝 NTS Official",
+              "level": "intermediate"
             },
             {
               "title": "Timed Mock Tests (General)",
               "type": "Practice",
               "language": "English",
               "url": "https://www.gotest.pk/",
-              "badge": "⏱️ Timed Mock"
+              "badge": "⏱️ Timed Mock",
+              "level": "intermediate"
             },
             {
               "title": "Preparation Strategy by Toppers",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.youtube.com/results?search_query=mdcat+topper+strategy",
-              "badge": "🎯 Strategy"
+              "badge": "🎯 Strategy",
+              "level": "intermediate"
             },
             {
               "title": "Analytical Reasoning Practice Sets",
               "type": "Practice",
               "language": "English",
               "url": "https://www.indiabix.com/logical-reasoning/questions-and-answers/",
-              "badge": "🧠 Reasoning"
+              "badge": "🧠 Reasoning",
+              "level": "intermediate"
             }
           ]
         },
@@ -1627,35 +1840,40 @@
               "type": "Video",
               "language": "Urdu",
               "url": "https://www.youtube.com/results?search_query=nums+entry+test+preparation+urdu",
-              "badge": "🎥 NUMS Prep"
+              "badge": "🎥 NUMS Prep",
+              "level": "intermediate"
             },
             {
               "title": "NUMS Past Papers + MCQs",
               "type": "Practice",
               "language": "English",
               "url": "https://www.gotest.pk/nums-test-preparation-online/",
-              "badge": "🛠️ Mock Tests"
+              "badge": "🛠️ Mock Tests",
+              "level": "intermediate"
             },
             {
               "title": "Timed Mock Tests (General)",
               "type": "Practice",
               "language": "English",
               "url": "https://www.gotest.pk/",
-              "badge": "⏱️ Timed Mock"
+              "badge": "⏱️ Timed Mock",
+              "level": "intermediate"
             },
             {
               "title": "Official Announcements and Dates",
               "type": "Read",
               "language": "English",
               "url": "https://www.nts.org.pk/",
-              "badge": "📅 Official Dates"
+              "badge": "📅 Official Dates",
+              "level": "intermediate"
             },
             {
               "title": "Preparation Strategy by Toppers",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.youtube.com/results?search_query=mdcat+topper+strategy",
-              "badge": "🎯 Strategy"
+              "badge": "🎯 Strategy",
+              "level": "intermediate"
             }
           ]
         },
@@ -1667,42 +1885,48 @@
               "type": "Video",
               "language": "Urdu",
               "url": "https://www.youtube.com/results?search_query=hec+hat+test+preparation+urdu",
-              "badge": "🎥 HAT Prep"
+              "badge": "🎥 HAT Prep",
+              "level": "intermediate"
             },
             {
               "title": "HEC HAT Past Papers & Sample Tests",
               "type": "Practice",
               "language": "English",
               "url": "https://www.gotest.pk/hec-hat-test-preparation-online/",
-              "badge": "🛠️ Practice"
+              "badge": "🛠️ Practice",
+              "level": "intermediate"
             },
             {
               "title": "Timed Mock Tests (General)",
               "type": "Practice",
               "language": "English",
               "url": "https://www.gotest.pk/",
-              "badge": "⏱️ Timed Mock"
+              "badge": "⏱️ Timed Mock",
+              "level": "intermediate"
             },
             {
               "title": "Official Announcements and Dates",
               "type": "Read",
               "language": "English",
               "url": "https://www.nts.org.pk/",
-              "badge": "📅 Official Dates"
+              "badge": "📅 Official Dates",
+              "level": "intermediate"
             },
             {
               "title": "Preparation Strategy by Toppers",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.youtube.com/results?search_query=mdcat+topper+strategy",
-              "badge": "🎯 Strategy"
+              "badge": "🎯 Strategy",
+              "level": "intermediate"
             },
             {
               "title": "Analytical Reasoning Practice Sets",
               "type": "Practice",
               "language": "English",
               "url": "https://www.indiabix.com/logical-reasoning/questions-and-answers/",
-              "badge": "🧠 Reasoning"
+              "badge": "🧠 Reasoning",
+              "level": "intermediate"
             }
           ]
         }
@@ -1720,70 +1944,80 @@
               "type": "Video",
               "language": "English",
               "url": "https://www.youtube.com/playlist?list=PLdo5W4Nhv31bbKJzrsKfMCE6WJvSdn_8F",
-              "badge": "🎥 Best Course"
+              "badge": "🎥 Best Course",
+              "level": "advanced"
             },
             {
               "title": "DSA in C++ - Love Babbar (Hindi/Urdu)",
               "type": "Video",
               "language": "Hindi",
               "url": "https://www.youtube.com/playlist?list=PLDzePYchuz0Vp0mXp6iI_8yC5tZInL_YV",
-              "badge": "🎥 C++ DSA"
+              "badge": "🎥 C++ DSA",
+              "level": "advanced"
             },
             {
               "title": "LeetCode Practice (Topic-wise Problems)",
               "type": "Practice",
               "language": "English",
               "url": "https://leetcode.com/problemset/all/",
-              "badge": "🛠️ LeetCode"
+              "badge": "🛠️ LeetCode",
+              "level": "advanced"
             },
             {
               "title": "DSA Notes & Cheatsheets (GeeksforGeeks)",
               "type": "Read",
               "language": "English",
               "url": "https://www.geeksforgeeks.org/data-structures-and-algorithms/",
-              "badge": "📖 Reference"
+              "badge": "📖 Reference",
+              "level": "advanced"
             },
             {
               "title": "MIT OpenCourseWare - Introduction to Algorithms",
               "type": "Video",
               "language": "English",
               "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
-              "badge": "🎥 MIT OCW"
+              "badge": "🎥 MIT OCW",
+              "level": "advanced"
             },
             {
               "title": "HackerRank DSA Challenges",
               "type": "Practice",
               "language": "English",
               "url": "https://www.hackerrank.com/domains/data-structures",
-              "badge": "🛠️ Challenges"
+              "badge": "🛠️ Challenges",
+              "level": "advanced"
             },
             {
               "title": "OpenStax Free University Textbooks",
               "type": "Read",
               "language": "English",
               "url": "https://openstax.org/subjects",
-              "badge": "📚 Textbooks"
+              "badge": "📚 Textbooks",
+              "level": "advanced"
             },
             {
               "title": "Coursera Free Audit Courses",
               "type": "Video",
               "language": "English",
               "url": "https://www.coursera.org/courses?query=computer%20science",
-              "badge": "🎥 Free Audit"
+              "badge": "🎥 Free Audit",
+              "level": "advanced"
             },
             {
               "title": "GitHub Student Developer Pack",
               "type": "Read",
               "language": "English",
               "url": "https://education.github.com/pack",
-              "badge": "🎁 Student Pack"
+              "badge": "🎁 Student Pack",
+              "level": "advanced"
             },
             {
               "title": "NeetCode Roadmap",
               "type": "Practice",
               "language": "English",
               "url": "https://neetcode.io/roadmap",
-              "badge": "🛠️ DSA Roadmap"
+              "badge": "🛠️ DSA Roadmap",
+              "level": "advanced"
             }
           ]
         },
@@ -1795,56 +2029,64 @@
               "type": "Video",
               "language": "Urdu",
               "url": "https://www.youtube.com/results?search_query=oop+c%2B%2B+complete+course+urdu",
-              "badge": "🎥 OOP Urdu"
+              "badge": "🎥 OOP Urdu",
+              "level": "advanced"
             },
             {
               "title": "Java OOP Full Course (English)",
               "type": "Video",
               "language": "English",
               "url": "https://www.youtube.com/results?search_query=java+oop+full+course+beginners",
-              "badge": "🎥 Java OOP"
+              "badge": "🎥 Java OOP",
+              "level": "advanced"
             },
             {
               "title": "OOP Principles - GeeksforGeeks",
               "type": "Read",
               "language": "English",
               "url": "https://www.geeksforgeeks.org/object-oriented-programming-oops-concept-in-java/",
-              "badge": "📖 Theory"
+              "badge": "📖 Theory",
+              "level": "advanced"
             },
             {
               "title": "OOP Practice Problems (HackerRank)",
               "type": "Practice",
               "language": "English",
               "url": "https://www.hackerrank.com/domains/java",
-              "badge": "🛠️ Coding"
+              "badge": "🛠️ Coding",
+              "level": "advanced"
             },
             {
               "title": "C++ Reference Documentation",
               "type": "Read",
               "language": "English",
               "url": "https://cppreference.com/",
-              "badge": "📖 Docs"
+              "badge": "📖 Docs",
+              "level": "advanced"
             },
             {
               "title": "OpenStax Free University Textbooks",
               "type": "Read",
               "language": "English",
               "url": "https://openstax.org/subjects",
-              "badge": "📚 Textbooks"
+              "badge": "📚 Textbooks",
+              "level": "advanced"
             },
             {
               "title": "Coursera Free Audit Courses",
               "type": "Video",
               "language": "English",
               "url": "https://www.coursera.org/courses?query=computer%20science",
-              "badge": "🎥 Free Audit"
+              "badge": "🎥 Free Audit",
+              "level": "advanced"
             },
             {
               "title": "GitHub Student Developer Pack",
               "type": "Read",
               "language": "English",
               "url": "https://education.github.com/pack",
-              "badge": "🎁 Student Pack"
+              "badge": "🎁 Student Pack",
+              "level": "advanced"
             }
           ]
         },
@@ -1856,63 +2098,72 @@
               "type": "Video",
               "language": "English",
               "url": "https://www.youtube.com/playlist?list=PLBlnK6fEyqRhX6r2uhhlubuF5QextdCSM",
-              "badge": "🎥 DB Concepts"
+              "badge": "🎥 DB Concepts",
+              "level": "advanced"
             },
             {
               "title": "SQL Tutorial (W3Schools - Interactive)",
               "type": "Read",
               "language": "English",
               "url": "https://www.w3schools.com/sql/",
-              "badge": "📖 SQL Guide"
+              "badge": "📖 SQL Guide",
+              "level": "advanced"
             },
             {
               "title": "SQLBolt - Interactive SQL Lessons",
               "type": "Practice",
               "language": "English",
               "url": "https://www.sqlbolt.com/",
-              "badge": "🛠️ SQL Lab"
+              "badge": "🛠️ SQL Lab",
+              "level": "advanced"
             },
             {
               "title": "MySQL Crash Course (TechWithTim)",
               "type": "Video",
               "language": "English",
               "url": "https://www.youtube.com/results?search_query=mysql+crash+course+beginners",
-              "badge": "🎥 MySQL"
+              "badge": "🎥 MySQL",
+              "level": "advanced"
             },
             {
               "title": "Database Design Concepts - GeeksforGeeks",
               "type": "Read",
               "language": "English",
               "url": "https://www.geeksforgeeks.org/database-management-system/",
-              "badge": "📖 Notes"
+              "badge": "📖 Notes",
+              "level": "advanced"
             },
             {
               "title": "OpenStax Free University Textbooks",
               "type": "Read",
               "language": "English",
               "url": "https://openstax.org/subjects",
-              "badge": "📚 Textbooks"
+              "badge": "📚 Textbooks",
+              "level": "advanced"
             },
             {
               "title": "Coursera Free Audit Courses",
               "type": "Video",
               "language": "English",
               "url": "https://www.coursera.org/courses?query=computer%20science",
-              "badge": "🎥 Free Audit"
+              "badge": "🎥 Free Audit",
+              "level": "advanced"
             },
             {
               "title": "GitHub Student Developer Pack",
               "type": "Read",
               "language": "English",
               "url": "https://education.github.com/pack",
-              "badge": "🎁 Student Pack"
+              "badge": "🎁 Student Pack",
+              "level": "advanced"
             },
             {
               "title": "Mode SQL Tutorial",
               "type": "Practice",
               "language": "English",
               "url": "https://mode.com/sql-tutorial/",
-              "badge": "🛠️ SQL Tutorial"
+              "badge": "🛠️ SQL Tutorial",
+              "level": "advanced"
             }
           ]
         },
@@ -1924,56 +2175,64 @@
               "type": "Video",
               "language": "English",
               "url": "https://www.youtube.com/playlist?list=PLBlnK6fEyqRjMH3mWf6kwqiTbT798eAOm",
-              "badge": "🎥 OS Theory"
+              "badge": "🎥 OS Theory",
+              "level": "advanced"
             },
             {
               "title": "OS Concepts - GeeksforGeeks",
               "type": "Read",
               "language": "English",
               "url": "https://www.geeksforgeeks.org/operating-systems/",
-              "badge": "📖 Notes"
+              "badge": "📖 Notes",
+              "level": "advanced"
             },
             {
               "title": "MIT OCW - Operating Systems Engineering",
               "type": "Video",
               "language": "English",
               "url": "https://ocw.mit.edu/courses/6-828-operating-system-engineering-fall-2012/",
-              "badge": "🎥 MIT OCW"
+              "badge": "🎥 MIT OCW",
+              "level": "advanced"
             },
             {
               "title": "Linux Command Line Basics (freeCodeCamp)",
               "type": "Practice",
               "language": "English",
               "url": "https://www.freecodecamp.org/news/linux-command-line-tutorial/",
-              "badge": "🛠️ Linux"
+              "badge": "🛠️ Linux",
+              "level": "intermediate"
             },
             {
               "title": "OpenStax Free University Textbooks",
               "type": "Read",
               "language": "English",
               "url": "https://openstax.org/subjects",
-              "badge": "📚 Textbooks"
+              "badge": "📚 Textbooks",
+              "level": "advanced"
             },
             {
               "title": "Coursera Free Audit Courses",
               "type": "Video",
               "language": "English",
               "url": "https://www.coursera.org/courses?query=computer%20science",
-              "badge": "🎥 Free Audit"
+              "badge": "🎥 Free Audit",
+              "level": "advanced"
             },
             {
               "title": "GitHub Student Developer Pack",
               "type": "Read",
               "language": "English",
               "url": "https://education.github.com/pack",
-              "badge": "🎁 Student Pack"
+              "badge": "🎁 Student Pack",
+              "level": "advanced"
             },
             {
               "title": "Stanford CS Classroom Material",
               "type": "Read",
               "language": "English",
               "url": "https://see.stanford.edu/Course",
-              "badge": "📖 Stanford"
+              "badge": "📖 Stanford",
+              "level": "advanced"
             }
           ]
         },
@@ -1985,70 +2244,80 @@
               "type": "Read",
               "language": "English",
               "url": "https://roadmap.sh/full-stack",
-              "badge": "📖 Roadmap"
+              "badge": "📖 Roadmap",
+              "level": "advanced"
             },
             {
               "title": "freeCodeCamp - Full Web Dev Certification",
               "type": "Practice",
               "language": "English",
               "url": "https://www.freecodecamp.org/learn",
-              "badge": "🛠️ Certification"
+              "badge": "🛠️ Certification",
+              "level": "advanced"
             },
             {
               "title": "MDN Web Docs - HTML/CSS/JS Reference",
               "type": "Read",
               "language": "English",
               "url": "https://developer.mozilla.org/",
-              "badge": "📖 Official Docs"
+              "badge": "📖 Official Docs",
+              "level": "advanced"
             },
             {
               "title": "React JS Full Course (Urdu)",
               "type": "Video",
               "language": "Urdu",
               "url": "https://www.youtube.com/results?search_query=react+js+full+course+urdu",
-              "badge": "🎥 React Urdu"
+              "badge": "🎥 React Urdu",
+              "level": "advanced"
             },
             {
               "title": "Node.js + Express Crash Course",
               "type": "Video",
               "language": "English",
               "url": "https://www.youtube.com/results?search_query=nodejs+express+crash+course",
-              "badge": "🎥 Node.js"
+              "badge": "🎥 Node.js",
+              "level": "advanced"
             },
             {
               "title": "Build Projects Live - CodePen",
               "type": "Practice",
               "language": "English",
               "url": "https://codepen.io/",
-              "badge": "🛠️ Live Coding"
+              "badge": "🛠️ Live Coding",
+              "level": "advanced"
             },
             {
               "title": "OpenStax Free University Textbooks",
               "type": "Read",
               "language": "English",
               "url": "https://openstax.org/subjects",
-              "badge": "📚 Textbooks"
+              "badge": "📚 Textbooks",
+              "level": "advanced"
             },
             {
               "title": "Coursera Free Audit Courses",
               "type": "Video",
               "language": "English",
               "url": "https://www.coursera.org/courses?query=computer%20science",
-              "badge": "🎥 Free Audit"
+              "badge": "🎥 Free Audit",
+              "level": "advanced"
             },
             {
               "title": "GitHub Student Developer Pack",
               "type": "Read",
               "language": "English",
               "url": "https://education.github.com/pack",
-              "badge": "🎁 Student Pack"
+              "badge": "🎁 Student Pack",
+              "level": "advanced"
             },
             {
               "title": "Frontend Mentor Projects",
               "type": "Practice",
               "language": "English",
               "url": "https://www.frontendmentor.io/challenges",
-              "badge": "🛠️ Real Projects"
+              "badge": "🛠️ Real Projects",
+              "level": "advanced"
             }
           ]
         },
@@ -2060,56 +2329,64 @@
               "type": "Video",
               "language": "English",
               "url": "https://www.youtube.com/playlist?list=PLBlnK6fEyqRiVhbXDGLXDk_OQAeuVcp2O",
-              "badge": "🎥 Networks"
+              "badge": "🎥 Networks",
+              "level": "advanced"
             },
             {
               "title": "Networking Basics - GeeksforGeeks",
               "type": "Read",
               "language": "English",
               "url": "https://www.geeksforgeeks.org/computer-network-tutorials/",
-              "badge": "📖 Theory"
+              "badge": "📖 Theory",
+              "level": "intermediate"
             },
             {
               "title": "Packet Tracer Network Simulation Labs",
               "type": "Practice",
               "language": "English",
               "url": "https://www.netacad.com/courses/packet-tracer",
-              "badge": "🛠️ Lab Sim"
+              "badge": "🛠️ Lab Sim",
+              "level": "advanced"
             },
             {
               "title": "Computer Networks - NPTEL (IIT Lectures)",
               "type": "Video",
               "language": "English",
               "url": "https://nptel.ac.in/courses/106105081",
-              "badge": "🎥 NPTEL"
+              "badge": "🎥 NPTEL",
+              "level": "advanced"
             },
             {
               "title": "OpenStax Free University Textbooks",
               "type": "Read",
               "language": "English",
               "url": "https://openstax.org/subjects",
-              "badge": "📚 Textbooks"
+              "badge": "📚 Textbooks",
+              "level": "advanced"
             },
             {
               "title": "Coursera Free Audit Courses",
               "type": "Video",
               "language": "English",
               "url": "https://www.coursera.org/courses?query=computer%20science",
-              "badge": "🎥 Free Audit"
+              "badge": "🎥 Free Audit",
+              "level": "advanced"
             },
             {
               "title": "GitHub Student Developer Pack",
               "type": "Read",
               "language": "English",
               "url": "https://education.github.com/pack",
-              "badge": "🎁 Student Pack"
+              "badge": "🎁 Student Pack",
+              "level": "advanced"
             },
             {
               "title": "Stanford CS Classroom Material",
               "type": "Read",
               "language": "English",
               "url": "https://see.stanford.edu/Course",
-              "badge": "📖 Stanford"
+              "badge": "📖 Stanford",
+              "level": "advanced"
             }
           ]
         },
@@ -2121,49 +2398,56 @@
               "type": "Video",
               "language": "English",
               "url": "https://www.youtube.com/results?search_query=software+engineering+neso+academy",
-              "badge": "🎥 SE Concepts"
+              "badge": "🎥 SE Concepts",
+              "level": "advanced"
             },
             {
               "title": "SDLC, Agile, Scrum - GeeksforGeeks",
               "type": "Read",
               "language": "English",
               "url": "https://www.geeksforgeeks.org/software-engineering/",
-              "badge": "📖 Notes"
+              "badge": "📖 Notes",
+              "level": "advanced"
             },
             {
               "title": "Agile & Scrum Full Course",
               "type": "Video",
               "language": "English",
               "url": "https://www.youtube.com/results?search_query=agile+scrum+full+course+beginners",
-              "badge": "🎥 Agile"
+              "badge": "🎥 Agile",
+              "level": "advanced"
             },
             {
               "title": "Git & GitHub - Version Control (Urdu)",
               "type": "Video",
               "language": "Urdu",
               "url": "https://www.youtube.com/results?search_query=git+github+tutorial+urdu",
-              "badge": "🎥 Git Urdu"
+              "badge": "🎥 Git Urdu",
+              "level": "advanced"
             },
             {
               "title": "OpenStax Free University Textbooks",
               "type": "Read",
               "language": "English",
               "url": "https://openstax.org/subjects",
-              "badge": "📚 Textbooks"
+              "badge": "📚 Textbooks",
+              "level": "advanced"
             },
             {
               "title": "Coursera Free Audit Courses",
               "type": "Video",
               "language": "English",
               "url": "https://www.coursera.org/courses?query=computer%20science",
-              "badge": "🎥 Free Audit"
+              "badge": "🎥 Free Audit",
+              "level": "advanced"
             },
             {
               "title": "GitHub Student Developer Pack",
               "type": "Read",
               "language": "English",
               "url": "https://education.github.com/pack",
-              "badge": "🎁 Student Pack"
+              "badge": "🎁 Student Pack",
+              "level": "advanced"
             }
           ]
         },
@@ -2175,63 +2459,72 @@
               "type": "Read",
               "language": "English",
               "url": "https://developers.google.com/machine-learning/crash-course",
-              "badge": "📖 ML Guide"
+              "badge": "📖 ML Guide",
+              "level": "advanced"
             },
             {
               "title": "AI & ML - Coursera (Free Audit)",
               "type": "Video",
               "language": "English",
               "url": "https://www.coursera.org/learn/machine-learning",
-              "badge": "🎥 Coursera"
+              "badge": "🎥 Coursera",
+              "level": "advanced"
             },
             {
               "title": "Python for Data Science (freeCodeCamp)",
               "type": "Video",
               "language": "English",
               "url": "https://www.youtube.com/watch?v=LHBE6Q9XlzI",
-              "badge": "🎥 Python DS"
+              "badge": "🎥 Python DS",
+              "level": "advanced"
             },
             {
               "title": "Kaggle - Free ML Courses + Competitions",
               "type": "Practice",
               "language": "English",
               "url": "https://www.kaggle.com/learn",
-              "badge": "🛠️ Kaggle"
+              "badge": "🛠️ Kaggle",
+              "level": "advanced"
             },
             {
               "title": "MIT OCW - Introduction to Deep Learning",
               "type": "Video",
               "language": "English",
               "url": "http://introtodeeplearning.com/",
-              "badge": "🎥 MIT Deep Learning"
+              "badge": "🎥 MIT Deep Learning",
+              "level": "advanced"
             },
             {
               "title": "OpenStax Free University Textbooks",
               "type": "Read",
               "language": "English",
               "url": "https://openstax.org/subjects",
-              "badge": "📚 Textbooks"
+              "badge": "📚 Textbooks",
+              "level": "advanced"
             },
             {
               "title": "Coursera Free Audit Courses",
               "type": "Video",
               "language": "English",
               "url": "https://www.coursera.org/courses?query=computer%20science",
-              "badge": "🎥 Free Audit"
+              "badge": "🎥 Free Audit",
+              "level": "advanced"
             },
             {
               "title": "GitHub Student Developer Pack",
               "type": "Read",
               "language": "English",
               "url": "https://education.github.com/pack",
-              "badge": "🎁 Student Pack"
+              "badge": "🎁 Student Pack",
+              "level": "advanced"
             },
             {
               "title": "Fast.ai Practical Deep Learning",
               "type": "Video",
               "language": "English",
               "url": "https://course.fast.ai/",
-              "badge": "🎥 Fast.ai"
+              "badge": "🎥 Fast.ai",
+              "level": "advanced"
             }
           ]
         },
@@ -2243,56 +2536,64 @@
               "type": "Video",
               "language": "Urdu",
               "url": "https://www.youtube.com/results?search_query=ethical+hacking+full+course+urdu",
-              "badge": "🎥 Hacking Urdu"
+              "badge": "🎥 Hacking Urdu",
+              "level": "advanced"
             },
             {
               "title": "Cyber Security Tutorial - GeeksforGeeks",
               "type": "Read",
               "language": "English",
               "url": "https://www.geeksforgeeks.org/cyber-security-tutorial/",
-              "badge": "📖 Notes"
+              "badge": "📖 Notes",
+              "level": "advanced"
             },
             {
               "title": "TryHackMe - Hands-on Cyber Security Labs",
               "type": "Practice",
               "language": "English",
               "url": "https://tryhackme.com/",
-              "badge": "🛠️ Labs"
+              "badge": "🛠️ Labs",
+              "level": "advanced"
             },
             {
               "title": "CompTIA Security+ Free Study Notes",
               "type": "Read",
               "language": "English",
               "url": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/sy0-701-comptia-security-plus-course/",
-              "badge": "📖 Security+"
+              "badge": "📖 Security+",
+              "level": "advanced"
             },
             {
               "title": "OpenStax Free University Textbooks",
               "type": "Read",
               "language": "English",
               "url": "https://openstax.org/subjects",
-              "badge": "📚 Textbooks"
+              "badge": "📚 Textbooks",
+              "level": "advanced"
             },
             {
               "title": "Coursera Free Audit Courses",
               "type": "Video",
               "language": "English",
               "url": "https://www.coursera.org/courses?query=computer%20science",
-              "badge": "🎥 Free Audit"
+              "badge": "🎥 Free Audit",
+              "level": "advanced"
             },
             {
               "title": "GitHub Student Developer Pack",
               "type": "Read",
               "language": "English",
               "url": "https://education.github.com/pack",
-              "badge": "🎁 Student Pack"
+              "badge": "🎁 Student Pack",
+              "level": "advanced"
             },
             {
               "title": "OWASP Top 10",
               "type": "Read",
               "language": "English",
               "url": "https://owasp.org/www-project-top-ten/",
-              "badge": "🛡️ OWASP"
+              "badge": "🛡️ OWASP",
+              "level": "advanced"
             }
           ]
         },
@@ -2304,49 +2605,56 @@
               "type": "Video",
               "language": "English",
               "url": "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/",
-              "badge": "🎥 MIT OCW"
+              "badge": "🎥 MIT OCW",
+              "level": "advanced"
             },
             {
               "title": "Linear Algebra - 3Blue1Brown (Visuals)",
               "type": "Video",
               "language": "English",
               "url": "https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab",
-              "badge": "🎥 Visuals"
+              "badge": "🎥 Visuals",
+              "level": "advanced"
             },
             {
               "title": "Khan Academy Calculus + Differential Equations",
               "type": "Practice",
               "language": "English",
               "url": "https://www.khanacademy.org/math/calculus-1",
-              "badge": "🛠️ Practice"
+              "badge": "🛠️ Practice",
+              "level": "advanced"
             },
             {
               "title": "Calculus Urdu Lectures (University Level)",
               "type": "Video",
               "language": "Urdu",
               "url": "https://www.youtube.com/results?search_query=calculus+university+level+urdu",
-              "badge": "🎥 Urdu Math"
+              "badge": "🎥 Urdu Math",
+              "level": "advanced"
             },
             {
               "title": "OpenStax Free University Textbooks",
               "type": "Read",
               "language": "English",
               "url": "https://openstax.org/subjects",
-              "badge": "📚 Textbooks"
+              "badge": "📚 Textbooks",
+              "level": "advanced"
             },
             {
               "title": "Coursera Free Audit Courses",
               "type": "Video",
               "language": "English",
               "url": "https://www.coursera.org/courses?query=computer%20science",
-              "badge": "🎥 Free Audit"
+              "badge": "🎥 Free Audit",
+              "level": "advanced"
             },
             {
               "title": "GitHub Student Developer Pack",
               "type": "Read",
               "language": "English",
               "url": "https://education.github.com/pack",
-              "badge": "🎁 Student Pack"
+              "badge": "🎁 Student Pack",
+              "level": "advanced"
             }
           ]
         },
@@ -2358,56 +2666,64 @@
               "type": "Video",
               "language": "English",
               "url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2018/",
-              "badge": "🎥 MIT OCW"
+              "badge": "🎥 MIT OCW",
+              "level": "intermediate"
             },
             {
               "title": "Financial Accounting - Khan Academy",
               "type": "Video",
               "language": "English",
               "url": "https://www.khanacademy.org/economics-finance-domain/core-finance",
-              "badge": "🎥 Finance"
+              "badge": "🎥 Finance",
+              "level": "advanced"
             },
             {
               "title": "Business Management - Coursera (Free Audit)",
               "type": "Video",
               "language": "English",
               "url": "https://www.coursera.org/learn/wharton-business-foundations",
-              "badge": "🎥 Coursera"
+              "badge": "🎥 Coursera",
+              "level": "advanced"
             },
             {
               "title": "Statistics for Business - NPTEL",
               "type": "Video",
               "language": "English",
               "url": "https://nptel.ac.in/courses/110105090",
-              "badge": "🎥 NPTEL"
+              "badge": "🎥 NPTEL",
+              "level": "intermediate"
             },
             {
               "title": "Investopedia - Business & Finance Guide",
               "type": "Read",
               "language": "English",
               "url": "https://www.investopedia.com/",
-              "badge": "📖 Reference"
+              "badge": "📖 Reference",
+              "level": "advanced"
             },
             {
               "title": "OpenStax Free University Textbooks",
               "type": "Read",
               "language": "English",
               "url": "https://openstax.org/subjects",
-              "badge": "📚 Textbooks"
+              "badge": "📚 Textbooks",
+              "level": "advanced"
             },
             {
               "title": "Coursera Free Audit Courses",
               "type": "Video",
               "language": "English",
               "url": "https://www.coursera.org/courses?query=computer%20science",
-              "badge": "🎥 Free Audit"
+              "badge": "🎥 Free Audit",
+              "level": "advanced"
             },
             {
               "title": "GitHub Student Developer Pack",
               "type": "Read",
               "language": "English",
               "url": "https://education.github.com/pack",
-              "badge": "🎁 Student Pack"
+              "badge": "🎁 Student Pack",
+              "level": "advanced"
             }
           ]
         },
@@ -2419,49 +2735,56 @@
               "type": "Video",
               "language": "English",
               "url": "https://www.khanacademy.org/science/electrical-engineering",
-              "badge": "🎥 Circuits"
+              "badge": "🎥 Circuits",
+              "level": "intermediate"
             },
             {
               "title": "Digital Electronics - Neso Academy",
               "type": "Video",
               "language": "English",
               "url": "https://www.youtube.com/results?search_query=digital+electronics+neso+academy",
-              "badge": "🎥 Digital"
+              "badge": "🎥 Digital",
+              "level": "intermediate"
             },
             {
               "title": "Electronics Basics - NPTEL (IIT)",
               "type": "Video",
               "language": "English",
               "url": "https://nptel.ac.in/courses/108105132",
-              "badge": "🎥 NPTEL"
+              "badge": "🎥 NPTEL",
+              "level": "intermediate"
             },
             {
               "title": "Circuit Simulation Lab - CircuitLab",
               "type": "Practice",
               "language": "English",
               "url": "https://www.circuitlab.com/",
-              "badge": "🛠️ Simulation"
+              "badge": "🛠️ Simulation",
+              "level": "intermediate"
             },
             {
               "title": "OpenStax Free University Textbooks",
               "type": "Read",
               "language": "English",
               "url": "https://openstax.org/subjects",
-              "badge": "📚 Textbooks"
+              "badge": "📚 Textbooks",
+              "level": "intermediate"
             },
             {
               "title": "Coursera Free Audit Courses",
               "type": "Video",
               "language": "English",
               "url": "https://www.coursera.org/courses?query=computer%20science",
-              "badge": "🎥 Free Audit"
+              "badge": "🎥 Free Audit",
+              "level": "intermediate"
             },
             {
               "title": "GitHub Student Developer Pack",
               "type": "Read",
               "language": "English",
               "url": "https://education.github.com/pack",
-              "badge": "🎁 Student Pack"
+              "badge": "🎁 Student Pack",
+              "level": "intermediate"
             }
           ]
         },
@@ -2473,42 +2796,48 @@
               "type": "Video",
               "language": "English",
               "url": "https://www.youtube.com/playlist?list=PLBlnK6fEyqRhqJpDAdC1KuM4d097LZDM",
-              "badge": "🎥 Full Course"
+              "badge": "🎥 Full Course",
+              "level": "intermediate"
             },
             {
               "title": "Discrete Math Notes - GeeksforGeeks",
               "type": "Read",
               "language": "English",
               "url": "https://www.geeksforgeeks.org/discrete-mathematics-tutorial/",
-              "badge": "📖 Notes"
+              "badge": "📖 Notes",
+              "level": "intermediate"
             },
             {
               "title": "MIT OCW - Mathematics for Computer Science",
               "type": "Video",
               "language": "English",
               "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/",
-              "badge": "🎥 MIT OCW"
+              "badge": "🎥 MIT OCW",
+              "level": "intermediate"
             },
             {
               "title": "OpenStax Free University Textbooks",
               "type": "Read",
               "language": "English",
               "url": "https://openstax.org/subjects",
-              "badge": "📚 Textbooks"
+              "badge": "📚 Textbooks",
+              "level": "intermediate"
             },
             {
               "title": "Coursera Free Audit Courses",
               "type": "Video",
               "language": "English",
               "url": "https://www.coursera.org/courses?query=computer%20science",
-              "badge": "🎥 Free Audit"
+              "badge": "🎥 Free Audit",
+              "level": "intermediate"
             },
             {
               "title": "GitHub Student Developer Pack",
               "type": "Read",
               "language": "English",
               "url": "https://education.github.com/pack",
-              "badge": "🎁 Student Pack"
+              "badge": "🎁 Student Pack",
+              "level": "intermediate"
             }
           ]
         }
@@ -2526,56 +2855,64 @@
               "type": "Video",
               "language": "Urdu",
               "url": "https://www.youtube.com/results?search_query=icom+part+1+accounting+urdu",
-              "badge": "🎥 Basic Acc"
+              "badge": "🎥 Basic Acc",
+              "level": "intermediate"
             },
             {
               "title": "Advanced Accounting (B.Com Level - Urdu)",
               "type": "Video",
               "language": "Urdu",
               "url": "https://www.youtube.com/results?search_query=bcom+advanced+accounting+urdu",
-              "badge": "🎥 Adv Acc"
+              "badge": "🎥 Adv Acc",
+              "level": "advanced"
             },
             {
               "title": "Accounting Concepts, Quizzes & Exercises",
               "type": "Practice",
               "language": "English",
               "url": "https://www.accountingcoach.com/",
-              "badge": "🛠️ Acc Coach"
+              "badge": "🛠️ Acc Coach",
+              "level": "intermediate"
             },
             {
               "title": "I.Com Accounting Notes (Solved)",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/icom-part-1-accounting-notes/",
-              "badge": "📖 Notes"
+              "badge": "📖 Notes",
+              "level": "intermediate"
             },
             {
               "title": "Accounting Past Papers (I.Com Board)",
               "type": "Practice",
               "language": "English/Urdu",
               "url": "https://www.ilmkidunya.com/past-papers/icom-part-1-accounting-past-papers/",
-              "badge": "📝 Past Papers"
+              "badge": "📝 Past Papers",
+              "level": "intermediate"
             },
             {
               "title": "Punjab University Past Papers Archive",
               "type": "Practice",
               "language": "Urdu/English",
               "url": "https://pu.edu.pk/",
-              "badge": "📝 University Papers"
+              "badge": "📝 University Papers",
+              "level": "intermediate"
             },
             {
               "title": "OpenLearn Business Courses",
               "type": "Video",
               "language": "English",
               "url": "https://www.open.edu/openlearn/money-business",
-              "badge": "🎥 OpenLearn"
+              "badge": "🎥 OpenLearn",
+              "level": "intermediate"
             },
             {
               "title": "Business Case Studies Collection",
               "type": "Read",
               "language": "English",
               "url": "https://www.thecasecentre.org/",
-              "badge": "📖 Case Studies"
+              "badge": "📖 Case Studies",
+              "level": "intermediate"
             }
           ]
         },
@@ -2587,49 +2924,56 @@
               "type": "Video",
               "language": "Urdu",
               "url": "https://www.youtube.com/results?search_query=principles+of+economics+urdu+lectures",
-              "badge": "🎥 Economics"
+              "badge": "🎥 Economics",
+              "level": "intermediate"
             },
             {
               "title": "Business Mathematics Lectures (Urdu)",
               "type": "Video",
               "language": "Urdu",
               "url": "https://www.youtube.com/results?search_query=icom+business+math+urdu",
-              "badge": "🎥 Bus. Math"
+              "badge": "🎥 Bus. Math",
+              "level": "intermediate"
             },
             {
               "title": "Khan Academy Economics (Free)",
               "type": "Video",
               "language": "English",
               "url": "https://www.khanacademy.org/economics-finance-domain",
-              "badge": "🎥 Khan Academy"
+              "badge": "🎥 Khan Academy",
+              "level": "intermediate"
             },
             {
               "title": "Economics Notes (I.Com / FA Level)",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.ilmkidunya.com/study-resources/",
-              "badge": "📖 Notes"
+              "badge": "📖 Notes",
+              "level": "intermediate"
             },
             {
               "title": "Punjab University Past Papers Archive",
               "type": "Practice",
               "language": "Urdu/English",
               "url": "https://pu.edu.pk/",
-              "badge": "📝 University Papers"
+              "badge": "📝 University Papers",
+              "level": "intermediate"
             },
             {
               "title": "OpenLearn Business Courses",
               "type": "Video",
               "language": "English",
               "url": "https://www.open.edu/openlearn/money-business",
-              "badge": "🎥 OpenLearn"
+              "badge": "🎥 OpenLearn",
+              "level": "intermediate"
             },
             {
               "title": "Business Case Studies Collection",
               "type": "Read",
               "language": "English",
               "url": "https://www.thecasecentre.org/",
-              "badge": "📖 Case Studies"
+              "badge": "📖 Case Studies",
+              "level": "intermediate"
             }
           ]
         },
@@ -2641,42 +2985,48 @@
               "type": "Video",
               "language": "Urdu",
               "url": "https://www.youtube.com/results?search_query=fa+civics+lectures+urdu",
-              "badge": "🎥 Civics"
+              "badge": "🎥 Civics",
+              "level": "intermediate"
             },
             {
               "title": "Sociology Basics (Urdu)",
               "type": "Video",
               "language": "Urdu",
               "url": "https://www.youtube.com/results?search_query=sociology+lectures+urdu+beginners",
-              "badge": "🎥 Sociology"
+              "badge": "🎥 Sociology",
+              "level": "intermediate"
             },
             {
               "title": "FA Education (Ilm-ul-Taleem) Notes",
               "type": "Read",
               "language": "Urdu",
               "url": "https://www.ilmkidunya.com/study-resources/",
-              "badge": "📖 Education"
+              "badge": "📖 Education",
+              "level": "intermediate"
             },
             {
               "title": "Punjab University Past Papers Archive",
               "type": "Practice",
               "language": "Urdu/English",
               "url": "https://pu.edu.pk/",
-              "badge": "📝 University Papers"
+              "badge": "📝 University Papers",
+              "level": "intermediate"
             },
             {
               "title": "OpenLearn Business Courses",
               "type": "Video",
               "language": "English",
               "url": "https://www.open.edu/openlearn/money-business",
-              "badge": "🎥 OpenLearn"
+              "badge": "🎥 OpenLearn",
+              "level": "intermediate"
             },
             {
               "title": "Business Case Studies Collection",
               "type": "Read",
               "language": "English",
               "url": "https://www.thecasecentre.org/",
-              "badge": "📖 Case Studies"
+              "badge": "📖 Case Studies",
+              "level": "intermediate"
             }
           ]
         }
@@ -2694,56 +3044,64 @@
               "type": "Video",
               "language": "English",
               "url": "https://www.youtube.com/user/mathantics",
-              "badge": "🎥 Best Concepts"
+              "badge": "🎥 Best Concepts",
+              "level": "intermediate"
             },
             {
               "title": "Middle School Math Lectures (Urdu - Sabaq)",
               "type": "Video",
               "language": "Urdu",
               "url": "https://sabaq.pk/video-tutorials/pakistan-8th-maths",
-              "badge": "🎥 Sabaq.pk"
+              "badge": "🎥 Sabaq.pk",
+              "level": "intermediate"
             },
             {
               "title": "Khan Academy Kids - Interactive Math (Free)",
               "type": "Practice",
               "language": "English",
               "url": "https://learn.khanacademy.org/khan-academy-kids/",
-              "badge": "🛠️ Fun Learning"
+              "badge": "🛠️ Fun Learning",
+              "level": "intermediate"
             },
             {
               "title": "Taleemabad - Urdu Math for Kids",
               "type": "Video",
               "language": "Urdu",
               "url": "https://www.youtube.com/@Taleemabad",
-              "badge": "🎥 Taleemabad"
+              "badge": "🎥 Taleemabad",
+              "level": "intermediate"
             },
             {
               "title": "National Book Foundation Kids eBooks",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://nbf.org.pk/",
-              "badge": "📖 Kids Books"
+              "badge": "📖 Kids Books",
+              "level": "intermediate"
             },
             {
               "title": "PBS Kids Learning Games",
               "type": "Practice",
               "language": "English",
               "url": "https://pbskids.org/games/",
-              "badge": "🧩 Learning Games"
+              "badge": "🧩 Learning Games",
+              "level": "intermediate"
             },
             {
               "title": "Khan Academy Early Learning",
               "type": "Video",
               "language": "English",
               "url": "https://www.khanacademy.org/khan-academy-kids",
-              "badge": "🎥 Early Learning"
+              "badge": "🎥 Early Learning",
+              "level": "intermediate"
             },
             {
               "title": "eLearn.Punjab Official Digital Textbooks",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.elearn.gov.pk/",
-              "badge": "Official • PITB"
+              "badge": "Official • PITB",
+              "level": "intermediate"
             }
           ]
         },
@@ -2755,49 +3113,56 @@
               "type": "Video",
               "language": "English",
               "url": "https://www.youtube.com/results?search_query=dr+binocs+show",
-              "badge": "🎥 Animations"
+              "badge": "🎥 Animations",
+              "level": "intermediate"
             },
             {
               "title": "Class 6-8 General Science Lectures (Urdu)",
               "type": "Video",
               "language": "Urdu",
               "url": "https://sabaq.pk/video-tutorials/pakistan-8th-general-science",
-              "badge": "🎥 Sabaq.pk"
+              "badge": "🎥 Sabaq.pk",
+              "level": "intermediate"
             },
             {
               "title": "Science Max - Home Experiments for Kids",
               "type": "Practice",
               "language": "English",
               "url": "https://www.youtube.com/c/ScienceMax",
-              "badge": "🛠️ Experiments"
+              "badge": "🛠️ Experiments",
+              "level": "intermediate"
             },
             {
               "title": "National Book Foundation Kids eBooks",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://nbf.org.pk/",
-              "badge": "📖 Kids Books"
+              "badge": "📖 Kids Books",
+              "level": "intermediate"
             },
             {
               "title": "PBS Kids Learning Games",
               "type": "Practice",
               "language": "English",
               "url": "https://pbskids.org/games/",
-              "badge": "🧩 Learning Games"
+              "badge": "🧩 Learning Games",
+              "level": "intermediate"
             },
             {
               "title": "Khan Academy Early Learning",
               "type": "Video",
               "language": "English",
               "url": "https://www.khanacademy.org/khan-academy-kids",
-              "badge": "🎥 Early Learning"
+              "badge": "🎥 Early Learning",
+              "level": "intermediate"
             },
             {
               "title": "eLearn.Punjab Science Textbooks & Learning Media",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://www.elearn.gov.pk/",
-              "badge": "Official • PITB"
+              "badge": "Official • PITB",
+              "level": "intermediate"
             }
           ]
         },
@@ -2809,42 +3174,48 @@
               "type": "Video",
               "language": "Urdu",
               "url": "https://www.youtube.com/@Taleemabad",
-              "badge": "🎥 Taleemabad"
+              "badge": "🎥 Taleemabad",
+              "level": "intermediate"
             },
             {
               "title": "Alphablocks - English Phonics for Kids",
               "type": "Video",
               "language": "English",
               "url": "https://www.youtube.com/c/alphablocks",
-              "badge": "🎥 Phonics"
+              "badge": "🎥 Phonics",
+              "level": "intermediate"
             },
             {
               "title": "Global Digital Library - Free Storybooks",
               "type": "Read",
               "language": "English",
               "url": "https://globaldigitallibrary.org/",
-              "badge": "📖 Storybooks"
+              "badge": "📖 Storybooks",
+              "level": "intermediate"
             },
             {
               "title": "National Book Foundation Kids eBooks",
               "type": "Read",
               "language": "Urdu/English",
               "url": "https://nbf.org.pk/",
-              "badge": "📖 Kids Books"
+              "badge": "📖 Kids Books",
+              "level": "intermediate"
             },
             {
               "title": "PBS Kids Learning Games",
               "type": "Practice",
               "language": "English",
               "url": "https://pbskids.org/games/",
-              "badge": "🧩 Learning Games"
+              "badge": "🧩 Learning Games",
+              "level": "intermediate"
             },
             {
               "title": "Khan Academy Early Learning",
               "type": "Video",
               "language": "English",
               "url": "https://www.khanacademy.org/khan-academy-kids",
-              "badge": "🎥 Early Learning"
+              "badge": "🎥 Early Learning",
+              "level": "intermediate"
             }
           ]
         }
@@ -2862,42 +3233,48 @@
               "type": "Video",
               "language": "Music/Visual",
               "url": "https://www.youtube.com/results?search_query=sensory+videos+for+autism+calming",
-              "badge": "🎥 Sensory"
+              "badge": "🎥 Sensory",
+              "level": "intermediate"
             },
             {
               "title": "Visual Schedules & Flashcards (Do2Learn)",
               "type": "Read",
               "language": "English",
               "url": "https://do2learn.com/picturecards/printcards/index.htm",
-              "badge": "📖 Flashcards"
+              "badge": "📖 Flashcards",
+              "level": "intermediate"
             },
             {
               "title": "Autism Speaks - Learning Resources (Parents)",
               "type": "Read",
               "language": "English",
               "url": "https://www.autismspeaks.org/",
-              "badge": "📖 Guide"
+              "badge": "📖 Guide",
+              "level": "intermediate"
             },
             {
               "title": "Understood.org Parent Support Hub",
               "type": "Read",
               "language": "English",
               "url": "https://www.understood.org/",
-              "badge": "📖 Parent Support"
+              "badge": "📖 Parent Support",
+              "level": "intermediate"
             },
             {
               "title": "Inclusive Teaching Strategies",
               "type": "Read",
               "language": "English",
               "url": "https://www.readingrockets.org/",
-              "badge": "📖 Inclusion"
+              "badge": "📖 Inclusion",
+              "level": "intermediate"
             },
             {
               "title": "Special Learning Activities",
               "type": "Practice",
               "language": "English",
               "url": "https://www.twinkl.com/resources/special-education-needs",
-              "badge": "🛠️ Activities"
+              "badge": "🛠️ Activities",
+              "level": "intermediate"
             }
           ]
         },
@@ -2909,35 +3286,40 @@
               "type": "Video",
               "language": "English",
               "url": "https://www.youtube.com/results?search_query=speech+therapy+exercises+for+children",
-              "badge": "🎥 Speech"
+              "badge": "🎥 Speech",
+              "level": "intermediate"
             },
             {
               "title": "AAC Communication Boards & Tools",
               "type": "Read",
               "language": "English",
               "url": "https://www.tobiidynavox.com/",
-              "badge": "📖 AAC Tools"
+              "badge": "📖 AAC Tools",
+              "level": "intermediate"
             },
             {
               "title": "Understood.org Parent Support Hub",
               "type": "Read",
               "language": "English",
               "url": "https://www.understood.org/",
-              "badge": "📖 Parent Support"
+              "badge": "📖 Parent Support",
+              "level": "intermediate"
             },
             {
               "title": "Inclusive Teaching Strategies",
               "type": "Read",
               "language": "English",
               "url": "https://www.readingrockets.org/",
-              "badge": "📖 Inclusion"
+              "badge": "📖 Inclusion",
+              "level": "intermediate"
             },
             {
               "title": "Special Learning Activities",
               "type": "Practice",
               "language": "English",
               "url": "https://www.twinkl.com/resources/special-education-needs",
-              "badge": "🛠️ Activities"
+              "badge": "🛠️ Activities",
+              "level": "intermediate"
             }
           ]
         },
@@ -2949,21 +3331,42 @@
               "type": "Read",
               "language": "English",
               "url": "https://udlguidelines.cast.org/",
-              "badge": "📖 UDL"
+              "badge": "📖 UDL",
+              "level": "intermediate"
             },
             {
               "title": "Assistive Technology Resource Hub",
               "type": "Read",
               "language": "English",
               "url": "https://www.wati.org/",
-              "badge": "🛠️ Assistive Tech"
+              "badge": "🛠️ Assistive Tech",
+              "level": "intermediate"
             },
             {
               "title": "Classroom Visual Supports Pack",
               "type": "Practice",
               "language": "English",
               "url": "https://do2learn.com/",
-              "badge": "🖼️ Visual Supports"
+              "badge": "🖼️ Visual Supports",
+              "level": "intermediate"
+            },
+            {
+              "title": "IRIS Center: Universal Design for Learning Module",
+              "type": "Read",
+              "language": "English",
+              "url": "https://iris.peabody.vanderbilt.edu/module/udl/",
+              "badge": "IRIS Center • Free module",
+              "level": "intermediate",
+              "addedOn": "2026-12-17"
+            },
+            {
+              "title": "AEM Center: Free Accessible Learning Resources",
+              "type": "Read",
+              "language": "English",
+              "url": "https://aem.cast.org/get-started/resources",
+              "badge": "AEM Center at CAST",
+              "level": "intermediate",
+              "addedOn": "2026-12-17"
             }
           ]
         }
@@ -2981,35 +3384,40 @@
               "type": "Video",
               "language": "English",
               "url": "https://www.examsolutions.net/",
-              "badge": "🎥 ExamSolutions"
+              "badge": "🎥 ExamSolutions",
+              "level": "intermediate"
             },
             {
               "title": "Cambridge Maths Past Papers (Free)",
               "type": "Practice",
               "language": "English",
               "url": "https://pastpapers.papacambridge.com/",
-              "badge": "📝 Past Papers"
+              "badge": "📝 Past Papers",
+              "level": "intermediate"
             },
             {
               "title": "Khan Academy IGCSE Maths Topics",
               "type": "Practice",
               "language": "English",
               "url": "https://www.khanacademy.org/math",
-              "badge": "🛠️ Practice"
+              "badge": "🛠️ Practice",
+              "level": "intermediate"
             },
             {
               "title": "Cambridge Official Learning Support",
               "type": "Read",
               "language": "English",
               "url": "https://www.cambridgeinternational.org/programmes-and-qualifications/",
-              "badge": "📖 Official"
+              "badge": "📖 Official",
+              "level": "intermediate"
             },
             {
               "title": "Save My Exams Revision Notes",
               "type": "Read",
               "language": "English",
               "url": "https://www.savemyexams.com/",
-              "badge": "📖 Revision"
+              "badge": "📖 Revision",
+              "level": "intermediate"
             }
           ]
         },
@@ -3021,35 +3429,40 @@
               "type": "Video",
               "language": "English",
               "url": "https://www.youtube.com/results?search_query=igcse+physics+science+with+hazel",
-              "badge": "🎥 Physics"
+              "badge": "🎥 Physics",
+              "level": "intermediate"
             },
             {
               "title": "IGCSE Chemistry - Richard Thornley",
               "type": "Video",
               "language": "English",
               "url": "https://www.youtube.com/results?search_query=igcse+chemistry+richard+thornley",
-              "badge": "🎥 Chemistry"
+              "badge": "🎥 Chemistry",
+              "level": "intermediate"
             },
             {
               "title": "Cambridge Science Past Papers (PapaCambridge)",
               "type": "Practice",
               "language": "English",
               "url": "https://pastpapers.papacambridge.com/",
-              "badge": "📝 Past Papers"
+              "badge": "📝 Past Papers",
+              "level": "intermediate"
             },
             {
               "title": "Cambridge Official Learning Support",
               "type": "Read",
               "language": "English",
               "url": "https://www.cambridgeinternational.org/programmes-and-qualifications/",
-              "badge": "📖 Official"
+              "badge": "📖 Official",
+              "level": "intermediate"
             },
             {
               "title": "Save My Exams Revision Notes",
               "type": "Read",
               "language": "English",
               "url": "https://www.savemyexams.com/",
-              "badge": "📖 Revision"
+              "badge": "📖 Revision",
+              "level": "intermediate"
             }
           ]
         },
@@ -3061,35 +3474,40 @@
               "type": "Video",
               "language": "English",
               "url": "https://www.youtube.com/results?search_query=igcse+computer+science+crash+course",
-              "badge": "🎥 CS Course"
+              "badge": "🎥 CS Course",
+              "level": "intermediate"
             },
             {
               "title": "Cambridge CS Past Papers (Free Download)",
               "type": "Practice",
               "language": "English",
               "url": "https://pastpapers.papacambridge.com/",
-              "badge": "📝 Past Papers"
+              "badge": "📝 Past Papers",
+              "level": "intermediate"
             },
             {
               "title": "Cambridge Official Learning Support",
               "type": "Read",
               "language": "English",
               "url": "https://www.cambridgeinternational.org/programmes-and-qualifications/",
-              "badge": "📖 Official"
+              "badge": "📖 Official",
+              "level": "intermediate"
             },
             {
               "title": "Save My Exams Revision Notes",
               "type": "Read",
               "language": "English",
               "url": "https://www.savemyexams.com/",
-              "badge": "📖 Revision"
+              "badge": "📖 Revision",
+              "level": "intermediate"
             },
             {
               "title": "Cambridge International Resource Centre",
               "type": "Read",
               "language": "English",
               "url": "https://www.cambridgeinternational.org/resource-centre/",
-              "badge": "Official • Cambridge"
+              "badge": "Official • Cambridge",
+              "level": "intermediate"
             }
           ]
         }
