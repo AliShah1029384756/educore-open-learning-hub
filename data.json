@@ -2742,6 +2742,30 @@
               "badge": "Forage • Free simulations",
               "level": "intermediate",
               "addedOn": "2026-12-17"
+            },
+            {
+              "title": "OpenStax Free Business Textbooks",
+              "type": "Read",
+              "language": "English",
+              "url": "https://openstax.org/new-subjects/business-books",
+              "badge": "📚 OpenStax",
+              "level": "beginner"
+            },
+            {
+              "title": "Khan Academy — Finance and Capital Markets",
+              "type": "Video",
+              "language": "English",
+              "url": "https://www.khanacademy.org/math/core-finance",
+              "badge": "📊 Khan Academy",
+              "level": "beginner"
+            },
+            {
+              "title": "AccountingCoach — Free Accounting Materials",
+              "type": "Practice",
+              "language": "English",
+              "url": "https://www.accountingcoach.com/materials",
+              "badge": "🧾 AccountingCoach",
+              "level": "beginner"
             }
           ]
         },
@@ -2803,6 +2827,30 @@
               "url": "https://education.github.com/pack",
               "badge": "🎁 Student Pack",
               "level": "intermediate"
+            },
+            {
+              "title": "Engineering LibreTexts — Open Engineering Library",
+              "type": "Read",
+              "language": "English",
+              "url": "https://eng.libretexts.org/",
+              "badge": "📘 LibreTexts",
+              "level": "intermediate"
+            },
+            {
+              "title": "MIT OpenCourseWare — Engineering Courses",
+              "type": "Video",
+              "language": "English",
+              "url": "https://ocw.mit.edu/",
+              "badge": "🎓 MIT OCW",
+              "level": "intermediate"
+            },
+            {
+              "title": "PhET Physics and Circuits Simulations",
+              "type": "Practice",
+              "language": "Multiple languages",
+              "url": "https://phet.colorado.edu/en/simulations/filter?subjects=physics",
+              "badge": "🔬 PhET",
+              "level": "beginner"
             }
           ]
         },
@@ -2865,6 +2913,114 @@
               "badge": "Discretica • Free starter practice",
               "level": "advanced",
               "addedOn": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "subjectName": "Mechanical & Civil Engineering Foundations",
+          "topics": [
+            {
+              "title": "MIT OpenCourseWare — Engineering and Science Courses",
+              "type": "Video",
+              "language": "English",
+              "url": "https://ocw.mit.edu/",
+              "badge": "🎓 MIT OCW",
+              "level": "intermediate"
+            },
+            {
+              "title": "Engineering LibreTexts — Open Textbooks",
+              "type": "Read",
+              "language": "English",
+              "url": "https://eng.libretexts.org/",
+              "badge": "📘 LibreTexts",
+              "level": "intermediate"
+            },
+            {
+              "title": "PhET — Physics and Mathematics Simulations",
+              "type": "Practice",
+              "language": "Multiple languages",
+              "url": "https://phet.colorado.edu/en/",
+              "badge": "🔬 PhET",
+              "level": "beginner"
+            }
+          ]
+        },
+        {
+          "subjectName": "Medical & Allied Health Foundations",
+          "topics": [
+            {
+              "title": "OpenStax Anatomy & Physiology",
+              "type": "Read",
+              "language": "English",
+              "url": "https://openstax.org/subjects/anatomy-and-physiology",
+              "badge": "🫀 OpenStax",
+              "level": "beginner"
+            },
+            {
+              "title": "Geeky Medics — Free Clinical Skills Guides",
+              "type": "Read",
+              "language": "English",
+              "url": "https://geekymedics.com/",
+              "badge": "🩺 Geeky Medics",
+              "level": "intermediate"
+            },
+            {
+              "title": "Geeky Medics — Free Medical Question Bank",
+              "type": "Practice",
+              "language": "English",
+              "url": "https://app.geekymedics.com/free-questions/",
+              "badge": "🧠 Geeky Medics",
+              "level": "intermediate"
+            }
+          ]
+        },
+        {
+          "subjectName": "Law & Legal Research (Pakistan)",
+          "topics": [
+            {
+              "title": "Pakistan Code — Federal Laws Database",
+              "type": "Read",
+              "language": "Urdu/English",
+              "url": "https://www.pakistancode.gov.pk/english/",
+              "badge": "⚖️ Ministry of Law & Justice",
+              "level": "intermediate"
+            },
+            {
+              "title": "Cornell Legal Information Institute",
+              "type": "Read",
+              "language": "English",
+              "url": "https://www.law.cornell.edu/",
+              "badge": "⚖️ Cornell LII",
+              "level": "intermediate"
+            }
+          ]
+        },
+        {
+          "subjectName": "Arts, Humanities & Social Sciences",
+          "topics": [
+            {
+              "title": "Open Yale Courses — Humanities and Social Sciences",
+              "type": "Video",
+              "language": "English",
+              "url": "https://oyc.yale.edu/courses",
+              "badge": "🎓 Open Yale",
+              "level": "intermediate"
+            },
+            {
+              "title": "OpenStax Psychology Textbook",
+              "type": "Read",
+              "language": "English",
+              "url": "https://openstax.org/subjects/psychology",
+              "badge": "📚 OpenStax",
+              "level": "beginner"
+            },
+            {
+              "title": "OpenStax Social Sciences Textbooks",
+              "type": "Read",
+              "language": "English",
+              "url": "https://openstax.org/new-subjects/social-sciences-books",
+              "badge": "📚 OpenStax",
+              "level": "beginner"
             }
           ]
         }
