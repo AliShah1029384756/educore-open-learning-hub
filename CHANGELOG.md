@@ -10,6 +10,9 @@
 - Simplified the About mission, improved the contributor checklist and added a copyable JSON example.
 - Added broken-link reporting, a sitemap, robots.txt, scheduled external-link checks and lightweight offline caching.
 - Added official eLearn.Punjab and Cambridge International resources.
+- Added explicit difficulty metadata to all 406 curated resources and validated optional real `addedOn` dates in CI.
+- Filled remaining subject gaps with interactive GitHub Skills, Forage business simulations, Discretica discrete-math practice, and accessible-learning resources from IRIS and the AEM Center.
+- Expanded the Materials Library to 29 featured resources across seven learning areas, including Commerce & Business and Special Education; added Recently added sorting.
 
 
 All notable changes to this project will be documented in this file.
