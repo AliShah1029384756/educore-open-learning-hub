@@ -135,7 +135,7 @@ const curatedAdditions = {
             ]
         }
     ],
-    'entry-tests': [
+    'entry-test': [
         {
             subjectName: 'MDCAT and ECAT Preparation Strategy',
             topics: [
@@ -161,7 +161,7 @@ const curatedAdditions = {
             ]
         }
     ],
-    'autism-special': [
+    'special-education': [
         {
             subjectName: 'Special Learning and Visual Communication',
             topics: [
