@@ -95,3 +95,15 @@ All code is open-source under MIT license, welcoming community contributions to 
 ---
 
 **Last Updated:** April 4, 2026
+
+
+## 2026-12-18 — Recovery & Discovery Improvements
+
+- Restored Entry Tests and Special Education curated additions by correcting category identifiers.
+- Added the dedicated IT Skills & Digital Learning track.
+- Added learner and teacher entry points on the homepage.
+- Added seven verified Top Sources to the Materials Library.
+- Expanded university resources across engineering, medical/allied health, business, law and humanities/social sciences.
+- Consolidated repeated board-wide and university-wide links into shared resource hubs.
+- Recovered selected historical learning links using current verified destinations.
+- Updated homepage statistics to show **79 subject placements** and **334 unique resource destinations** after all datasets and curated additions are merged.
