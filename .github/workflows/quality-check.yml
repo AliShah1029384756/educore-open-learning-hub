@@ -87,6 +87,9 @@ jobs:
                           add_error(f'{path}: topics must be an array for {subject_name!r}')
                           continue
 
+                      if len(topics) < 5:
+                          warnings.append(f'{path}: {subject_name!r} has {len(topics)} resources; target is at least 5 (UI marks it as coming soon)')
+
                       for topic in topics:
                           topic_count += 1
                           if not isinstance(topic, dict):
@@ -124,6 +127,10 @@ jobs:
                                   warnings.append(f'duplicate title: {title!r} ({seen_titles[title_key]} and {path})')
                               else:
                                   seen_titles[title_key] = path.name
+
+          for dataset_path in files:
+              if dataset_path.exists() and 'IGGCSE' in dataset_path.read_text(encoding='utf-8'):
+                  add_error(f'{dataset_path}: found typo IGGCSE; use IGCSE')
 
           required_files = [
               'index.html',
