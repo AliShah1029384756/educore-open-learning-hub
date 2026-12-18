@@ -1231,6 +1231,7 @@ function renderCategories() {
         'entry-tests': '<i class="fas fa-pen"></i>',
         'autism-special': '<i class="fas fa-heart"></i>',
         'special-education': '<i class="fas fa-heart"></i>',
+        'skills-it': '<i class="fas fa-laptop-code"></i>',
         research: '<i class="fas fa-flask"></i>',
         miscellaneous: '<i class="fas fa-folder"></i>'
     };
