@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://alishah1029384756.github.io/educore-open-learning-hub/"><img src="https://img.shields.io/badge/Live-EduCore-2ea44f" alt="Live EduCore site"></a>
-  <img src="https://img.shields.io/badge/resources-334%20unique-orange" alt="334 unique resource destinations">
+  <img src="https://img.shields.io/badge/resources-387%20unique-orange" alt="387 unique resource destinations">
   <img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT License">
   <img src="https://img.shields.io/badge/frontend-Vanilla%20JS-yellow" alt="Vanilla JavaScript">
 </p>
@@ -248,8 +248,8 @@ Future items are exploratory and do not imply a release schedule.
 
 ## 📊 Current Snapshot
 
-- **334 unique learning-resource destinations**
-- **79 subject placements** across 9 learning categories
+- **387 unique learning-resource destinations**
+- **87 subject placements** across 9 learning categories
 - **Multiple learning categories** across school, college, university and entry-test education
 - **Urdu + English** resource metadata
 - **MIT-licensed open-source project**
