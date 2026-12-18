@@ -13,7 +13,7 @@ Historical GitHub snapshots show that the main dataset expanded substantially ov
 | Later expansion | 49 | 397 |
 | Current main dataset at audit | 53 | 423 |
 
-The current supplemental dataset contains 8 subjects and 24 resource entries. The application also contains curated additions in `app.js`; 15 additional curated subjects (47 resource entries) are added after category-aware merging. The current merged inventory is **79 subject placements and 334 unique resource destinations**.
+The current supplemental dataset contains 8 subjects and 24 resource entries. The application also contains curated additions in `app.js`; 15 additional curated subjects (47 resource entries) are added after category-aware merging. The pre-follow-up merged inventory was **79 subject placements and 334 unique resource destinations**. After the IT and University expansion in the follow-up section below, the merged runtime inventory is **87 subject placements and 387 unique resource destinations** (counted from `data.json`, `subjects.json`, and the curated additions/enrichment in `app.js`).
 
 A historical comparison identified 46 resource entries whose URLs were absent from the current main `data.json` snapshot; 45 historical entries remain absent from the current merged inventory after this recovery pass. Four suitable historical learning resources have been recovered or replaced with current authoritative destinations: GeeksforGeeks DSA, the Yale-hosted Operating System Concepts exercises, Zainematics mathematics lessons, and FreeScienceLessons science videos. The remaining historical links are not restored wholesale: some are generic search-result pages, repeated links, or links that require individual availability and relevance checks. Recovery should prefer direct, reputable resources and preserve the source context.
 
@@ -55,8 +55,11 @@ A historical comparison identified 46 resource entries whose URLs were absent fr
 - Kept the homepage statistics runtime-generated. The resource KPI is explicitly labelled as **unique resource links**; cross-listed URLs count once, while the subject count is based on merged subject entries.
 - Hardened the shared site-shell theme preference handling for browsers where local storage is unavailable and close the mobile navigation menu when returning to desktop width.
 
-## Validation still required
+## Validation results — 2026-12-18
 
-- Run the repository's data validation and link-check workflows on this branch.
-- Verify GitHub Pages deployment after merge, including the category filter for `skills-it`, the shared header on secondary pages, and the mobile homepage navigation.
-- External destinations are curated from established providers but have not all been individually HTTP-checked in this change; link-check results must be reviewed before describing them as verified.
+- `EduCore Quality Check`: passed, including learning-data validation and JavaScript syntax checks.
+- `EduCore External Link Check`: passed on the merged commit.
+- GitHub Pages was fetched after merge for the homepage, Materials Library, Learning Paths, and About page. The pages returned successfully and the published homepage includes the seven persona entry points. The fetch-based check does not exercise mobile interactions or browser console errors; those still need a real browser session.
+- External link workflow passed, but automated link checks cannot guarantee the long-term availability or educational quality of every third-party resource.
+
+- Added an explicit IT & Digital Skills icon and bilingual category label in the category navigation.
